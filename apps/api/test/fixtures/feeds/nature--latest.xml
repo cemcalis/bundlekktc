@@ -1,0 +1,251 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns="http://purl.org/rss/1.0/" xmlns:admin="http://webns.net/mvcb/">
+    <channel rdf:about="http://feeds.nature.com/nature/rss/current">
+        <title>Nature</title>
+        <description>Nature is the foremost international weekly scientific journal in the world and is the flagship journal for Nature Portfolio. It publishes the finest peer-reviewed research in all fields of science and technology on the basis of its originality, importance, interdisciplinary interest, timeliness, accessibility, elegance and surprising conclusions. Nature publishes landmark papers, award winning news, leading comment and expert opinion on important, topical scientific news and events that enable readers to share the latest discoveries in science and evolve the discussion amongst the global scientific community.</description>
+        <link>http://feeds.nature.com/nature/rss/current</link>
+        <admin:generatorAgent rdf:resource="https://www.nature.com/"/>
+        <admin:errorReportsTo rdf:resource="mailto:feedback@nature.com"/>
+        <dc:publisher>Nature Publishing Group</dc:publisher>
+        <dc:language>en</dc:language>
+        <dc:rights>© 2026 Macmillan Publishers Limited, part of Springer Nature. All rights reserved.</dc:rights>
+        <prism:publicationName>Nature</prism:publicationName>
+        
+        
+        <prism:copyright>© 2026 Macmillan Publishers Limited, part of Springer Nature. All rights reserved.</prism:copyright>
+        <prism:rightsAgent>permissions@nature.com</prism:rightsAgent>
+        <image rdf:resource="https://www.nature.com/uploads/product/nature/rss.png"/>
+        <items>
+            <rdf:Seq>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03885-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03800-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03801-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03900-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11411-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03754-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03523-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03849-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11475-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03874-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-02752-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03875-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03828-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03894-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03468-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03853-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11465-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03472-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03491-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03854-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03475-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03494-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03718-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03470-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03513-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03466-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03268-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03473-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03492-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03879-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03469-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03471-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03693-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03467-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03813-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03521-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03809-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03474-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03837-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03872-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03382-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03835-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03333-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11339-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11275-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11301-0"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11315-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11353-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11287-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11341-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11313-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11318-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11146-7"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11304-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11309-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11311-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11196-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11231-x"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11151-w"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11354-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11288-8"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11338-1"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11326-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11345-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/s41586-026-11279-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03824-3"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03725-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03822-5"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03825-2"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03823-4"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03821-6"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03829-y"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03836-z"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03381-9"/>
+                
+                    <rdf:li rdf:resource="https://www.nature.com/articles/d41586-026-03723-7"/>
+                
+            </rdf:Seq>
+        </items>
+    </channel>
+    <image rdf:about="https://www.nature.com/uploads/product/nature/rss.png">
+        <title>Nature</title>
+        <url>https://www.nature.com/uploads/product/nature/rss.png</url>
+        <link>http://feeds.nature.com/nature/rss/current</link>
+    </image>
+    
+        <item rdf:about="https://www.nature.com/articles/d41586-026-03885-4">
+            <title><![CDATA[The haunting loveliness of boglands: Books in brief]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03885-4</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03885-4">doi:10.1038/d41586-026-03885-4</a></p>Andrew Robinson reviews five of the best science picks.]]></content:encoded>
+            <dc:title><![CDATA[The haunting loveliness of boglands: Books in brief]]></dc:title>
+            <dc:creator>Andrew Robinson</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03885-4</dc:identifier>
+            <dc:source>Nature, Published online: 2026-11-27; | doi:10.1038/d41586-026-03885-4</dc:source>
+            <dc:date>2026-11-27</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03885-4</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03885-4</prism:url>
+        </item>
+<item rdf:about="https://www.nature.com/articles/d41586-026-03800-x">
+            <title><![CDATA[Brain area’s mysterious role in speech decoded at last]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03800-x</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03800-x">doi:10.1038/d41586-026-03800-x</a></p>Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.]]></content:encoded>
+            <dc:title><![CDATA[Brain area’s mysterious role in speech decoded at last]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03800-x</dc:identifier>
+            <dc:source>Nature, Published online: 2026-11-27; | doi:10.1038/d41586-026-03800-x</dc:source>
+            <dc:date>2026-11-27</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03800-x</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03800-x</prism:url>
+        </item>
+<item rdf:about="https://www.nature.com/articles/d41586-026-03801-w">
+            <title><![CDATA[Life-saving cancer drug pumped out by a plant]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03801-w</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03801-w">doi:10.1038/d41586-026-03801-w</a></p>In a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel.]]></content:encoded>
+            <dc:title><![CDATA[Life-saving cancer drug pumped out by a plant]]></dc:title>
+            
+            <dc:identifier>doi:10.1038/d41586-026-03801-w</dc:identifier>
+            <dc:source>Nature, Published online: 2026-11-27; | doi:10.1038/d41586-026-03801-w</dc:source>
+            <dc:date>2026-11-27</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03801-w</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03801-w</prism:url>
+        </item>
+<item rdf:about="https://www.nature.com/articles/d41586-026-03900-8">
+            <title><![CDATA[Audio long read: The world’s most precious brain samples — and what they teach us about being human]]></title>
+            <link>https://www.nature.com/articles/d41586-026-03900-8</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/d41586-026-03900-8">doi:10.1038/d41586-026-03900-8</a></p>Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.]]></content:encoded>
+            <dc:title><![CDATA[Audio long read: The world’s most precious brain samples — and what they teach us about being human]]></dc:title>
+            <dc:creator>Rachel Fieldhouse</dc:creator><dc:creator>Benjamin Thompson</dc:creator>
+            <dc:identifier>doi:10.1038/d41586-026-03900-8</dc:identifier>
+            <dc:source>Nature, Published online: 2026-11-27; | doi:10.1038/d41586-026-03900-8</dc:source>
+            <dc:date>2026-11-27</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/d41586-026-03900-8</prism:doi>
+            <prism:url>https://www.nature.com/articles/d41586-026-03900-8</prism:url>
+        </item>
+<item rdf:about="https://www.nature.com/articles/s41586-026-11411-9">
+            <title><![CDATA[Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat]]></title>
+            <link>https://www.nature.com/articles/s41586-026-11411-9</link>
+            <content:encoded>
+                <![CDATA[<p>Nature, Published online: 27 November 2026; <a href="https://www.nature.com/articles/s41586-026-11411-9">doi:10.1038/s41586-026-11411-9</a></p>Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat]]></content:encoded>
+            <dc:title><![CDATA[Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat]]></dc:title>
+            <dc:creator>Nicolás Gómez-Banoy</dc:creator><dc:creator>Jorge A. Barrero</dc:creator><dc:creator>Luiza Rachel Pinheiro de Carvalho</dc:creator><dc:creator>Caroline S. Jiang</dc:creator><dc:creator>Tara Doma Lama</dc:creator><dc:creator>Nakul Karandikar</dc:creator><dc:creator>Mascha Koenen</dc:creator><dc:creator>Tiffany Lam</dc:creator><dc:creator>Kaja Plucińska</dc:creator><dc:creator>Ksenia Morozova</dc:creator><dc:creator>Stephanie Chahwan</dc:creator><dc:creator>Gustavo Barraza</dc:creator><dc:creator>Burcin Agridag Ucpinar</dc:creator><dc:creator>Jennifer E. Liu</dc:creator><dc:creator>Rohit Sharma</dc:creator><dc:creator>Daniel Lafontaine</dc:creator><dc:creator>Heiko Schöder</dc:creator><dc:creator>Paul Cohen</dc:creator>
+            <dc:identifier>doi:10.1038/s41586-026-11411-9</dc:identifier>
+            <dc:source>Nature, Published online: 2026-11-27; | doi:10.1038/s41586-026-11411-9</dc:source>
+            <dc:date>2026-11-27</dc:date>
+            <prism:publicationName>Nature</prism:publicationName>
+            <prism:doi>10.1038/s41586-026-11411-9</prism:doi>
+            <prism:url>https://www.nature.com/articles/s41586-026-11411-9</prism:url>
+        </item>
+    
+</rdf:RDF>

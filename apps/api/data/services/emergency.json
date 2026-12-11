@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "schema": "ada.emergency.v1",
+    "verified_at": "2026-11-26",
+    "method": "Numbers read from official pages on the verification date (polis.gov.ct.tr home page tel: links; kibtek.com/iletisim; mfa.gov.ct.tr; kteb.org). Other commonly cited numbers (177 forest fire, 158 coast guard) are only in secondary sources and are deliberately NOT included."
+  },
+  "items": [
+    { "key": "emergency", "nameTr": "Acil (Ambulans)", "nameEn": "Emergency / ambulance", "number": "112", "note": null, "verifiedAt": "2026-11-26", "sourceUrl": "https://www.polis.gov.ct.tr/" },
+    { "key": "police", "nameTr": "Polis İmdat", "nameEn": "Police emergency", "number": "155", "note": null, "verifiedAt": "2026-11-26", "sourceUrl": "https://www.polis.gov.ct.tr/" },
+    { "key": "fire", "nameTr": "İtfaiye / Yangın ihbar", "nameEn": "Fire brigade", "number": "199", "note": null, "verifiedAt": "2026-11-26", "sourceUrl": "https://www.polis.gov.ct.tr/" },
+    { "key": "narcotics", "nameTr": "Narkotik ihbar", "nameEn": "Narcotics tip line", "number": "156", "note": null, "verifiedAt": "2026-11-26", "sourceUrl": "https://www.polis.gov.ct.tr/" },
+    { "key": "kibtek", "nameTr": "Kıb-Tek (Elektrik Kurumu) santral", "nameEn": "Kıb-Tek electricity authority", "number": "+90 392 228 55 55", "note": "Ayrıca 6000900", "verifiedAt": "2026-11-26", "sourceUrl": "https://www.kibtek.com/iletisim/" },
+    { "key": "kteb", "nameTr": "Kıbrıs Türk Eczacılar Birliği", "nameEn": "Cyprus Turkish Pharmacists' Association", "number": "+90 392 228 06 22", "note": "Nöbetçi eczane listesi için", "verifiedAt": "2026-11-26", "sourceUrl": "https://kteb.org/" },
+    { "key": "mfa", "nameTr": "Dışişleri Bakanlığı santral", "nameEn": "Ministry of Foreign Affairs switchboard", "number": "+90 392 601 1800", "note": null, "verifiedAt": "2026-11-26", "sourceUrl": "https://www.mfa.gov.ct.tr/" }
+  ]
+}

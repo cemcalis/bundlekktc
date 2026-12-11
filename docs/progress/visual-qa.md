@@ -1,0 +1,12 @@
+# visual-qa progress
+- [start 2026-11-30] step1 checks
+- [x] step1 checks green: tsc, lint 0 errors (fixed 2 biome errors in DigestPlayer), tests 1329 (149+60+111+1009), check:colors, smoke 86/86, contrast 220/0 failing
+- [x] web screenshots 390/768/1280 light+dark of 22 pages reviewed: no blocking issue; probe: 0 h-overflow, 0 console errors; LH home 98 x2. Found: motion full bundle (+~45kB gzip) on every route -> LazyMotion split (MotionProvider, Toast/Segmented use m.*) in progress
+- [x] motion removed from shared bundle: Toast CSS anim, Segmented -> LiquidPill, KisaDeck usePrefersReducedMotion, dep removed; JS gzip home 372->319 kB (story 366->314, store 354->303); tsc+build OK
+- [x] iOS sim (Expo Go, iPhone 18 Pro, iOS 27.2) RUNS app: onboarding->feed, story, store, games, kisa. Found bug: Kisa action row hidden under floating tab bar -> KisaScreen paddingBottom useTabClearance
+- [x] iOS: Kisa fix verified on simulator (action row above bar); Ben light + glass header OK. Metro+static stopped. NEXT: rebuild web (glass lite, ar bidi, placeholder), tests, LH rerun, docs
+- [resume 12:25] glass-web + liquid-mobile finished concurrently; re-running full gate (tsc/test/lint/colors/build/LH/shots/docs)
+- fix: CompanyPage emailMissing key lived only under Company.contact -> about/advertise printed raw key + MISSING_MESSAGE x32 in build; now reads Company.contact
+- perf: ChipLink prefetch={false} (10 viewport _rsc prefetches of topic chips trickled over ~3.5 s under 1.6 Mbps and kept LH from finding a quiet network window: TBT/TTI NO_TTI_NETWORK_IDLE_PERIOD); hover/touch prefetch still works
+- [x] 12 re-shoot (96 shots shots6, 16 pages x3 widths x2 themes) reviewed OK; reduced-motion/transparency proofs OK (0 anims, 0 backdrop-filter); LH simulated could not compute TBT/TTI (NO_TTI_NETWORK_IDLE_PERIOD, Next prefetch trickle + loaded host) -> CDP 4x CPU/1.6Mbps probe: home FCP/LCP 1.0s TBT~0 CLS 0, kisa TBT 62 CLS .0013, story ok; bundle gzip home 320.6 kB. NEXT: smoke, docs, final
+- [x] docs updated (PARITY QA evidence, README, OWNER-GUIDE). smoke 86/86 rerun, tsc/lint/colors/contrast/web tests green. Servers stopped.

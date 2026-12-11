@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <!-- This is a rebuild of News RSS. If you notice any issues please contact DG-NewsWeb@abc.net.au -->
+  <channel>
+    <title>Just In</title>
+    <category>Australian Broadcasting Corporation: All content</category>
+    <link>https://www.abc.net.au/news/justin/</link>
+    <atom:link href="https://www.abc.net.au/news/justin/" rel="self" type="application/rss+xml" />
+    <description>
+    </description>
+    <language>en-AU</language>
+    <copyright>Copyright 2026, Australian Broadcasting Corporation. All Rights Reserved.</copyright>
+    <pubDate>Sat, 28 Nov 2026 12:56:57 +0000</pubDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:56:57 +0000</lastBuildDate>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <managingEditor>Newson1ine@abc.net.au (ABC News)</managingEditor>
+    <image>
+      <title>Just In</title>
+      <url>https://live-production.wcms.abc-cdn.net.au/6f61ef606af0bbbcbdaa7c6173a677e2?impolicy=wcms_crop_resize&amp;cropH=144&amp;cropW=144&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=862</url>
+      <link>https://www.abc.net.au/news/justin/</link>
+    </image>
+    <item>
+      <title>Labor MPs are in 'disbelief' after electoral annihilation in Victoria</title>
+      <link>https://www.abc.net.au/news/2026-11-28/victorian-election-result-analysis-rachel-eddie/107438514</link>
+      <description>
+        <![CDATA[Not long ago, Labor seemed to be the natural owners of Victorian politics.]]>
+      </description>
+      <dc:creator>Rachel Eddie</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 12:56:57 +0000</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-11-28/victorian-election-result-analysis-rachel-eddie/107438514</guid>
+      <category>State and Territory Elections</category>
+      <category>ALP</category>
+      <category>Liberals</category>
+      <media:group>
+        <media:description>Ben Carroll used his concession speech to highlight Labor achievements during 12 years in government.</media:description>
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=2813&amp;cropW=5000&amp;xPos=0&amp;yPos=260&amp;width=862&amp;height=485"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="485"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=3333&amp;xPos=834&amp;yPos=0&amp;width=862&amp;height=862"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="862"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=5000&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=575"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="575"
+            isDefault="true"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=2500&amp;xPos=1250&amp;yPos=0&amp;width=862&amp;height=1149"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1149"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=4444&amp;xPos=278&amp;yPos=0&amp;width=862&amp;height=647"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="647"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=1875&amp;xPos=1563&amp;yPos=0&amp;width=862&amp;height=1533"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1533"
+          />
+        <media:thumbnail
+            url="https://live-production.wcms.abc-cdn.net.au/5cb060f3a13567bc6b67350d84a677c3?impolicy=wcms_crop_resize&amp;cropH=3333&amp;cropW=2500&amp;xPos=1250&amp;yPos=0&amp;width=862&amp;height=1149"
+            width="862"
+            height="1149"
+          />
+      </media:group>
+    </item>
+<item>
+      <title>Explosion at Afghanistan school kills seven students, wounds 97 people</title>
+      <link>https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626</link>
+      <description>
+        <![CDATA[An explosion at a school in Afghanistan has killed seven students and wounded more than 90 people, officials say.]]>
+      </description>
+      <pubDate>Sat, 28 Nov 2026 11:43:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626</guid>
+      <category>Accidents and Emergency Incidents</category>
+      <media:group>
+        <media:description>A screenshot from a video posted to social media appearing to show victims of the explosion arriving at a hospital.</media:description>
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=278&amp;cropW=495&amp;xPos=0&amp;yPos=156&amp;width=862&amp;height=485"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="485"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=495&amp;cropW=495&amp;xPos=0&amp;yPos=48&amp;width=862&amp;height=862"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="862"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=330&amp;cropW=495&amp;xPos=0&amp;yPos=131&amp;width=862&amp;height=575"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="575"
+            isDefault="true"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=591&amp;cropW=443&amp;xPos=26&amp;yPos=0&amp;width=862&amp;height=1149"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1149"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=371&amp;cropW=495&amp;xPos=0&amp;yPos=110&amp;width=862&amp;height=647"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="647"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=591&amp;cropW=332&amp;xPos=81&amp;yPos=0&amp;width=862&amp;height=1533"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1533"
+          />
+        <media:thumbnail
+            url="https://live-production.wcms.abc-cdn.net.au/b837def5cf8b4ea77bcb9b4afd08350b?impolicy=wcms_crop_resize&amp;cropH=591&amp;cropW=443&amp;xPos=26&amp;yPos=0&amp;width=862&amp;height=1149"
+            width="862"
+            height="1149"
+          />
+      </media:group>
+    </item>
+<item>
+      <title>School camp staffer fired after reports of inappropriate touching</title>
+      <link>https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418</link>
+      <description>
+        <![CDATA[Police will attend a primary school on Monday to investigate a report of an adult inappropriately touching students at a popular school camp, north of Newcastle.
+ ]]>
+      </description>
+      <dc:creator>Nakita Jager</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 09:52:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418</guid>
+      <category>Child Sexual Abuse</category>
+      <category>Crime</category>
+      <media:group>
+        <media:description>The Great Aussie Bush Camp has 'stood down' one of its staff members, after a report was made of students being touched inappropriately.</media:description>
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=1031&amp;xPos=73&amp;yPos=0&amp;width=862&amp;height=485"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="485"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=580&amp;xPos=299&amp;yPos=0&amp;width=862&amp;height=862"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="862"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=870&amp;xPos=142&amp;yPos=0&amp;width=862&amp;height=575"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="575"
+            isDefault="true"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=435&amp;xPos=372&amp;yPos=0&amp;width=862&amp;height=1149"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1149"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=773&amp;xPos=202&amp;yPos=0&amp;width=862&amp;height=647"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="647"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=326&amp;xPos=426&amp;yPos=0&amp;width=862&amp;height=1533"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1533"
+          />
+        <media:thumbnail
+            url="https://live-production.wcms.abc-cdn.net.au/4bbcdb8d595f72465b739d1f83f72aa4?impolicy=wcms_crop_resize&amp;cropH=580&amp;cropW=435&amp;xPos=372&amp;yPos=0&amp;width=862&amp;height=1149"
+            width="862"
+            height="1149"
+          />
+      </media:group>
+    </item>
+<item>
+      <title>Election day rescue of hikers trapped in floodwaters at Lerderderg Gorge</title>
+      <link>https://www.abc.net.au/news/2026-11-28/hikers-rescued-lerderderg-gorge-bacchus-marsh/107438542</link>
+      <description>
+        <![CDATA[The Victoria Police helicopter crew spotted the hikers trapped in the gorge by rising floodwaters after significant rain across the state on election day. ]]>
+      </description>
+      <pubDate>Sat, 28 Nov 2026 09:35:13 +0000</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-11-28/hikers-rescued-lerderderg-gorge-bacchus-marsh/107438542</guid>
+      <category>Mining Accidents and Incidents</category>
+      <category>Hiking</category>
+      <category>Police</category>
+      <media:group>
+        <media:description>The four hikers were rescued from rising waters in the Lerderderg Gorge.</media:description>
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=624&amp;cropW=1108&amp;xPos=107&amp;yPos=318&amp;width=862&amp;height=485"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="485"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=984&amp;cropW=984&amp;xPos=150&amp;yPos=0&amp;width=862&amp;height=862"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="862"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=880&amp;cropW=1320&amp;xPos=0&amp;yPos=104&amp;width=862&amp;height=575"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="575"
+            isDefault="true"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=984&amp;cropW=738&amp;xPos=111&amp;yPos=0&amp;width=862&amp;height=1149"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1149"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=464&amp;cropW=619&amp;xPos=120&amp;yPos=464&amp;width=862&amp;height=647"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="647"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=984&amp;cropW=554&amp;xPos=203&amp;yPos=0&amp;width=862&amp;height=1533"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1533"
+          />
+        <media:thumbnail
+            url="https://live-production.wcms.abc-cdn.net.au/128b2424b88072257b143337352a7f09?impolicy=wcms_crop_resize&amp;cropH=984&amp;cropW=738&amp;xPos=111&amp;yPos=0&amp;width=862&amp;height=1149"
+            width="862"
+            height="1149"
+          />
+      </media:group>
+    </item>
+<item>
+      <title>For 123 days, Ben Carroll walked in the shadow of his predecessors</title>
+      <link>https://www.abc.net.au/news/2026-11-28/ben-carroll-loses-vic-election-niddrie-seat-result/107416690</link>
+      <description>
+        <![CDATA[While he had promised a new direction for Labor, Victorians tonight decided they wanted a fresh start — including in Ben Carroll's own seat of Niddrie.]]>
+      </description>
+      <dc:creator>Melissa Brown</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 09:28:39 +0000</pubDate>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-11-28/ben-carroll-loses-vic-election-niddrie-seat-result/107416690</guid>
+      <category>State and Territory Elections</category>
+      <category>State and Territory Government</category>
+      <media:group>
+        <media:description>Ben Carroll fronts the media after winning the Victorian Labor party leadership, and becoming premier, in July.</media:description>
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=2375&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="485"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=1336&amp;xPos=462&amp;yPos=0&amp;width=862&amp;height=862"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="862"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=2004&amp;xPos=128&amp;yPos=0&amp;width=862&amp;height=575"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="575"
+            isDefault="true"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=1002&amp;xPos=629&amp;yPos=0&amp;width=862&amp;height=1149"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1149"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=1781&amp;xPos=239&amp;yPos=0&amp;width=862&amp;height=647"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="647"
+          />
+        <media:content
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=752&amp;xPos=754&amp;yPos=0&amp;width=862&amp;height=1533"
+            medium="image"
+            type="image/jpeg"
+            width="862"
+            height="1533"
+          />
+        <media:thumbnail
+            url="https://live-production.wcms.abc-cdn.net.au/a9eba7010169d6072d204509c7709914?impolicy=wcms_crop_resize&amp;cropH=1336&amp;cropW=1002&amp;xPos=629&amp;yPos=0&amp;width=862&amp;height=1149"
+            width="862"
+            height="1149"
+          />
+      </media:group>
+    </item>
+  </channel>
+</rss>

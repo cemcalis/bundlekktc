@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Turkish]]></title>
+        <description><![CDATA[BBC Turkish - Haberler - BBC News Türkçe]]></description>
+        <link>https://www.bbc.co.uk/turkce</link>
+        <image>
+            <url>http://www.bbc.co.uk/turkce/images/gel/rss_logo.gif</url>
+            <title>BBC Turkish</title>
+            <link>https://www.bbc.co.uk/turkce</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:01:02 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/turkce/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Telif Hakları BBC'ye aittir ]]></copyright>
+        <language><![CDATA[tr]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[İspanya seçimleri: Sanchez iktidarda kalabilecek mi, aşırı sağcı Vox kilit parti mi olacak? ]]></title>
+            <description><![CDATA[İspanya'da yarın erken seçim yapılacak. Seçmenler, sosyalist yönetimin devamı veya aşırı sağcı Vox'un muhtemel desteğiyle muhafazakarların liderliğinde kurulacak bir hükümet arasında tercih yapacak.
+]]></description>
+            <link>https://www.bbc.com/turkce/articles/c6lywr2w8lrzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/c6lywr2w8lrzo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 07:51:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de07/live/36207e40-e9a9-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Küresel konut krizi: Yaşadığınız yerde ev satın alabiliyor musunuz? ]]></title>
+            <description><![CDATA[Türkiye dahil dünyanın birçok ülkesinden veriler, uzman röportajları ve ülkelerden örnekler aracılığıyla konut satın almanın dünya çapında neden zorlaştığını inceledik. ]]></description>
+            <link>https://www.bbc.com/turkce/articles/cm2d95j022e0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cm2d95j022e0o#0</guid>
+            <pubDate>Sat, 28 Nov 2026 08:26:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8913/live/d5fc83f0-ea5d-11f1-89b9-f318b11567ea.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Halk TV soruşturması ile ilgili son durum ne?]]></title>
+            <description><![CDATA[Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında 27 Kasım Cuma günü 12 kişiyle ilgili gözaltı kararı verildi, dokuz kişi gözaltına alındı.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cmge3r8983wno#0</guid>
+            <pubDate>Sat, 28 Nov 2026 11:27:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f1f/live/60ee9110-ea40-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[İngiltere'de keyif için kitap okuma müfredata giriyor]]></title>
+            <description><![CDATA[Hükümet, yeni müfredatıyla okuma yazma oranlarındaki düşüşü tersine çevirmeyi ve ekran bağımlılığıyla mücadele etmeyi umduğunu söylüyor.]]></description>
+            <link>https://www.bbc.com/turkce/articles/cqlyklnjg7klo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cqlyklnjg7klo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 10:55:26 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/135c/live/334e1f80-eac9-11f1-b4f7-a59fcb94e161.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Dışkı nakli nedir? 'Süper dışkı' bağışçıları nasıl seçiliyor?]]></title>
+            <description><![CDATA[Bazı bağırsak hastalıkları dışkı nakli sayesinde tedavi edilebiliyor. Ancak doğru bağışçıyı bulmak hiç de kolay değil. Uzmanlar, bazı bağışçıların dışkılarının diğerlerine kıyasla çok daha faydalı olduğunu söylüyor. Peki bu "süper bağışçılar" nasıl tespit ediliyor?]]></description>
+            <link>https://www.bbc.com/turkce/articles/cm5y1p23yl4yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/turkce/articles/cm5y1p23yl4yo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 08:28:43 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65d3/live/2d8ccb50-e8c1-11f1-ac76-db9e97f93d67.jpg"/>
+        </item>
+    </channel>
+</rss>

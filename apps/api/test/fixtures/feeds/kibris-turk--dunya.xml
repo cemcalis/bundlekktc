@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Kıbrıs Türk Haber</title>
+    <link>https://www.kibristurk.com</link>
+    <description>Kıbrıs Türk Haber, en güncel Kıbrıs haberleri, KKTC son dakika haberleri, en son Kıbrıs ve KKTC haberleri için bizi takipte kalın.</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.kibristurk.com/rss/dunya" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2024. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:40 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.kibristurk.com/rss/dunya"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[İran’dan ABD’nin savaşta yapay zeka kullanımına ilişkin BM’ye denetim çağrısı]]></title>
+      <link>https://www.kibristurk.com/irandan-abdnin-savasta-yapay-zeka-kullanimina-iliskin-bmye-denetim-cagrisi</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/irandan-abdnin-savasta-yapay-zeka-kullanimina-iliskin-bmye-denetim-cagrisi" type="application/rss+xml"/>
+      <description><![CDATA[İran, ABD’nin ülkeye yönelik askeri saldırılarda yapay zeka teknolojisini kullandığını belirterek, Birleşmiş Milletleri (BM) yapay zekanın askeri alanda kullanılması konusunda uluslararası denetim mekanizması oluşturmaya çağırdı.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.kibristurk.com/irandan-abdnin-savasta-yapay-zeka-kullanimina-iliskin-bmye-denetim-cagrisi</guid>
+      <pubDate>Wed, 25 Nov 2026 22:00:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/iran-45.png" type="image/jpeg" length="16694"/>
+    </item>
+    <item>
+      <title><![CDATA[Avustralya'da dijital güvenlik tedbirlerini içeren yasa tasarısı parlamentodan onay aldı]]></title>
+      <link>https://www.kibristurk.com/avustralyada-dijital-guvenlik-tedbirlerini-iceren-yasa-tasarisi-parlamentodan-onay-aldi</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/avustralyada-dijital-guvenlik-tedbirlerini-iceren-yasa-tasarisi-parlamentodan-onay-aldi" type="application/rss+xml"/>
+      <description><![CDATA[Avustralya'da çevrim içi güvenlik yasalarını güçlendirmesi hedeflenen "Dijital Bakım Yükümlülüğü" yasa tasarısı parlamentodan geçti.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.kibristurk.com/avustralyada-dijital-guvenlik-tedbirlerini-iceren-yasa-tasarisi-parlamentodan-onay-aldi</guid>
+      <pubDate>Wed, 25 Nov 2026 21:41:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/06/v2telefon-1715758332.webp" type="image/jpeg" length="12834"/>
+    </item>
+    <item>
+      <title><![CDATA[İngiltere Merkez Bankası, enerji fiyatlarına bağlı daha düşük enflasyon zirvesi bekliyor]]></title>
+      <link>https://www.kibristurk.com/ingiltere-merkez-bankasi-enerji-fiyatlarina-bagli-daha-dusuk-enflasyon-zirvesi-bekliyor</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/ingiltere-merkez-bankasi-enerji-fiyatlarina-bagli-daha-dusuk-enflasyon-zirvesi-bekliyor" type="application/rss+xml"/>
+      <description><![CDATA[İngiltere Merkez Bankası Başkanı Andrew Bailey, "Fiyatlar mevcut seviyelerinde kalırsa enflasyonun zirvesi daha düşük olur." dedi.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.kibristurk.com/ingiltere-merkez-bankasi-enerji-fiyatlarina-bagli-daha-dusuk-enflasyon-zirvesi-bekliyor</guid>
+      <pubDate>Wed, 25 Nov 2026 20:05:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/1-663.png" type="image/jpeg" length="46914"/>
+    </item>
+    <item>
+      <title><![CDATA[Beşiktaş kafilesini taşıyan uçak Batum'a inemedi]]></title>
+      <link>https://www.kibristurk.com/besiktas-kafilesini-tasiyan-ucak-batuma-inemedi</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/besiktas-kafilesini-tasiyan-ucak-batuma-inemedi" type="application/rss+xml"/>
+      <description><![CDATA[UEFA Avrupa Ligi'nin 5. haftasında yarın Hapoel Beer Sheva'yı Gürcistan'da ağırlayacak Beşiktaş kafilesini taşıyan uçak, olumsuz hava koşulları nedeniyle Alexander Kartveli Batum Uluslararası Havalimanı'na iniş yapamadı.]]></description>
+      <category>DÜNYA, SPOR</category>
+      <guid>https://www.kibristurk.com/besiktas-kafilesini-tasiyan-ucak-batuma-inemedi</guid>
+      <pubDate>Wed, 25 Nov 2026 19:49:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/02/ucak-13.webp" type="image/jpeg" length="88474"/>
+    </item>
+    <item>
+      <title><![CDATA[Rusya: Ukrayna'da yabancı askerlerin konuşlandırılmasına müsamaha gösterilmeyecek]]></title>
+      <link>https://www.kibristurk.com/rusya-ukraynada-yabanci-askerlerin-konuslandirilmasina-musamaha-gosterilmeyecek</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/rusya-ukraynada-yabanci-askerlerin-konuslandirilmasina-musamaha-gosterilmeyecek" type="application/rss+xml"/>
+      <description><![CDATA[Kremlin Sözcüsü Peskov, Ukrayna'da yabancı askeri birliklerin konuşlandırılması durumunda Rusya'nın buna müsamaha göstermeyeceğini söyledi.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.kibristurk.com/rusya-ukraynada-yabanci-askerlerin-konuslandirilmasina-musamaha-gosterilmeyecek</guid>
+      <pubDate>Wed, 25 Nov 2026 19:11:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/kremlin-2.png" type="image/jpeg" length="56578"/>
+    </item>
+</channel>
+</rss>

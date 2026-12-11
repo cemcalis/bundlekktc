@@ -1,0 +1,61 @@
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"
+	>
+	<channel>
+		<atom:link href="https://www.aljazeera.com/xml/rss/all.xml" rel="self" type="application/rss+xml"/>
+		<title>Al Jazeera &#8211; Breaking News, World News and Video from Al Jazeera</title>
+		<link>https://www.aljazeera.com</link>
+		<managingEditor>apps.support@aljazeera.net (Apps Support)</managingEditor>
+		<webMaster>apps.support@aljazeera.net (Apps Support)</webMaster>
+		<description>Breaking News, World News and Video from Al Jazeera</description>
+		<copyright>© 2026 Al Jazeera Media Network</copyright>
+		<lastBuildDate>Sat, 28 Nov 2026 12:36:19 +0000</lastBuildDate>
+		<language>en</language>
+		<image>
+			<url>https://www.aljazeera.com/images/logo_aje.png</url>
+			<title>Al Jazeera &#8211; Breaking News, World News and Video from Al Jazeera</title>
+			<link>https://www.aljazeera.com</link>
+			<description>Breaking News, World News and Video from Al Jazeera</description>
+		</image>
+		<generator>https://wordpress.org/?v=7.0.9</generator>
+<site xmlns="com-wordpress:feed-additions:1">213497099</site>			<item>
+				<link>https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss</link>
+				<title>Taiwan opposition party wins re-election in Taipei mayoral race</title>
+				<description><![CDATA[Voters across Taiwan have cast ballots for mayors, council members and other local leaders.]]></description>
+				<pubDate>Sat, 28 Nov 2026 12:36:19 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1795866589</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5193260</post-id>			</item>
+<item>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss</link>
+				<title>Tarantulas, scorpions and more found in luggage at Peru airport</title>
+				<description><![CDATA[Tarantulas, scorpions and more found in luggage at Peru airport]]></description>
+				<pubDate>Sat, 28 Nov 2026 12:21:52 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1795868313</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5193260</post-id>			</item>
+<item>
+				<link>https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss</link>
+				<title>Manchester United vs Brentford LIVE: Premier League</title>
+				<description><![CDATA[Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.]]></description>
+				<pubDate>Sat, 28 Nov 2026 12:06:46 +0000</pubDate>
+				<category>Sport</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1795864510</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5193260</post-id>			</item>
+<item>
+				<link>https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss</link>
+				<title>India fumble chances as New Zealand finish day two on top in Christchurch</title>
+				<description><![CDATA[India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps&#039; first innings 356.]]></description>
+				<pubDate>Sat, 28 Nov 2026 11:54:40 +0000</pubDate>
+				<category>Sport</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1795865875</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5193260</post-id>			</item>
+<item>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss</link>
+				<title>Security tries to remove Palestinian flag at Selfridges on Black Friday</title>
+				<description><![CDATA[Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.]]></description>
+				<pubDate>Sat, 28 Nov 2026 11:30:07 +0000</pubDate>
+				<category>Show Types</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1795863693</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5193260</post-id>			</item>
+			</channel>
+</rss>

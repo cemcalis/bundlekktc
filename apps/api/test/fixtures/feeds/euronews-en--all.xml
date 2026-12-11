@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Latest News From Euronews | Euronews RSS</title>
+  <link>https://www.euronews.com</link>
+  <language>en</language>
+  <description>Latest news from Euronews</description>
+  <copyright>Euronews 2026</copyright>
+  <lastBuildDate>Sat, 28 Nov 2026 13:35:55 +0100</lastBuildDate>
+  <pubDate>Sat, 28 Nov 2026 13:35:55 +0100</pubDate>
+  <ttl>30</ttl>
+  <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
+  <image>
+   <url>https://www.euronews.com/images/logos/euronews_flatblue.png</url>
+   <title>Latest News From Euronews | Euronews RSS</title>
+   <link>https://www.euronews.com</link>
+  </image>
+  <item>
+   <title>Capsized tanker carrying 7,000 tonnes of diesel in Spain to be towed ‘immediately’ amid spill fears</title>
+   <link>https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill</link>
+   <guid>https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill</guid>
+   <pubDate>Sat, 28 Nov 2026 13:35:55 +0100</pubDate>
+   <description>The ship, carrying about 7,000 tonnes of diesel, will be towed on its side despite objections from regional officials and could reach the Spanish port of Cartagena as early as Monday.</description>
+  </item>
+<item>
+   <title>US military denied any issues with computing platform after hack reported</title>
+   <link>https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported</link>
+   <guid>https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported</guid>
+   <pubDate>Sat, 28 Nov 2026 12:06:45 +0100</pubDate>
+   <description>Without denying having been hacked, the US military said its Cloud One computer platform was secured following media reports of US Air Force platform hack.</description>
+  </item>
+<item>
+   <title>Latest news bulletin | November 28th, 2026 – Midday</title>
+   <link>https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday</link>
+   <guid>https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday</guid>
+   <pubDate>Sat, 28 Nov 2026 12:00:15 +0100</pubDate>
+   <description>Catch up with the most important stories from around Europe and beyond this November 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.</description>
+  </item>
+<item>
+   <title>Australia's conservatives hope for victory in trendsetting state</title>
+   <link>https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state</link>
+   <guid>https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state</guid>
+   <pubDate>Sat, 28 Nov 2026 11:05:15 +0100</pubDate>
+   <description>Victoria's state election could deal a blow to the Prime Minister's Labor party that has been ruling the region for 12 years, in favour of the country's conservatives.</description>
+  </item>
+<item>
+   <title>Putin unveils Russia's newest nuclear-powered submarine</title>
+   <link>https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine</link>
+   <guid>https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine</guid>
+   <pubDate>Sat, 28 Nov 2026 09:40:27 +0100</pubDate>
+   <description>Russian President Vladimir Putin attends a flag-raising ceremony for the nuclear-powered submarine Perm, as Russia plans to expand its submarine fleet.</description>
+  </item>
+ </channel>
+</rss>

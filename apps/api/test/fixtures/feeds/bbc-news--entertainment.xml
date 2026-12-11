@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Culture]]></description>
+        <link>https://www.bbc.co.uk/news/entertainment_and_arts</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/entertainment_and_arts</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:02:48 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Carly Rae Jepsen's viral hit proves what fans knew all along]]></title>
+            <description><![CDATA[The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq3dgp88p744o#0</guid>
+            <pubDate>Sat, 28 Nov 2026 03:03:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f840/live/b254cec0-e9b9-11f1-8d2a-f5d2aabc11cb.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Jake Bugg reflects on 'vulnerable' new album he almost didn't release]]></title>
+            <description><![CDATA[The singer, who had a number one with his first album, says his latest reflects tough years since.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqlymzvgvzyro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlymzvgvzyro#0</guid>
+            <pubDate>Sat, 28 Nov 2026 07:44:01 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/500b/live/b7fa69c0-e8f1-11f1-8808-1d4222955d7e.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Actor and comedian PJ Gallagher dies aged 51]]></title>
+            <description><![CDATA[PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwp83j2k31g3o#0</guid>
+            <pubDate>Sat, 28 Nov 2026 10:17:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99b7/live/11b79e90-eb0b-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA['We have no interest in hearing from Huw Edwards', Downing Street says]]></title>
+            <description><![CDATA[There has been a backlash against new interviews with the disgraced former BBC News presenter.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#0</guid>
+            <pubDate>Fri, 27 Nov 2026 14:33:10 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d51b/live/6e67b490-ea66-11f1-a828-d384c0290f6b.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Dec Donnelly says I'm a Celebrity tension 'became much bigger deal than it should have']]></title>
+            <description><![CDATA[The co-hosts discussed tensions that flared between Mariella Frostrup and AJ Odudu on the show.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c65y1k8qx7q4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c65y1k8qx7q4o#0</guid>
+            <pubDate>Fri, 27 Nov 2026 14:06:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90cf/live/ea63a4e0-ea53-11f1-b220-b9f21129b546.jpg"/>
+        </item>
+    </channel>
+</rss>

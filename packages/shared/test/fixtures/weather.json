@@ -1,0 +1,32 @@
+{
+  "district": "girne",
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "current": {
+    "tempC": 18.4,
+    "feelsLikeC": 17.9,
+    "humidityPct": 64,
+    "windKph": 12,
+    "condition": "partly-cloudy",
+    "conditionLabel": "Parçalı bulutlu"
+  },
+  "hourly": [
+    {
+      "at": "2026-11-26T09:40:00.000Z",
+      "tempC": 18,
+      "condition": "partly-cloudy",
+      "precipProbPct": 10
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-11-26",
+      "minC": 12,
+      "maxC": 19,
+      "condition": "cloudy",
+      "precipProbPct": 20
+    }
+  ]
+}

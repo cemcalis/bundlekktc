@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>en</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4141357</guid>
+      <link>https://www.aa.com.tr/en/turkiye/turkiye-s-foreign-minister-urges-muslim-world-to-help-shape-emerging-international-order/4141357</link>
+      <title>Türkiye’s foreign minister urges Muslim world to help shape emerging international order</title>
+      <description>‘If we hesitate and stand still, others will decide our future for us,’ Hakan Fidan says at Al Sharq Forum in Istanbul</description>
+      <pubDate>Sat, 28 Nov 2026 14:44:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_8ed2e43e94d0dfd94e33ba1357b6a833.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141308</guid>
+      <link>https://www.aa.com.tr/en/turkiye/turkish-naval-task-group-trains-libyan-naval-academy-students/4141308</link>
+      <title>Turkish naval task group trains Libyan Naval Academy students</title>
+      <description>‘Certificates were presented to the students upon completion of the training,’ ministry says</description>
+      <pubDate>Sat, 28 Nov 2026 13:19:41 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_6c446bebbf191b08955b3762ca292035.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141290</guid>
+      <link>https://www.aa.com.tr/en/turkiye/children-take-over-roles-at-turkish-museum-honoring-ancient-city-of-troy/4141290</link>
+      <title>Children take over roles at Turkish museum honoring ancient city of Troy</title>
+      <description>At site of fabled Trojan War, young people age 9 to 12 take on roles including museum director, security officer, restoration specialist, archaeologist, and tour guide</description>
+      <pubDate>Sat, 28 Nov 2026 12:58:15 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_a868189673090770627609b16fc2af23.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141088</guid>
+      <link>https://www.aa.com.tr/en/turkiye/children-found-safe-after-search-for-missing-vehicle-in-turkiyes-northern-bolu-province/4141088</link>
+      <title>Children found safe after search for missing vehicle in Türkiye's northern Bolu province</title>
+      <description>Family, Social Services minister says all 13 people in vehicle, including 10 girls, 3 staff in good health</description>
+      <pubDate>Sat, 28 Nov 2026 02:45:22 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_716ba1dcc6258e730ede75ad73b46d0e.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4140961</guid>
+      <link>https://www.aa.com.tr/en/turkiye/poland-looks-to-turkiye-as-model-for-domestic-defense-production/4140961</link>
+      <title>Poland looks to Türkiye as model for domestic defense production</title>
+      <description>Polish deputy defense minister tours Turkish defense plants, says local procurement can strengthen security and support Poland’s economy</description>
+      <pubDate>Fri, 27 Nov 2026 23:19:45 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/27/thumbs_b_c_4c4f00fccbb59e14aa07a9e4ab92e183.jpg</image>
+    </item>
+  </channel>
+</rss>

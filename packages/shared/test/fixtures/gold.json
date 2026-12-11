@@ -1,0 +1,14 @@
+{
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "items": [
+    {
+      "kind": "gram",
+      "buy": 5400,
+      "sell": 5450,
+      "changePct": -0.3
+    }
+  ]
+}

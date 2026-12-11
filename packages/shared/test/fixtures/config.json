@@ -1,0 +1,137 @@
+{
+  "apiVersion": "0.1.0",
+  "serverTime": "2026-11-26T09:40:00.000Z",
+  "brand": {
+    "name": "Ada",
+    "taglineTr": "Adanın nabzı, cebinde.",
+    "taglineEn": "The island's pulse, in your pocket.",
+    "domain": "adahaber.example",
+    "socials": {
+      "instagram": "https://instagram.com/adahaber.example"
+    }
+  },
+  "timeZone": "Europe/Nicosia",
+  "locales": [
+    {
+      "code": "tr",
+      "nativeName": "Türkçe",
+      "dir": "ltr",
+      "complete": true
+    },
+    {
+      "code": "ar",
+      "nativeName": "العربية",
+      "dir": "rtl",
+      "complete": false
+    }
+  ],
+  "defaultLocale": "tr",
+  "regions": [
+    {
+      "id": "kktc",
+      "label": {
+        "tr": "KKTC",
+        "en": "Northern Cyprus"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "slug": "gundem",
+      "label": {
+        "tr": "Gündem",
+        "en": "News"
+      },
+      "colorKey": "category.gundem",
+      "icon": "newspaper"
+    }
+  ],
+  "districts": [
+    {
+      "id": "girne",
+      "kind": "district",
+      "label": {
+        "tr": "Girne",
+        "en": "Kyrenia"
+      },
+      "parent": "girne",
+      "lat": 35.3396,
+      "lon": 33.3205
+    }
+  ],
+  "topics": [
+    {
+      "slug": "saglik",
+      "kind": "theme",
+      "label": {
+        "tr": "Sağlık",
+        "en": "Health"
+      }
+    }
+  ],
+  "tabs": [
+    {
+      "id": "akis",
+      "enabled": true
+    },
+    {
+      "id": "rehber",
+      "enabled": true
+    },
+    {
+      "id": "kesfet",
+      "enabled": true
+    },
+    {
+      "id": "kisa",
+      "enabled": false
+    },
+    {
+      "id": "ara",
+      "enabled": true
+    },
+    {
+      "id": "ben",
+      "enabled": true
+    }
+  ],
+  "features": {
+    "askNews": false,
+    "shortMode": false,
+    "pushMobile": true,
+    "pushWeb": false,
+    "digestAudio": true,
+    "ads": false,
+    "sponsors": false,
+    "electionMode": false,
+    "aiSummaries": true,
+    "analytics": true
+  },
+  "electionBanner": null,
+  "minVersions": {
+    "ios": "1.0.0",
+    "android": "1.0.0",
+    "web": null
+  },
+  "limits": {
+    "excerptDisplay": 180,
+    "maxPushPerDay": 3,
+    "historyMax": 200,
+    "bookmarksMax": 500
+  },
+  "outbound": {
+    "rel": "noopener",
+    "utm": {
+      "utm_source": "ada",
+      "utm_medium": "referral",
+      "utm_campaign": "news"
+    }
+  },
+  "legal": {
+    "privacy": "/gizlilik",
+    "terms": "/kullanim-kosullari"
+  },
+  "publicKeys": {
+    "vapid": null
+  }
+}

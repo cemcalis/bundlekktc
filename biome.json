@@ -1,0 +1,79 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "vcs": {
+    "enabled": false
+  },
+  "files": {
+    "includes": [
+      "apps/**",
+      "packages/**",
+      "scripts/**",
+      ".github/**",
+      "*.json",
+      "*.mjs",
+      "*.ts",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/.next-*",
+      "!**/features/legal/generated.json",
+      "!**/dist-native",
+      "!**/*.md",
+      "!**/build",
+      "!**/.next",
+      "!**/.expo",
+      "!**/.turbo",
+      "!**/coverage",
+      "!**/.tmp",
+      "!**/.locks",
+      "!**/fixtures",
+      "!**/data",
+      "!docs/design/samples",
+      "!packages/design-tokens/src/tokens.css",
+      "!**/next-env.d.ts",
+      "!**/expo-env.d.ts",
+      "!**/*.tsbuildinfo",
+      "!pnpm-lock.yaml",
+      "!apps/mobile/assets",
+      "!**/apps/mobile/ios",
+      "!**/apps/mobile/android",
+      "!**/dist-release",
+      "!apps/web/public"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 110
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double",
+      "semicolons": "always"
+    }
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "style": {
+        "noNonNullAssertion": "off"
+      },
+      "suspicious": {
+        "noExplicitAny": "warn"
+      }
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  }
+}

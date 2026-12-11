@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Kıbrısın Sesi Gazetesi</title>
+    <link>https://www.kibrisinsesi.com</link>
+    <description>Kıbrısın Sesi Gazetesi</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.kibrisinsesi.com/rss" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2024. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:34 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.kibrisinsesi.com/rss"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü dolayısıyla yürüyüş düzenlendi]]></title>
+      <link>https://www.kibrisinsesi.com/kadina-yonelik-siddete-karsi-uluslararasi-mucadele-gunu-dolayisiyla-yuruyus-duzenlendi</link>
+      <atom:link rel="self" href="https://www.kibrisinsesi.com/kadina-yonelik-siddete-karsi-uluslararasi-mucadele-gunu-dolayisiyla-yuruyus-duzenlendi" type="application/rss+xml"/>
+      <description><![CDATA["Kadına şiddete karşı önleyici ve etkili politikalar ile önlemler hayata geçirilmeli"]]></description>
+      <category>Haberler</category>
+      <guid>https://www.kibrisinsesi.com/kadina-yonelik-siddete-karsi-uluslararasi-mucadele-gunu-dolayisiyla-yuruyus-duzenlendi</guid>
+      <pubDate>Wed, 25 Nov 2026 22:04:00 +0300</pubDate>
+      <enclosure url="https://kibrisinsesicom.teimg.com/crop/1280x720/kibrisinsesi-com/uploads/2026/11/kibrisin-sesi-40-4.jpg" type="image/jpeg" length="50724"/>
+    </item>
+    <item>
+      <title><![CDATA[Kıbrıs'ta Ali Poyrazoğlu rüzgarı: Sahnede kapalı gişe, Actada'da ustalık dersi]]></title>
+      <link>https://www.kibrisinsesi.com/kibrista-ali-poyrazoglu-ruzgari-sahnede-kapali-gise-actadada-ustalik-dersi</link>
+      <atom:link rel="self" href="https://www.kibrisinsesi.com/kibrista-ali-poyrazoglu-ruzgari-sahnede-kapali-gise-actadada-ustalik-dersi" type="application/rss+xml"/>
+      <description><![CDATA[Türk tiyatrosunun usta ismi Ali Poyrazoğlu, ACTADA Sanat Akademisi organizasyonuyla Kuzey Kıbrıs Türk Cumhuriyeti’nde sanatseverlerle buluştu. Kapalı gişe gerçekleşen gösterinin ardından Poyrazoğlu, akademi öğrencilerine özel oyunculuk eğitimi verdi.]]></description>
+      <category>Haberler</category>
+      <guid>https://www.kibrisinsesi.com/kibrista-ali-poyrazoglu-ruzgari-sahnede-kapali-gise-actadada-ustalik-dersi</guid>
+      <pubDate>Wed, 25 Nov 2026 20:53:00 +0300</pubDate>
+      <enclosure url="https://kibrisinsesicom.teimg.com/crop/1280x720/kibrisinsesi-com/uploads/2026/11/kibrisin-sesi-39-5.jpg" type="image/jpeg" length="42652"/>
+    </item>
+    <item>
+      <title><![CDATA[Akpınar: “Üniversitelerimizin sayısı azalacak”]]></title>
+      <link>https://www.kibrisinsesi.com/akpinar-universitelerimizin-sayisi-azalacak</link>
+      <atom:link rel="self" href="https://www.kibrisinsesi.com/akpinar-universitelerimizin-sayisi-azalacak" type="application/rss+xml"/>
+      <description><![CDATA[Demokrat Parti (DP) Genel Sekreteri ve Girne Milletvekili adayı Serhat Akpınar, üniversitelerin uluslararası alanda rekabet edebilmesi için araştırma kapasitesini geliştirmesi gerektiğini belirterek, üniversite sayısında düşüş yaşanacağını kaydetti.]]></description>
+      <category>Haberler</category>
+      <guid>https://www.kibrisinsesi.com/akpinar-universitelerimizin-sayisi-azalacak</guid>
+      <pubDate>Wed, 25 Nov 2026 20:42:00 +0300</pubDate>
+      <enclosure url="https://kibrisinsesicom.teimg.com/crop/1280x720/kibrisinsesi-com/uploads/2026/11/kibrisin-sesi-38-5.jpg" type="image/jpeg" length="70503"/>
+    </item>
+    <item>
+      <title><![CDATA[Erbildim: “Kadına yönelik şiddet, hepimizin meselesidir”]]></title>
+      <link>https://www.kibrisinsesi.com/erbildim-kadina-yonelik-siddet-hepimizin-meselesidir</link>
+      <atom:link rel="self" href="https://www.kibrisinsesi.com/erbildim-kadina-yonelik-siddet-hepimizin-meselesidir" type="application/rss+xml"/>
+      <description><![CDATA[Ulusal Birlik Partisi (UBP) Lapta-Alsancak-Çamlıbel (LAÇ) Belediye Başkan Adayı İbrahim Erbildim, kadına yönelik şiddetin yalnızca kadınların değil, herkesin meselesi olduğunu belirtti.]]></description>
+      <category>Haberler</category>
+      <guid>https://www.kibrisinsesi.com/erbildim-kadina-yonelik-siddet-hepimizin-meselesidir</guid>
+      <pubDate>Wed, 25 Nov 2026 20:22:00 +0300</pubDate>
+      <enclosure url="https://kibrisinsesicom.teimg.com/crop/1280x720/kibrisinsesi-com/uploads/2026/11/kibrisin-sesi-37-5.jpg" type="image/jpeg" length="50715"/>
+    </item>
+    <item>
+      <title><![CDATA[Uluslararası Af Örgütü: İsrail Gazze'de kadınlar ve kız çocuklarını sistematik zararlara maruz bıraktı]]></title>
+      <link>https://www.kibrisinsesi.com/uluslararasi-af-orgutu-israil-gazzede-kadinlar-ve-kiz-cocuklarini-sistematik-zararlara-maruz-birakti</link>
+      <atom:link rel="self" href="https://www.kibrisinsesi.com/uluslararasi-af-orgutu-israil-gazzede-kadinlar-ve-kiz-cocuklarini-sistematik-zararlara-maruz-birakti" type="application/rss+xml"/>
+      <description><![CDATA[Uluslararası Af Örgütü, İsrail'in işgali altındaki Gazze Şeridi'nde Filistinlilere yönelik sürdürdüğü soykırımın kadınlar ve kız çocukları üzerindeki etkilerine ilişkin hazırladığı 135 sayfalık yeni raporu kamuoyuyla paylaştı.]]></description>
+      <category>Haberler</category>
+      <guid>https://www.kibrisinsesi.com/uluslararasi-af-orgutu-israil-gazzede-kadinlar-ve-kiz-cocuklarini-sistematik-zararlara-maruz-birakti</guid>
+      <pubDate>Wed, 25 Nov 2026 20:11:00 +0300</pubDate>
+      <enclosure url="https://kibrisinsesicom.teimg.com/crop/1280x720/kibrisinsesi-com/uploads/2026/11/kibrisin-sesi-36-7.jpg" type="image/jpeg" length="96848"/>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,48 @@
+import type { Entries } from "./define";
+
+export const discoverStrings = {
+  "discover.title": ["Keşfet", "Discover"],
+  "discover.subtitle": [
+    "Takip ettiğiniz kaynaklar ve konularla akışınızı şekillendirin.",
+    "Shape your feed with the sources and topics you follow.",
+  ],
+  "discover.places": ["Yerler", "Places"],
+  "discover.topics": ["Konular", "Topics"],
+  "discover.sources": ["Kaynaklar", "Sources"],
+  "discover.myFollows": ["Takip ettiklerim", "Following"],
+  "discover.segment.places": ["Yerler", "Places"],
+  "discover.segment.topics": ["Konular", "Topics"],
+  "discover.segment.sources": ["Kaynaklar", "Sources"],
+  "discover.followsEmpty": [
+    "Henüz kimseyi takip etmiyorsunuz. Aşağıdan seçin.",
+    "You are not following anything yet. Pick below.",
+  ],
+  "discover.sourceKind.newspaper": ["Gazete", "Newspaper"],
+  "discover.sourceKind.agency": ["Ajans", "Agency"],
+  "discover.sourceKind.broadcaster": ["TV / Radyo", "Broadcast"],
+  "discover.sourceKind.portal": ["Haber sitesi", "News site"],
+  "discover.sourceKind.official": ["Resmî kurum", "Official"],
+  "discover.sourceKind.other": ["Diğer", "Other"],
+  "discover.muteAuthor": ["Bu yazarın haberlerini gösterme", "Hide stories by this author"],
+  "discover.unmuteAuthor": ["Gizlendi. Tekrar göstermek için dokunun", "Hidden. Tap to show again"],
+  "discover.muteSource": ["Bu kaynağın haberlerini gösterme", "Hide stories from this source"],
+  "discover.unmuteSource": ["Gizlendi. Tekrar göstermek için dokunun", "Hidden. Tap to show again"],
+  "discover.gamesHint": ["Kelime, eşleştirme ve bilmece", "Words, matching and riddles"],
+  "discover.kisaHint": ["Haberleri kaydırarak tek tek oku", "Swipe through stories one by one"],
+  "discover.storeHint": ["Yayıncıları ve paketleri takip et", "Follow publishers and packages"],
+  "discover.hubEmpty": ["Bu başlıkta henüz haber yok.", "No stories here yet."],
+  "discover.sourceArticles": ["Son haberler", "Latest from this source"],
+  "discover.followed": ["Takibe alındı", "Followed"],
+  "discover.unfollowed": ["Takipten çıkarıldı", "Unfollowed"],
+  "following.title": ["Takip ettiklerim", "Following"],
+  "following.empty": [
+    "Takip ettiğiniz kaynak, konu ya da ilçe yok.",
+    "You do not follow any sources, topics or districts yet.",
+  ],
+  "following.forYou": ["Bana özel", "For you"],
+  "following.forYouEmpty": [
+    "Takip ettikçe bu akış sana göre şekillenir.",
+    "This feed adapts as you follow things.",
+  ],
+  "following.explore": ["Keşfet’e git", "Go to Discover"],
+} satisfies Entries;

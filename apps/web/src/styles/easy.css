@@ -1,0 +1,289 @@
+/*
+ * Kolay mod (senior mode), web. Active when <html data-easy="1"> (cookie ada-easy, set by
+ * features/settings/easy-mode.ts and the static pre-paint script in the locale layout).
+ * Rules (docs/ACCESSIBILITY.md): text 1.25x / 1.5x / 1.75x, AAA ink, 56 px targets, no motion,
+ * solid surfaces, one column, 3-4 big labelled tabs and an always-visible back button.
+ * Only token variables and color-mix of tokens: no colour literals. Logical properties only.
+ * The doubled attribute selector beats the theme blocks of tokens.css (specificity 0,2,1).
+ */
+html[data-easy="1"][data-easy="1"] {
+  --ada-easy-scale: 1.25;
+  --ada-easy-scale-h: calc(1 + (var(--ada-easy-scale) - 1) * 0.6);
+  --ada-easy-tap: 56px;
+}
+/* Tailwind spacing is rem-based and follows the root size; the page gutter is px: keep them equal so "-mx-4" bleeds never overflow. */
+html[data-easy="1"][data-easy="1"] {
+  --ada-gutter: 1rem;
+}
+html[data-easy="1"][data-easy-scale="1.5"] {
+  --ada-easy-scale: 1.5;
+}
+html[data-easy="1"][data-easy-scale="1.75"] {
+  --ada-easy-scale: 1.75;
+}
+
+/* ---- text: rem-based utilities follow the root size, token roles are scaled one by one ---- */
+html[data-easy="1"] {
+  font-size: calc(100% * var(--ada-easy-scale, 1));
+}
+html[data-easy="1"] body {
+  font-size: calc(var(--ada-type-body-size) * var(--ada-easy-scale, 1));
+  line-height: 1.55;
+}
+
+html[data-easy="1"] .ada-t-display {
+  font-size: calc(var(--ada-type-display-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-display-line) * var(--ada-easy-scale-h));
+}
+html[data-easy="1"] .ada-t-h1 {
+  font-size: calc(var(--ada-type-h1-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-h1-line) * var(--ada-easy-scale-h));
+}
+html[data-easy="1"] .ada-t-h2 {
+  font-size: calc(var(--ada-type-h2-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-h2-line) * var(--ada-easy-scale-h));
+}
+html[data-easy="1"] .ada-t-h3 {
+  font-size: calc(var(--ada-type-h3-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-h3-line) * var(--ada-easy-scale-h));
+}
+html[data-easy="1"] .ada-t-card-hero {
+  font-size: calc(var(--ada-type-card-hero-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-card-hero-line) * var(--ada-easy-scale-h));
+}
+html[data-easy="1"] .ada-t-card-title {
+  font-size: calc(var(--ada-type-card-title-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-card-title-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-card-compact {
+  font-size: calc(var(--ada-type-card-compact-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-card-compact-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-lead {
+  font-size: calc(var(--ada-type-lead-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-lead-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-body-lg {
+  font-size: calc(var(--ada-type-body-lg-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-body-lg-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-body {
+  font-size: calc(var(--ada-type-body-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-body-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-body-sm {
+  font-size: calc(var(--ada-type-body-sm-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-body-sm-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-label {
+  font-size: calc(var(--ada-type-label-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-label-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-label-sm {
+  font-size: calc(var(--ada-type-label-sm-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-label-sm-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-caption {
+  font-size: calc(var(--ada-type-caption-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-caption-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-overline {
+  font-size: calc(var(--ada-type-overline-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-overline-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-number {
+  font-size: calc(var(--ada-type-number-size) * var(--ada-easy-scale));
+  line-height: calc(var(--ada-type-number-line) * var(--ada-easy-scale));
+}
+html[data-easy="1"] .ada-t-number-lg {
+  font-size: calc(var(--ada-type-number-lg-size) * var(--ada-easy-scale-h));
+  line-height: calc(var(--ada-type-number-lg-line) * var(--ada-easy-scale-h));
+}
+
+/* fixed-px small labels (12/13 px chips) get a 14 px floor; the 11 px source monograms are decorative and keep their box */
+html[data-easy="1"] :is([class*="text-[0.8125rem]"], [class*="text-[0.875rem]"]) {
+  font-size: max(14px, 1em);
+}
+
+/* ---- AAA ink (7:1 on page and card in both themes; asserted by test/easy-mode.test.ts) ---- */
+html[data-easy="1"][data-easy-contrast="1"][data-easy="1"] {
+  --ada-text-3: var(--ada-text-2);
+  --ada-brand: var(--ada-brand-hover);
+  --ada-focus-ring: var(--ada-brand-hover);
+  --ada-border: color-mix(in srgb, var(--ada-text-2) 65%, var(--ada-bg));
+  --ada-border-strong: var(--ada-text-2);
+  --ada-breaking: color-mix(in srgb, var(--ada-breaking) 70%, var(--ada-text-1));
+  --ada-success: color-mix(in srgb, var(--ada-success) 65%, var(--ada-text-1));
+  --ada-info: color-mix(in srgb, var(--ada-info) 65%, var(--ada-text-1));
+  --ada-warning: var(--ada-text-1);
+  --ada-accent-text: color-mix(in srgb, var(--ada-accent-text) 60%, var(--ada-text-1));
+}
+
+/* ---- big, obvious targets ---- */
+html[data-easy="1"]
+  :is(
+    button,
+    [role="button"],
+    [role="tab"],
+    [role="menuitem"],
+    summary,
+    select,
+    input:not([type="checkbox"], [type="radio"], [type="hidden"]),
+    nav a,
+    .ada-chip,
+    .ada-press
+  ) {
+  min-block-size: var(--ada-easy-tap);
+}
+html[data-easy="1"] :is(button, [role="button"], [role="tab"]):not(.ada-easy-keep) {
+  min-inline-size: var(--ada-easy-tap);
+}
+html[data-easy="1"] :focus-visible {
+  outline-width: 4px;
+  outline-offset: 3px;
+}
+
+/* ---- no motion, no parallax, no sheen ---- */
+html[data-easy="1"] *,
+html[data-easy="1"] *::before,
+html[data-easy="1"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-easy="1"] .ada-parallax {
+  transform: none !important;
+}
+
+/* ---- solid surfaces instead of glass (legible, no backdrop-filter) ---- */
+html[data-easy="1"] .ada-glass {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background-color: var(--glass-solid, var(--ada-surface));
+  background-image: none;
+  border-color: var(--ada-border-strong);
+}
+html[data-easy="1"] .ada-glass::before,
+html[data-easy="1"] body::before {
+  display: none;
+}
+
+/* ---- one column ---- */
+html[data-easy="1"] main ul.grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+html[data-easy="1"] .ada-hide-easy {
+  display: none !important;
+}
+
+/* ---- no sideways swiping: the highlights carousel becomes a plain list of three cards, the strip is dropped ---- */
+html[data-easy="1"] .ada-carousel {
+  flex-direction: column;
+  overflow: visible;
+  scroll-snap-type: none;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+html[data-easy="1"] .ada-carousel-slide {
+  flex-basis: auto;
+  inline-size: 100%;
+}
+html[data-easy="1"] .ada-carousel-slide:nth-child(n + 4) {
+  display: none;
+}
+html[data-easy="1"] .ada-carousel-nav {
+  display: none;
+}
+html[data-easy="1"] .ada-widgets-strip {
+  display: none;
+}
+
+/* ---- simplified navigation: the site header keeps logo + search, the category strip and extras give way to the big tabs ---- */
+html[data-easy="1"] header nav[aria-label] {
+  display: none;
+}
+html[data-easy="1"] body {
+  padding-block-end: calc(var(--ada-easy-tap) + 40px + env(safe-area-inset-bottom));
+}
+
+/* inside pages the big "Geri" bar is the only top bar (the logo row would stack a second one; home stays one tap away in the tabs) */
+html[data-easy="1"]:has(.ada-easy-back) .ada-header {
+  display: none;
+}
+.ada-easy-chrome {
+  display: none;
+}
+html[data-easy="1"] .ada-easy-chrome {
+  display: block;
+}
+.ada-easy-tabs {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: 0;
+  z-index: var(--ada-z-header, 40);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  background: var(--ada-surface);
+  border-block-start: 2px solid var(--ada-border-strong);
+}
+.ada-easy-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-block-size: 64px;
+  border-radius: 14px;
+  color: var(--ada-text-1);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  line-height: 1.15;
+  text-align: center;
+  text-decoration: none;
+}
+.ada-easy-tab[aria-current="page"] {
+  background: var(--ada-brand-soft);
+  color: var(--ada-brand-soft-text);
+  box-shadow: inset 0 0 0 2px var(--ada-brand);
+}
+.ada-easy-back {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: var(--ada-z-header, 40);
+  background: var(--ada-surface);
+  border-block-end: 2px solid var(--ada-border-strong);
+  padding: 6px 12px;
+}
+.ada-easy-back button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-block-size: var(--ada-easy-tap, 56px);
+  padding-inline: 18px;
+  border-radius: 999px;
+  border: 2px solid var(--ada-brand);
+  color: var(--ada-brand);
+  font-weight: 700;
+  background: var(--ada-surface);
+}
+@media (min-width: 1024px) {
+  .ada-easy-tabs {
+    max-inline-size: 640px;
+    margin-inline: auto;
+    inset-inline: 0;
+    border-radius: 20px 20px 0 0;
+    border-inline: 2px solid var(--ada-border-strong);
+  }
+}
+
+/* ---- read-aloud: a big block in Kolay mod; hidden when read-aloud is switched off ---- */
+html[data-easy="1"] .ada-listen {
+  min-block-size: 72px;
+  inline-size: 100%;
+  font-size: 1.25rem;
+}
+html[data-easy="1"]:not([data-easy-read="1"]) .ada-listen-wrap {
+  display: none;
+}

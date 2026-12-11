@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+     xmlns:admin="http://webns.net/mvcb/"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+    <title>Cyprus Today Online &#45; : News</title>
+    <link>https://cyprustodayonline.com/rss/category/news</link>
+    <description>Cyprus Today Online &#45; : News</description>
+    <dc:language>en</dc:language>
+    <dc:creator></dc:creator>
+    <dc:rights> © Copyright 1994&#45;2020 CyprusToday Kıbrıs Yeşil Vatan Medya LTD (KIBRIS)</dc:rights>
+
+    <item>
+        <title>Üstel unveils plan to move military barracks from Famagusta seafront</title>
+        <link>https://cyprustodayonline.com/ustel-unveils-plan-to-move-military-barracks-from-famagusta-seafront</link>
+        <guid>https://cyprustodayonline.com/ustel-unveils-plan-to-move-military-barracks-from-famagusta-seafront</guid>
+        <description><![CDATA[ Prime Minister Ünal Üstel has unveiled plans to relocate military barracks from Famagusta’s seafront as part of a development project aimed at improving public access to the coast and bringing more visitors into the city centre. ]]></description>
+        <enclosure url="http://cyprustodayonline.com/uploads/images/image_750x_6b05524bbd1bd.jpg" length="61171" type="image/jpeg"/>
+        <pubDate>Tue, 24 Nov 2026 11:01:06 +0200</pubDate>
+        <dc:creator></dc:creator>
+    </item>
+
+    <item>
+        <title>London Turkish Music Choir performs in Baku</title>
+        <link>https://cyprustodayonline.com/london-turkish-music-choir-performs-in-baku</link>
+        <guid>https://cyprustodayonline.com/london-turkish-music-choir-performs-in-baku</guid>
+        <description><![CDATA[ The London Turkish Music Choir performed in Azerbaijan’s capital on November 19 as part of celebrations marking the 43rd anniversary of the founding of the Turkish Republic of Northern Cyprus and the sixth anniversary of Azerbaijan’s victory in Karabakh. ]]></description>
+        <enclosure url="http://cyprustodayonline.com/uploads/images/image_750x_6b053c314db27.jpg" length="55883" type="image/jpeg"/>
+        <pubDate>Tue, 24 Nov 2026 09:27:39 +0200</pubDate>
+        <dc:creator></dc:creator>
+    </item>
+
+    <item>
+        <title>Women entrepreneurs share experiences at packed KTTO event</title>
+        <link>https://cyprustodayonline.com/women-entrepreneurs-share-experiences-at-packed-ktto-event</link>
+        <guid>https://cyprustodayonline.com/women-entrepreneurs-share-experiences-at-packed-ktto-event</guid>
+        <description><![CDATA[ Women entrepreneurs came together at the Turkish Cypriot Chamber of Commerce (KTTO) to discuss the challenges of running a business while juggling responsibilities at work, at home and in their communities. ]]></description>
+        <enclosure url="http://cyprustodayonline.com/uploads/images/image_750x_6b002bfb27c1d.jpg" length="66142" type="image/jpeg"/>
+        <pubDate>Fri, 20 Nov 2026 13:17:59 +0200</pubDate>
+        <dc:creator></dc:creator>
+    </item>
+
+    <item>
+        <title>Gülbahar asks Erhürman how he can reach a deal over Cyprus security</title>
+        <link>https://cyprustodayonline.com/gulbahar-asks-erhurman-how-he-can-reach-a-deal-over-cyprus-security</link>
+        <guid>https://cyprustodayonline.com/gulbahar-asks-erhurman-how-he-can-reach-a-deal-over-cyprus-security</guid>
+        <description><![CDATA[ National Struggle Foundation chairman Aziz Gülbahar has put 10 questions to President Tufan Erhürman, asking how he intends to reach a Cyprus agreement with Greek Cypriot leader Nikos Christodoulides when Athens is calling for the withdrawal of Turkish troops and an end to Türkiye’s role as a guarantor. ]]></description>
+        <enclosure url="http://cyprustodayonline.com/uploads/images/image_750x_6afefe5c88437.jpg" length="33103" type="image/jpeg"/>
+        <pubDate>Thu, 19 Nov 2026 15:49:20 +0200</pubDate>
+        <dc:creator></dc:creator>
+    </item>
+
+    <item>
+        <title>Ertuğruloğlu slams Christodoulides&apos; football match proposal as hypocritical</title>
+        <link>https://cyprustodayonline.com/ertugruloglu-slams-christodoulides-football-match-proposal-as-hypocritical</link>
+        <guid>https://cyprustodayonline.com/ertugruloglu-slams-christodoulides-football-match-proposal-as-hypocritical</guid>
+        <description><![CDATA[ Foreign Minister Tahsin Ertuğruloğlu has criticised Greek Cypriot leader Nikos Christodoulides&#039; proposal for a friendly football match between young people from the two communities, describing it as hypocritical given the restrictions faced by Turkish Cypriot athletes. ]]></description>
+        <enclosure url="http://cyprustodayonline.com/uploads/images/image_750x_6afecdb7e4108.jpg" length="54021" type="image/jpeg"/>
+        <pubDate>Thu, 19 Nov 2026 12:21:51 +0200</pubDate>
+        <dc:creator></dc:creator>
+    </item>
+    </channel>
+</rss>

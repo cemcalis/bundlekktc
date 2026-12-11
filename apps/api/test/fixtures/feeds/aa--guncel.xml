@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4141361</guid>
+      <link>https://www.aa.com.tr/tr/gundem/uluslararasi-karz-sempozyumu-istanbulda-basladi/4141361</link>
+      <title>Uluslararası Karz Sempozyumu İstanbul'da başladı</title>
+      <description>Karz müessesesinin teorik ve pratik boyutlarının, uluslararası akademik çalışmaların ve saha uygulamalarının ele alınacağı Uluslararası Karz Sempozyumu başladı.</description>
+      <pubDate>Sat, 28 Nov 2026 14:53:09 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_88bb0c471f42554d4950160da887c7ec.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141235</guid>
+      <link>https://www.aa.com.tr/tr/spor/tika-ve-ytb-stantlari-suudi-arabistandaki-etnospor-kultur-festivalinde-yogun-ilgi-gordu/4141235</link>
+      <title>TİKA ve YTB stantları Suudi Arabistan'daki Etnospor Kültür Festivali'nde yoğun ilgi gördü</title>
+      <description>Suudi Arabistan'daki Etnospor Kültür Festivali'nde Türk İşbirliği ve Koordinasyon Ajansı (TİKA) ve Yurt Dışı Türkler ve Akraba Topluluklar Başkanlığı (YTB) tarafından açılan stantlar, ziyaretçilerin uğrak noktalarından biri oldu.</description>
+      <pubDate>Sat, 28 Nov 2026 11:38:13 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_f8004c150bb87af795eabba4fe5c01ea.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141358</guid>
+      <link>https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-sorusturma-tamamlanma-asamasina-geldi/4141358</link>
+      <title>Adalet Bakanı Gürlek: Soruşturma tamamlanma aşamasına geldi</title>
+      <description>Adalet Bakanı Akın Gürlek, fon soruşturmasına ilişkin, "Soruşturmanın büyük oranda tamamlanma aşamasına geldiğini görüyoruz. İnşallah kısa sürede de iddianame aşamasına başlanacağını öngörüyoruz." dedi.</description>
+      <pubDate>Sat, 28 Nov 2026 14:44:33 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_778e60eafa07af187b1c84d1e6acf4d9.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141371</guid>
+      <link>https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-kuresel-guc-dengelerindeki-degisim-ele-alindi/4141371</link>
+      <title>Al Sharq Forum 2026'da küresel güç dengelerindeki değişim ele alındı</title>
+      <description>İstanbul'da düzenlenen Al Sharq Forum 2026'da küresel güç dengelerindeki değişim, uluslararası kuralları kimlerin belirlediği ve bu kurallar üzerinde etki yaratma fırsatları değerlendirildi.</description>
+      <pubDate>Sat, 28 Nov 2026 15:09:49 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_9c5dc1c73db224445ab33be615a0f313.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141389</guid>
+      <link>https://www.aa.com.tr/tr/spor/10-kar-spor-ida-ultra-kosusu-kazdaglarinda-basladi/4141389</link>
+      <title>"10. Kar Spor İda Ultra" koşusu Kazdağları'nda başladı</title>
+      <description>Türkiye'nin önemli patika koşu organizasyonlarından "Kar Spor İda Ultra" 10. kez doğaseverler ve sporcuların katılımıyla Kazdağları'nda başladı.</description>
+      <pubDate>Sat, 28 Nov 2026 15:34:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_0fe309de47c4250e71aba8d227885f0b.jpg</image>
+    </item>
+  </channel>
+</rss>

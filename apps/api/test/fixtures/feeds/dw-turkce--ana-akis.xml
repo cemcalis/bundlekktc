@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sy="http://purl.org/rss/modules/syndication/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dwsyn="http://rss.dw.com/syndication/dwsyn/">
+ <channel rdf:about="https://rss.dw.com/syndication/feeds/rss-tur-all.1495.rdf">
+  <description>Turkish Homepage</description>
+  <link>https://www.dw.com/s-655?maca=tur-rss-tur-all-1495-rdf</link>
+  <title>DW-WORLD´s Turkish Homepage</title>
+  <sy:updatePeriod>hourly</sy:updatePeriod>
+  <sy:updateFequency>4</sy:updateFequency>
+  <sy:updateBase>2002-05-01T00:00:00Z</sy:updateBase>
+  <dc:date>2026-11-28T12:57:59Z</dc:date>
+  <image rdf:resource="https://rss.dw.com/images/DW-L-RGB_whitebg.png"/>
+  <items>
+   <rdf:Seq>
+    <rdf:li rdf:resource="https://www.dw.com/tr/özgür-özel-için-fezleke-hazırlığı-dosya-ankara-ya-iletildi/a-80084881?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/i̇spanya-açıklarında-alabora-olan-türk-tankeri-çevre-felaketi-endişesine-yol-açtı/a-80084191?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/özgür-özel-4-aralık-ta-çok-önemli-bir-açıklama-yapacak/a-80084198?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/bolu-da-endişeli-bekleyiş-sona-erdi-10-kız-çocuğu-ve-üç-görevli-bulundu/a-80083677?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/tahir-elçi-cinayeti-11-yılda-neler-yaşandı/a-74927563?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/fon-krizi-ara-ödemeler-sonrası-yatırımcıları-ne-bekliyor/a-80075848?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/i̇mamoğlu-nun-35-yıllık-diploması-641-gündenasıl-iptal-edildi/a-80076918?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/mekke-i̇ttifakı-i̇slamabad-da-ortak-savunma-taahhüdü-gündemde/a-80076838?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/almanya-da-556-milyar-euroluk-2027-bütçesi-meclisten-geçti/a-80081038?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/dem-parti-den-mgk-sitemi-teyit-tespit-kararı-neden-çıkmadı/a-80080828?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/uefa-beşiktaş-hapoel-maçı-için-disiplin-soruşturması-başlattı/a-80075465?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/trump-tan-irak-ın-sınır-ve-petrol-sahası-adımına-destek/a-80077916?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/almanya-da-matbaa-aşırı-sağcı-gazeteyi-basmama-kararı-aldı/a-80075394?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/beşiktaş-ın-i̇srail-ekibiyle-maçı-gürcistan-la-ilişkileri-gerdi/a-80072446?maca=tur-rss-tur-all-1495-rdf"/>
+    <rdf:li rdf:resource="https://www.dw.com/tr/fon-paylaşımı-yapan-2-gazeteciye-tahliye-şaban-sevinç-ve-mustafa-balcı-49-gün-sonra-serbest/a-80072402?maca=tur-rss-tur-all-1495-rdf"/>
+   </rdf:Seq>
+  </items>
+ </channel>
+ <image rdf:about="https://rss.dw.com/images/DW-L-RGB_whitebg.png">
+  <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
+  <link>https://www.dw.com/s-655?maca=tur-rss-tur-all-1495-rdf</link>
+  <title>DW</title>
+  <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
+ </image>
+ <item rdf:about="https://www.dw.com/tr/özgür-özel-için-fezleke-hazırlığı-dosya-ankara-ya-iletildi/a-80084881?maca=tur-rss-tur-all-1495-rdf">
+  <title>Özgür Özel için fezleke hazırlığı: Dosya Ankara&apos;ya iletildi</title>
+  <link>https://www.dw.com/tr/özgür-özel-için-fezleke-hazırlığı-dosya-ankara-ya-iletildi/a-80084881?maca=tur-rss-tur-all-1495-rdf</link>
+  <description>İstanbul Cumhuriyet Başsavcılığı, Sarıgül soruşturması kapsamında Özgür Özel dahil beş Yeni Parti milletvekiline ilişkin dosyayı dokunulmazlıklarının kaldırılması amacıyla fezleke düzenlenmesi için Ankara&apos;ya gönderdi.</description>
+  <dc:date>2026-11-28T12:22:00Z</dc:date>
+  <dc:subject>GÜNDEM</dc:subject>
+  <dc:language>tr</dc:language>
+  <dwsyn:contentID>80084881</dwsyn:contentID>
+ </item>
+<item rdf:about="https://www.dw.com/tr/i̇spanya-açıklarında-alabora-olan-türk-tankeri-çevre-felaketi-endişesine-yol-açtı/a-80084191?maca=tur-rss-tur-all-1495-rdf">
+  <title>İspanya açıklarında alabora olan Türk tankeri çevre felaketi endişesine yol açtı</title>
+  <link>https://www.dw.com/tr/i̇spanya-açıklarında-alabora-olan-türk-tankeri-çevre-felaketi-endişesine-yol-açtı/a-80084191?maca=tur-rss-tur-all-1495-rdf</link>
+  <description>İspanya açıklarında alabora olan ve taşıdığı tonlarca motorinle birlikte büyük oranda batan Türk tankeri, çevre felaketi riski nedeniyle Cartagena Limanı&apos;na çekilecek.</description>
+  <dc:date>2026-11-28T10:18:00Z</dc:date>
+  <dc:subject>GÜNDEM</dc:subject>
+  <dc:language>tr</dc:language>
+  <dwsyn:contentID>80084191</dwsyn:contentID>
+ </item>
+<item rdf:about="https://www.dw.com/tr/özgür-özel-4-aralık-ta-çok-önemli-bir-açıklama-yapacak/a-80084198?maca=tur-rss-tur-all-1495-rdf">
+  <title>Özgür Özel 4 Aralık&apos;ta &quot;çok önemli bir açıklama&quot; yapacak</title>
+  <link>https://www.dw.com/tr/özgür-özel-4-aralık-ta-çok-önemli-bir-açıklama-yapacak/a-80084198?maca=tur-rss-tur-all-1495-rdf</link>
+  <description>Özgür Özel, Yeni Parti&apos;nin cumhurbaşkanı adayı konusunda 4 Aralık&apos;ta &quot;çok önemli bir açıklama&quot; yapacağını duyurdu. Özel, &quot;Ülke gündemini uzun süre meşgul edecek, sarsacak bir basın toplantısı yapacağım&quot; dedi.</description>
+  <dc:date>2026-11-28T10:07:00Z</dc:date>
+  <dc:subject>GÜNDEM</dc:subject>
+  <dc:language>tr</dc:language>
+  <dwsyn:contentID>80084198</dwsyn:contentID>
+ </item>
+<item rdf:about="https://www.dw.com/tr/bolu-da-endişeli-bekleyiş-sona-erdi-10-kız-çocuğu-ve-üç-görevli-bulundu/a-80083677?maca=tur-rss-tur-all-1495-rdf">
+  <title>Bolu&apos;da endişeli bekleyiş sona erdi: 10 kız çocuğu ve üç görevli bulundu</title>
+  <link>https://www.dw.com/tr/bolu-da-endişeli-bekleyiş-sona-erdi-10-kız-çocuğu-ve-üç-görevli-bulundu/a-80083677?maca=tur-rss-tur-all-1495-rdf</link>
+  <description>Bolu&apos;da doğa gezisinden dönerken kendilerinden haber alınamayan 14-17 yaşlarındaki 10 kız çocuğu ile üç görevliye arama kurtarma çalışmaları sonucunda sağ salim ulaşıldı.</description>
+  <dc:date>2026-11-28T08:29:00Z</dc:date>
+  <dc:subject>GÜNDEM</dc:subject>
+  <dc:language>tr</dc:language>
+  <dwsyn:contentID>80083677</dwsyn:contentID>
+ </item>
+<item rdf:about="https://www.dw.com/tr/tahir-elçi-cinayeti-11-yılda-neler-yaşandı/a-74927563?maca=tur-rss-tur-all-1495-rdf">
+  <title>Tahir Elçi cinayeti: 11 yılda neler yaşandı?</title>
+  <link>https://www.dw.com/tr/tahir-elçi-cinayeti-11-yılda-neler-yaşandı/a-74927563?maca=tur-rss-tur-all-1495-rdf</link>
+  <description>Diyarbakır Barosu eski Başkanı Tahir Elçi&apos;nin öldürülmesinin üzerinden 11 yıl geçti. Davada hiçbir sanık ceza almadı ve pek çok karanlık nokta aydınlatılmadı.</description>
+  <dc:date>2026-11-28T07:50:00Z</dc:date>
+  <dc:subject>GÜNDEM</dc:subject>
+  <dc:language>tr</dc:language>
+  <dwsyn:contentID>74927563</dwsyn:contentID>
+ </item>
+</rdf:RDF>

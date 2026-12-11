@@ -1,0 +1,13 @@
+# web-pages progress
+- real API (seeded temp DB .tmp/web-pages/ada.db, port 5871, pid in .tmp/web-pages/api.pid) works; no mock needed
+- read BRIEF/ARCH/DESIGN; next: lib/seo builders+tests, page routes
+- lib/seo (text,site,og,metadata,jsonld,JsonLd) + 20 vitest done; next: messages (Pages ns), pages
+- home + 5 hubs written (not yet typechecked); next: story, article, search, 404/410, messages
+- story+article components/pages written; next: search, messages, typecheck/build
+- search + Pages messages (tr/en) written; layout CLIENT_NAMESPACES += Pages (logged); next: typecheck, build, run
+- build OK; 404/308/410 verified via curl (410 via proxy HEAD check, lib/gone.ts); next: visual QA, lighthouse, tests for gone, REQUESTS
+- tiny foundation fix: StoryCard breaking chip self-start (was stretching full width)
+- tiny foundation fix: RegionSwitcher trigger shrink-0 whitespace-nowrap (mobile pill was squashed)
+- DONE. data: real API (seeded temp DB, ingest off). Lighthouse mobile: home perf84 a11y98 bp96 seo92 (canonical fail is localhost vs adahaber.example artefact; TBT from thumbhash re-decode, see REQUESTS); story 100/100/96/100; article 100/100/96/66 (seo 66 = intentional API noindex on article pages, canonical = story).
+- initial HTML proof: story h1=1 h2=7 JSON-LD x4 (NewsArticle, BreadcrumbList, Organization, WebPage) 49 internal links; article h1=1 h2=5 JSON-LD x4 41 links.
+- fixes: timeline raw ISO -> formatted; SearchBox listbox a11y lint; RegionSwitcher mobile squash. tests 55 pass, typecheck/build ok, logical-props ok, colors ok for web. samples: docs/design/samples/web-pages-*.png (tablet 768 not captured).

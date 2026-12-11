@@ -1,0 +1,60 @@
+{
+  "_doc": "Google Play Data safety answers and the manifest permissions they correspond to (app.config.ts android.permissions). Details: docs/RELEASE-ANDROID.md section 6.",
+  "collectsData": true,
+  "sharesData": false,
+  "encryptedInTransit": true,
+  "deletionRequestPossible": true,
+  "deletionUrlPath": "/gizlilik",
+  "directedAtChildren": false,
+  "collected": [
+    {
+      "category": "Device or other IDs",
+      "optional": true,
+      "purposes": ["App functionality"],
+      "note": "Anonymous device key and push token"
+    },
+    {
+      "category": "App activity > App interactions",
+      "optional": false,
+      "purposes": ["Analytics"],
+      "note": "Anonymous, rotating id"
+    },
+    {
+      "category": "App activity > In-app search history",
+      "optional": false,
+      "purposes": ["Analytics"],
+      "note": "Aggregated, privacy-filtered terms only"
+    },
+    {
+      "category": "App info and performance > none",
+      "optional": true,
+      "purposes": [],
+      "note": "No crash SDK; add if one is introduced"
+    },
+    {
+      "category": "User content > Other user-generated content",
+      "optional": true,
+      "purposes": ["App functionality"],
+      "note": "Ask-the-news questions and reports, after consent"
+    }
+  ],
+  "permissions": {
+    "declared": {
+      "android.permission.INTERNET": "load news",
+      "android.permission.POST_NOTIFICATIONS": "breaking-news push (runtime prompt on Android 13+, only when the user enables it)",
+      "android.permission.VIBRATE": "haptic feedback"
+    },
+    "blocked": [
+      "RECORD_AUDIO",
+      "CAMERA",
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE",
+      "SYSTEM_ALERT_WINDOW",
+      "READ_PHONE_STATE",
+      "ACCESS_FINE_LOCATION",
+      "ACCESS_COARSE_LOCATION"
+    ]
+  },
+  "contentRating": "Everyone / 3+ (news; no user chat; no ads)",
+  "newsAppDeclaration": "Play Console > App content > News apps: declare as a news app (aggregator, sources credited, contact + policy URL)."
+}

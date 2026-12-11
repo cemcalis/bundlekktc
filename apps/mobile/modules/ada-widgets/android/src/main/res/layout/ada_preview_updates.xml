@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@+id/ada_root"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@drawable/ada_widget_bg"
+  android:orientation="vertical"
+  android:padding="10dp">
+  <LinearLayout
+    android:id="@+id/ada_header"
+    android:layout_width="match_parent"
+    android:layout_height="36dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+    <ImageView
+      android:layout_width="16dp"
+      android:layout_height="16dp"
+      android:contentDescription="@null"
+      android:src="@drawable/ada_mark"
+      android:tint="@color/ada_brand" />
+    <TextView
+      android:id="@+id/ada_brand"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="6dp"
+      android:fontFamily="serif"
+      android:text="@string/app_brand_fallback"
+      android:textColor="@color/ada_text1"
+      android:textSize="15sp"
+      android:textStyle="bold" />
+    <TextView
+      android:id="@+id/ada_scope"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="8dp"
+      android:layout_weight="1"
+      android:ellipsize="end"
+      android:maxLines="1"
+      android:text="@string/ada_widget_updates_label"
+      android:textColor="@color/ada_text2"
+      android:textSize="12sp"
+      android:textStyle="bold" />
+    <TextView
+      android:id="@+id/ada_updated"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginEnd="4dp"
+      android:textColor="@color/ada_text3"
+      android:textSize="11sp" />
+    <TextView
+      android:id="@+id/ada_brief"
+      android:layout_width="wrap_content"
+      android:layout_height="32dp"
+      android:background="@drawable/ada_pill_bg"
+      android:gravity="center"
+      android:paddingStart="12dp"
+      android:paddingEnd="12dp"
+      android:text="@string/ada_brief"
+      android:textColor="@color/ada_brand"
+      android:textSize="12sp"
+      android:textStyle="bold" />
+    <ImageButton
+      android:id="@+id/ada_brief_icon"
+      android:layout_width="34dp"
+      android:layout_height="34dp"
+      android:background="@drawable/ada_pill_bg"
+      android:contentDescription="@string/ada_brief"
+      android:padding="8dp"
+      android:scaleType="fitCenter"
+      android:src="@drawable/ada_ic_brief"
+      android:tint="@color/ada_brand"
+      android:visibility="gone" />
+    <ImageButton
+      android:id="@+id/ada_refresh"
+      android:layout_width="38dp"
+      android:layout_height="38dp"
+      android:background="@null"
+      android:contentDescription="@string/ada_refresh"
+      android:padding="10dp"
+      android:scaleType="fitCenter"
+      android:src="@drawable/ada_ic_refresh"
+      android:tint="@color/ada_brand" />
+  </LinearLayout>
+  <LinearLayout
+    android:id="@+id/ada_rows"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:background="@drawable/ada_row_bg"
+    android:orientation="vertical"
+    android:padding="4dp">
+    <include layout="@layout/ada_item_update" />
+    <include layout="@layout/ada_item_update" />
+    <include layout="@layout/ada_item_update" />
+  </LinearLayout>
+  <LinearLayout
+    android:id="@+id/ada_empty"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:visibility="gone">
+    <ImageView
+      android:layout_width="28dp"
+      android:layout_height="28dp"
+      android:contentDescription="@null"
+      android:src="@drawable/ada_mark"
+      android:tint="@color/ada_brand" />
+    <TextView
+      android:id="@+id/ada_empty_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:fontFamily="serif"
+      android:textColor="@color/ada_text1"
+      android:textSize="15sp"
+      android:textStyle="bold" />
+    <TextView
+      android:id="@+id/ada_empty_sub"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textColor="@color/ada_text2"
+      android:textSize="12sp" />
+  </LinearLayout>
+</LinearLayout>

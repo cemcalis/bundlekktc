@@ -1,0 +1,15 @@
+{
+  "q": "gir",
+  "suggestions": [
+    {
+      "kind": "district",
+      "text": "Girne",
+      "path": "/ilce/girne"
+    },
+    {
+      "kind": "query",
+      "text": "girne belediyesi",
+      "path": null
+    }
+  ]
+}

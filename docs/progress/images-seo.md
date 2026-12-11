@@ -1,0 +1,9 @@
+- 2026-11-26 images-seo started. Read brief/arch. Plan: deps(sharp,thumbhash) -> contract/seo.ts -> images module -> seo core -> seo routes/feeds/sitemaps/indexnow -> seo-lint -> docs/SEO.md -> tests/verify.
+- images module code written (sign, disk-cache, process, service, routes). next: tests+verify images, then seo core
+- images: module + 31 tests green (unit, routes, SSRF, tamper, purge, backfill). NOTE autoload bug: ingest/cli/sources-add.ts calls process.exit when buildApp autoloads -> tests use miniApp. next: seo core (policy, slug, templates, seo-block, jsonld)
+- seo core written: policy.ts, slug.ts, text.ts, templates(+json), jsonld.ts, seo-block.ts. next: sitemap/feeds/indexnow/robots/routes/index, then tests, seo-lint, SEO.md
+- seo sitemap/feeds/indexnow/robots/index files exist (untested). next: typecheck, seo tests, seo-lint, SEO.md
+- seo tests (core, routes/feeds/sitemaps/indexnow) + images tests: 53 green. next: scripts/seo-lint.mjs (+test), SEO.md, verify (typecheck/biome/live curl)
+- seo-lint.mjs + 6 tests green, alias seo:lint added. next: SEO.md (verify google docs), typecheck, biome, live curl verify
+- SEO.md written. next: typecheck/biome/xmllint/live curl verify, REQUESTS/DEVIATIONS notes
+- DONE: all verified (xmllint image/news/index/day validate, live curl img 200/304/403, feeds). typecheck only fails in test/ai/pipeline.test (not mine)

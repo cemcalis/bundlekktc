@@ -1,0 +1,18 @@
+# mobile-foundation progress
+- [x] Read BRIEF/ARCHITECTURE/DESIGN, surveyed shared contract + tokens (2026-11-26)
+- [ ] deps installed
+- [ ] config/eas/assets
+- [ ] theme+fonts+i18n
+- [ ] data layer
+- [ ] UI kit
+- [ ] navigation
+- [ ] verify (typecheck, doctor, exports, screenshots)
+- [x] deps installed (expo install + tokens/tanstack/lucide/google-fonts/vitest); app.config.ts, eas.json, .env.example, assets copied
+- [x] lib/ pure helpers + 17 vitest tests green; i18n (tr/en full, ar partial machine) + theme provider written
+- [x] data layer written (api, device lazy profile, snapshots sqlite/web split, query persist, analytics batching, prefs, hooks, outbox); not yet typechecked
+- [x] UI kit written (components/*: AppText, Icon, PressableScale, AdaImage, CategoryArt, SourceBadge, Chip, Tabs, Segmented, Skeleton, Toast, Sheet, States, Button, Headline, AiLabel, KeyPoints, StoryCard x7, StoryList, Widget, Layout, MiniPlayer, TabBar); not yet typechecked
+- TODO next: providers + root layout + fonts + tab/stack screens, then typecheck, check-logical script, expo-doctor, exports, screenshots, README
+- [x] providers, fonts, root layout, tab+stack screens written; typechecking
+- [x] tsc --noEmit clean for apps/mobile
+- [x] biome clean (apps/mobile/biome.json nested overrides), vitest 17 ok, check:logical-native ok; next: doctor, exports, screenshots, README
+- [x] DONE: doctor 20/20, exports web/ios/android ok, screenshots in docs/design/samples/mobile-foundation-*.png, README written. Visual checks used Expo-web + fixture mock (feed routes absent in API). Not run on device/simulator.

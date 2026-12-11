@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[Bloomberg Markets]]></title>
+        <description><![CDATA[Bloomberg Markets]]></description>
+        <link>http://bloomberg.com/markets/</link>
+        <image>
+            <url>http://www.bloomberg.com/feeds/static/images/bloomberg_logo_blue.png</url>
+            <title>Bloomberg Markets</title>
+            <link>http://bloomberg.com/markets/</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:01:04 GMT</lastBuildDate>
+        <atom:link href="https://www.bloomberg.com/feeds/markets/news.rss" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright 2026 BLOOMBERG L.P. ALL RIGHTS RESERVED]]></copyright>
+        <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[India’s SEBI Weighs Exchange Platform for Pre-IPO Shares]]></title>
+            <description><![CDATA[India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.]]></description>
+            <link>https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares</link>
+            <guid isPermaLink="false">TP7J1SKK3NY800</guid>
+            <dc:creator><![CDATA[Sidhartha Shukla]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 11:56:38 GMT</pubDate>
+        </item>
+<item>
+            <title><![CDATA[Modi Nears Majority Needed to Increase India’s Parliament Seats]]></title>
+            <description><![CDATA[Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.]]></description>
+            <link>https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats</link>
+            <guid isPermaLink="false">TP7EJYN3N08W00</guid>
+            <dc:creator><![CDATA[Atul Dev and Sudhi Ranjan Sen]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 10:17:39 GMT</pubDate>
+        </item>
+<item>
+            <title><![CDATA[Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package]]></title>
+            <description><![CDATA[Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.]]></description>
+            <link>https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package</link>
+            <guid isPermaLink="false">TP5TX2T9NJLS00</guid>
+            <dc:creator><![CDATA[Heidi Taksdal Skjeseth]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 10:15:53 GMT</pubDate>
+        </item>
+<item>
+            <title><![CDATA[Plunging Fuel Prices Bring Relief for Drivers and Central Banks]]></title>
+            <description><![CDATA[In a few short weeks, global fuel markets have lurched out of crisis, for now at least.]]></description>
+            <link>https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks</link>
+            <guid isPermaLink="false">TP3RELVTTCZT00</guid>
+            <dc:creator><![CDATA[Alex Longley]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+        </item>
+<item>
+            <title><![CDATA[Eisenkot Edging Closer to Leading Israel With Talks Progressing]]></title>
+            <description><![CDATA[With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.]]></description>
+            <link>https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing</link>
+            <guid isPermaLink="false">TP4LI7KGZAIQ00</guid>
+            <dc:creator><![CDATA[Galit Altstein]]></dc:creator>
+            <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>

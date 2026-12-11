@@ -1,0 +1,13 @@
+# final-gate progress
+- [ ] started 2026-12-01; running gates (typecheck, test, lint, colors, smoke, contrast, build, expo export)
+- [x] typecheck green; tests 1356 (shared 149, mobile 85, web 113, api 1009) + 24 scripts; lint 0 errors (8 warn, 3 info); check:colors/logical-props/native OK; contrast 220/0; smoke 86/86 (41s)
+- [ ] NEXT: pnpm build, expo export x3, screenshot review, docs
+- [x] pnpm build OK (api tsup + next build 423 static pages, no MISSING_MESSAGE); expo export web/ios/android OK (to .tmp/final-gate/export-*)
+- [ ] NEXT: screenshot review (ios-*, mobile-android-*, glass-web-*), docs (PARITY, README, OWNER-GUIDE, STATUS)
+- [x] screenshots reviewed (ios feed/story/kisa/store/ben/games/rtl, android feed, web home 390/1280 light+dark): fixed duplicate title in mobile Store + Package (ScreenTopBar title removed where display heading exists); tsc/biome/mobile tests green after
+- [ ] NEXT: docs (PARITY, README, OWNER-GUIDE.tr, STATUS)
+- tried `sideEffects:false` in packages/shared: no total-bundle gain (603.1 -> 611.2 kB gz across all chunks), reverted; web rebuilt clean afterwards
+- [ ] NEXT: docs (PARITY, README, OWNER-GUIDE.tr, STATUS)
+- [x] docs: PARITY (final gate section), PERFORMANCE note, README, OWNER-GUIDE.tr (sections 12 + final gate), STATUS.md written
+- [ ] NEXT: DEVIATIONS entry, final lint/biome on docs? re-run quick gates after the Store/Package fix, stop servers check
+- [x] DONE 2026-12-01: DEVIATIONS logged; lint 0 errors; no servers left running by this role (iPhone 18 Pro / Pro Max simulators were pre-booted by others, untouched)

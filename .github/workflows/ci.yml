@@ -1,0 +1,77 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CI: "true"
+  # Smoke: the web build bakes this API origin into its rewrites, the smoke script starts the API on that port.
+  SMOKE_API_PORT: "5481"
+
+jobs:
+  check:
+    name: Lint, typecheck, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm check:colors
+      - run: pnpm check:logical-props
+      - run: pnpm check:logical-native
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm test:scripts
+      - name: Deployment files (static lint)
+        run: node deploy/lint-deploy.mjs
+
+  build-smoke:
+    name: Build and smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @ada/api build
+      - run: pnpm --filter @ada/web build
+        env:
+          ADA_API_URL: http://127.0.0.1:${{ env.SMOKE_API_PORT }}
+          NEXT_PUBLIC_SITE_URL: https://ci.example
+      - name: Smoke test built API + web (temporary SQLite, demo data, no network)
+        run: node deploy/smoke.mjs --web --api-port ${{ env.SMOKE_API_PORT }}
+
+  mobile-export:
+    name: Mobile export (web + native bundles)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @ada/mobile export:web
+      - run: pnpm --filter @ada/mobile export:native
+      - name: Resolve the Expo config for every variant
+        run: |
+          for v in development preview production; do
+            APP_VARIANT=$v pnpm --filter @ada/mobile exec expo config --type public --json > /dev/null
+          done

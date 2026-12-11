@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_brand_fallback" translatable="false">Ada</string>
+  <string name="ada_widget_top_label">Top news</string>
+  <string name="ada_widget_top_desc">Top stories, always fresh.</string>
+  <string name="ada_widget_story_label">One story</string>
+  <string name="ada_widget_story_desc">One big story. Tap the arrow for the next one.</string>
+  <string name="ada_widget_hub_label">News Hub</string>
+  <string name="ada_widget_hub_desc">A tall, always-fresh news list for your leftmost home screen.</string>
+  <string name="ada_tile_label">News Hub</string>
+  <string name="ada_refresh">Refresh</string>
+  <string name="ada_next">Next story</string>
+  <string name="ada_sample_breaking">BREAKING</string>
+  <string name="ada_sample_cat">Headlines</string>
+  <string name="ada_sample_meta">News desk · 8 m</string>
+  <string name="ada_sample_title1">New season ferry services start at Kyrenia harbour</string>
+  <string name="ada_sample_title2">Dollar and sterling open the day higher</string>
+  <string name="ada_sample_title3">Some Nicosia roads will close this weekend</string>
+  <string name="ada_shortcut_breaking">Breaking</string>
+  <string name="ada_shortcut_breaking_long">Breaking news</string>
+  <string name="ada_shortcut_search">Search</string>
+  <string name="ada_shortcut_search_long">Search the news</string>
+  <string name="ada_shortcut_short">Quick</string>
+  <string name="ada_shortcut_short_long">Quick reads</string>
+  <string name="ada_brief">Daily brief</string>
+  <string name="ada_widget_trending_label">Trending</string>
+  <string name="ada_widget_trending_desc">The three stories rising fastest right now.</string>
+  <string name="ada_widget_popular_label">Most read</string>
+  <string name="ada_widget_popular_desc">The most read stories of the day.</string>
+  <string name="ada_widget_updates_label">Latest updates</string>
+  <string name="ada_widget_updates_desc">Newest stories with the time they were updated.</string>
+  <string name="ada_widget_card_label">Story card</string>
+  <string name="ada_widget_card_desc">One big photo story. Tap to read it.</string>
+  <string name="ada_widget_list_label">Headlines</string>
+  <string name="ada_widget_list_desc">A compact list of the latest headlines.</string>
+  <string name="ada_widget_markets_label">Markets</string>
+  <string name="ada_widget_markets_desc">Dollar, euro and gold in Turkish lira.</string>
+  <string name="ada_sample_mk_label">US dollar</string>
+  <string name="ada_sample_mk_value">42.10</string>
+  <string name="ada_sample_mk_change">+0.3%</string>
+</resources>

@@ -1,0 +1,68 @@
+{
+  "name": "ada",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Ada — KKTC (Northern Cyprus) AI news aggregator: API, web and mobile",
+  "packageManager": "pnpm@10.27.0",
+  "engines": {
+    "node": ">=24.3.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @ada/api --filter @ada/web dev",
+    "dev:api": "pnpm --filter @ada/api dev",
+    "dev:web": "pnpm --filter @ada/web dev",
+    "mobile": "pnpm --filter @ada/mobile start",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "seed:demo": "pnpm --filter @ada/api seed:demo",
+    "check:colors": "node scripts/check-hardcoded-colors.mjs",
+    "check:logical-props": "node scripts/check-logical-props.mjs",
+    "check:logical-native": "node scripts/check-logical-props-native.mjs",
+    "sources:check": "pnpm --filter @ada/api sources:check",
+    "sources:add": "node scripts/sources-add.mjs",
+    "seo:lint": "node scripts/seo-lint.mjs",
+    "predev": "node scripts/ensure-env.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "rename-brand": "node scripts/rename-brand.mjs",
+    "test:scripts": "vitest run --root scripts",
+    "release:web": "node scripts/release-web.mjs",
+    "release:android": "node scripts/release-android.mjs",
+    "release:ios": "node scripts/release-ios.mjs",
+    "release:check": "node scripts/release-web.mjs --check && node scripts/release-android.mjs --check && node scripts/release-ios.mjs --check"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "sharp",
+      "@resvg/resvg-js",
+      "esbuild",
+      "@biomejs/biome",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "react": "19.3.0",
+      "react-dom": "19.3.0",
+      "typescript": "~6.0.3",
+      "tslib": "2.8.1"
+    },
+    "ignoredBuiltDependencies": [
+      "@parcel/watcher",
+      "@swc/core"
+    ]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "opentype.js": "^2.0.0",
+    "sharp": "^0.35.5",
+    "tslib": "2.8.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

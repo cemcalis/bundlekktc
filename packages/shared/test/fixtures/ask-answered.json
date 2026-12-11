@@ -1,0 +1,17 @@
+{
+  "state": "answered",
+  "answer": "Örnek Gazete’ye göre sahil yolundaki çalışma cuma günü tamamlanacak.",
+  "refusal": null,
+  "citations": [
+    {
+      "storyShortId": "k3f9a2xq",
+      "path": "/haber/girne-sahil-yolu-calismasi-k3f9a2xq",
+      "headline": "Girne’de sahil yolu çalışması bu hafta tamamlanıyor",
+      "sourceName": "Örnek Gazete",
+      "publishedAt": "2026-11-26T08:15:00.000Z"
+    }
+  ],
+  "label": "AI yanıtı",
+  "pointer": null,
+  "generatedAt": "2026-11-26T09:40:00.000Z"
+}

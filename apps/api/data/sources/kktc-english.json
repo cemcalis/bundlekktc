@@ -1,0 +1,323 @@
+[
+  {
+    "id": "cyprus-today",
+    "name": "Cyprus Today",
+    "shortName": "Cyprus Today",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://cyprustodayonline.com/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://cyprustodayonline.com/rss/category/news",
+        "type": "rss",
+        "category": null,
+        "label": "News",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "robots.txt only disallows /apanel/. Site publishes an RSS page (/rss-feeds) for syndication, but its terms-conditions page says content may not be used without permission even with attribution. Ada shows headline, excerpt and link only; send a courtesy opt-in/notice to the publisher. Disable on any objection. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 451,
+      "newestItemAt": "2026-12-05T13:34:16.000Z",
+      "notes": "Feed holds ~429 items back to 2020 (315 KB): cap at newest 30. Description is CDATA plain text ~200-230 chars. Enclosure URLs are http:// (upgrade to https or proxy). pubDate has +0200/+0300 offsets. Other /rss/category/* feeds are stale or tiny (cyprus: newest 2026-10-31, economy 5 items). Feed sends Cache-Control no-store, no ETag. [check 2026-12-05] 1/1 feeds ok; ~3.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 94%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "pio-kktc-en",
+    "name": "KKTC Enformasyon Dairesi (Public Information Office, English)",
+    "shortName": "KKTC PIO",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "en",
+    "kind": "official",
+    "homepage": "https://pio.mfa.gov.ct.tr/en/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "siyaset",
+    "feeds": [
+      {
+        "url": "https://pio.mfa.gov.ct.tr/en/feed/",
+        "type": "rss",
+        "category": "siyaset",
+        "label": "English news headlines",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Official government press office (TRNC Ministry of Foreign Affairs). robots.txt only blocks /wp-admin/. Terms page not found/reviewed. Government-sourced statements: always attribute (X'e gore). Do not use /feed/ (Turkish) or wp-json (mixes Turkish and English). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 12,
+      "newestItemAt": "2026-12-03T10:17:40.000Z",
+      "notes": "Low frequency (12 items in 17 days), accepted as low-frequency by nature; newest 55 h old at check. Description is HTML-escaped excerpt with trailing span 'excerpt-hellip' (strip tags). content:encoded has full HTML (do not store). No enclosure/media: use og:image of article. guid is ?p=ID isPermaLink=false (stable). ETag and Last-Modified supported. WordPress 6.7 + Polylang (/en/). [check 2026-12-05] 1/1 feeds ok; ~0.3 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cyprus-mail",
+    "name": "Cyprus Mail",
+    "shortName": "Cyprus Mail",
+    "region": "world",
+    "country": "KIB",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://cyprus-mail.com/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://cyprus-mail.com/feed/",
+        "type": "rss",
+        "category": null,
+        "label": "Main feed",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://cyprus-mail.com/category/cyprus/feed/",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Cyprus",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://cyprus-mail.com/tag/turkish-cypriot/feed/",
+        "type": "rss",
+        "category": null,
+        "label": "Turkish Cypriot tag",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://cyprus-mail.com/category/sport/feed/",
+        "type": "rss",
+        "category": "spor",
+        "label": "Sport",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://cyprus-mail.com/category/world/feed/",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "island-wide context (south-based Republic of Cyprus outlet; covers the north). robots.txt Allow: / (disallows /cdn-cgi/ and /search/). Cloudflare-fronted; no tdmrep.json (403). No terms page found at common paths (404): ToS not reviewed. Ada's AI must label any translation/summary. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:10:08.000Z",
+      "notes": "Main feed 20 items, newest 2026-11-25T20:02+02:00. enclosure + media:thumbnail (640 px) + img in content. Description ~340-400 chars plain text with 'appeared first on' suffix to strip. Feed has ETag, Last-Modified and cache-control max-age=180. Empty feeds (0 items, not used): /category/business/, /category/lifestyle/, /category/cyprus/north/, /tag/north-cyprus/. Turkish-cypriot tag feed newest 2026-11-22 (low frequency, 20 items span 2 months). [check 2026-12-05] 5/5 feeds ok; ~135.7 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "financial-mirror",
+    "name": "Financial Mirror",
+    "shortName": "Financial Mirror",
+    "region": "world",
+    "country": "KIB",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.financialmirror.com/",
+    "enabled": false,
+    "weight": 0.5,
+    "defaultCategory": "ekonomi",
+    "feeds": [
+      {
+        "url": "https://www.financialmirror.com/feed/",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Main feed",
+        "intervalMin": 120,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "island-wide context (south-based business weekly/online). robots.txt only disallows /old/. Terms page not found (404). Feed description is long (~1000 chars): truncate to 300.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": true
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 403,
+      "items": 0,
+      "newestItemAt": null,
+      "notes": "DISABLED 2026-12-05: HTTP 403 bot challenge on /feed/ (not bypassed); site is south-Cyprus business weekly, context only. Earlier: Only 10 items spanning 18 days; newest 75 h old (just over 72 h threshold) - kept enabled as a low-frequency outlet, review after a week of ingest. First img in content may be an author avatar (150x150): prefer og:image. [check 2026-12-05] 0/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 0%; excerpts 0%; errors: bot challenge (HTTP 403); source marked unavailable"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cyprus-scene",
+    "name": "CyprusScene",
+    "shortName": "CyprusScene",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "en",
+    "kind": "blog",
+    "homepage": "https://cyprusscene.com/",
+    "enabled": false,
+    "weight": 0.3,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://cyprusscene.com/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Main feed",
+        "intervalMin": 240,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Community/expat blog (Kyrenia-based commentator posts), not a newsroom. robots.txt allows all. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 6,
+      "newestItemAt": "2026-12-01T19:18:47.000Z",
+      "notes": "STALE: newest item 11 days old, about 6 posts per month. Disabled; re-enable only if cadence improves. WordPress feed (Jetpack), no media tags. [check 2026-12-05] 1/1 feeds ok; ~0.1 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

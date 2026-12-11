@@ -1,0 +1,95 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <receiver
+      android:name="expo.modules.adawidgets.TopNewsWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_top_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_top_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.StoryWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_story_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_story_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.HubWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_hub_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_hub_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.TrendingWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_trending_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_trending_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.PopularWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_popular_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_popular_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.UpdatesWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_updates_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_updates_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.CardWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_card_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_card_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.HeadlinesWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_list_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_list_info" />
+    </receiver>
+    <receiver
+      android:name="expo.modules.adawidgets.MarketsWidget"
+      android:exported="true"
+      android:label="@string/ada_widget_markets_label">
+      <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+      </intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/ada_widget_markets_info" />
+    </receiver>
+    <service
+      android:name="expo.modules.adawidgets.HubTileService"
+      android:exported="true"
+      android:icon="@drawable/ada_mark"
+      android:label="@string/ada_tile_label"
+      android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+      <intent-filter>
+        <action android:name="android.service.quicksettings.action.QS_TILE" />
+      </intent-filter>
+    </service>
+  </application>
+</manifest>

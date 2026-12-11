@@ -1,0 +1,775 @@
+/*
+ * Ada glass + motion layer ("liquid glass"). Imported by app/globals.css after tokens.
+ * Recipe: layered backdrop blur + saturation, translucent neutral tint (white on white, smoke on black), a specular
+ * gradient, a 1px rim (lit top-start, darker bottom-end) and a soft neutral shadow. The page stays PURE white / black:
+ * glass gets its depth from the rim and shadow, never from a coloured wash.
+ * Rules: glass needs a solid fallback (no backdrop-filter / reduced transparency / more contrast / forced colors);
+ * motion is transform + opacity only and is gated by prefers-reduced-motion; no hex/rgba here (tokens only);
+ * never put glass on long reading text; keep few backdrop-filter surfaces on screen (bars, sheets, a handful of chips).
+ * Docs: docs/DESIGN.md "Glass".
+ */
+
+@layer components {
+  /* -------------------------------------------------------------- glass surfaces */
+  .ada-glass {
+    --glass-bg: var(--ada-glass-regular);
+    --glass-solid: var(--ada-glass-solid);
+    --glass-blur: var(--ada-glass-blur-regular);
+    --glass-scrim: transparent; /* .ada-glass-busy raises it where the backdrop is photos or text */
+    position: relative;
+    isolation: isolate;
+    background-color: var(--glass-bg);
+    background-image:
+      linear-gradient(var(--glass-scrim), var(--glass-scrim)),
+      linear-gradient(135deg, color-mix(in srgb, var(--ada-glass-specular) 30%, transparent), transparent 42%),
+      linear-gradient(
+        315deg,
+        color-mix(in srgb, var(--ada-glass-shade) var(--ada-glass-shade-mix), transparent),
+        transparent 38%
+      ),
+      linear-gradient(
+        color-mix(in srgb, var(--glass-accent, transparent) var(--glass-accent-mix, 14%), transparent),
+        transparent
+      );
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--ada-glass-saturate));
+    backdrop-filter: blur(var(--glass-blur)) saturate(var(--ada-glass-saturate));
+    border: 1px solid var(--ada-glass-edge);
+    box-shadow:
+      inset 1px 1px 0 var(--ada-glass-stroke),
+      inset -1px -1px 0 var(--ada-glass-shade),
+      var(--glass-shadow, var(--ada-glass-shadow));
+  }
+  /* specular rim: a 1px ring lit from the top-start, fading across, going darker at the bottom-end (glass thickness) */
+  .ada-glass::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+    background: linear-gradient(
+      135deg,
+      var(--ada-glass-specular),
+      transparent 30%,
+      transparent 62%,
+      var(--ada-glass-shade)
+    );
+    -webkit-mask:
+      linear-gradient(black 0 0) content-box,
+      linear-gradient(black 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(black 0 0) content-box exclude,
+      linear-gradient(black 0 0);
+  }
+  .ada-glass-thin {
+    --glass-bg: var(--ada-glass-thin);
+    --glass-blur: var(--ada-glass-blur-thin);
+    --glass-shadow: var(
+      --ada-glass-shadow-sm
+    ); /* small surfaces: a tight shadow, no wide grey smudge on white */
+  }
+  .ada-glass-thick {
+    --glass-bg: var(--ada-glass-thick);
+    --glass-solid: var(--ada-glass-solid-thick);
+    --glass-blur: var(--ada-glass-blur-thick);
+  }
+  /* Busy backdrop (photos, text scrolling underneath): a scrim in the page colour keeps text >= 4.5:1. */
+  .ada-glass-busy {
+    --glass-scrim: color-mix(in srgb, var(--ada-bg) 38%, transparent);
+  }
+  /* Header / dock bars: flat edge-to-edge glass with a hairline, no drop shadow until the page scrolls */
+  .ada-glass-bar {
+    --glass-bg: var(--ada-glass-bar);
+    --glass-solid: var(--ada-glass-solid-bar);
+    --glass-blur: var(--ada-glass-blur-regular);
+    border-width: 0 0 1px;
+    border-radius: 0;
+    background-image: none; /* flat: no diagonal shade (it reads as a grey cast on a pure white page) */
+    box-shadow: inset 0 1px 0 var(--ada-glass-stroke);
+  }
+  .ada-glass-bar::before {
+    display: none;
+  }
+  /* Dark glass for captions/chips over photos. White text only (>= 4.5:1 over a pure-white photo). */
+  .ada-glass-image {
+    --glass-bg: var(--ada-glass-on-image);
+    --glass-solid: var(--ada-glass-solid-on-image);
+    --glass-blur: var(--ada-glass-blur-thin);
+    --glass-accent-mix: 24%;
+    color: white;
+    /* keep the tint dark: the accent is first mixed toward black, the highlight stays <= 8% (white text >= 4.5:1 worst case) */
+    background-image:
+      linear-gradient(135deg, color-mix(in srgb, white 8%, transparent), transparent 46%),
+      linear-gradient(
+        color-mix(
+          in srgb,
+          color-mix(in srgb, var(--glass-accent, transparent) 35%, black) var(--glass-accent-mix),
+          transparent
+        ),
+        transparent
+      );
+    border-color: color-mix(in srgb, white 16%, transparent);
+    box-shadow:
+      inset 1px 1px 0 color-mix(in srgb, white 30%, transparent),
+      inset -1px -1px 0 color-mix(in srgb, black 40%, transparent),
+      0 8px 24px -8px color-mix(in srgb, black 55%, transparent);
+  }
+  .ada-glass-image::before {
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, white 70%, transparent),
+      transparent 30%,
+      transparent 70%,
+      color-mix(in srgb, white 30%, transparent)
+    );
+  }
+  .ada-glass-flat::before {
+    display: none;
+  }
+
+  /* Strict fallbacks: opaque surfaces, no blur, no gradients that could fight contrast. */
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .ada-glass {
+      background-color: var(--glass-solid);
+      background-image: none;
+    }
+  }
+  @media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+    .ada-glass {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: var(--glass-solid);
+      background-image: none;
+      border-color: var(--ada-border-strong);
+      box-shadow: none;
+    }
+    .ada-glass::before {
+      display: none;
+    }
+    .ada-glass-image {
+      border-color: color-mix(in srgb, white 40%, transparent);
+    }
+  }
+
+  /* lite mode (set by the inline script in the locale layout: low memory / few cores / Save-Data / battery saver):
+     small chips on cards go opaque on touch devices; the header bar and large sheets keep their blur.
+     Same solid recipe as the fallbacks. */
+  @media (pointer: coarse) {
+    html[data-glass="lite"] .ada-glass:not(.ada-glass-bar):not(.ada-glass-thick) {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: var(--glass-solid);
+      background-image: none;
+    }
+  }
+  /* "off": Save-Data or battery saver on a weak device: no backdrop blur anywhere (bars become solid, still edged) */
+  html[data-glass="off"] .ada-glass,
+  html[data-glass="off"] .ada-glass-panel {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background-color: var(--glass-solid, var(--ada-glass-solid-thick));
+    background-image: none;
+  }
+
+  /* -------------------------------------------------------------- content cards (no backdrop blur: lists stay cheap)
+     Pure surface + hairline + soft shadow; a faint top highlight only (no rim pseudo-element: cards are numerous). */
+  .ada-card {
+    position: relative;
+    isolation: isolate;
+    background-color: var(--ada-surface);
+    background-image: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--ada-glass-specular) 14%, transparent),
+      transparent 36%
+    );
+    border: 1px solid var(--ada-border);
+    box-shadow:
+      inset 0 1px 0 var(--ada-glass-stroke),
+      var(--ada-shadow-e1);
+  }
+  @media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+    .ada-card {
+      background-image: none;
+      border-color: var(--ada-border-strong);
+    }
+  }
+
+  /* -------------------------------------------------------------- sheets, dialogs, popovers */
+  .ada-glass-panel {
+    background-color: var(--ada-glass-thick);
+    background-image:
+      linear-gradient(160deg, color-mix(in srgb, var(--ada-glass-specular) 26%, transparent), transparent 38%),
+      linear-gradient(340deg, color-mix(in srgb, var(--ada-glass-shade) 35%, transparent), transparent 30%);
+    -webkit-backdrop-filter: blur(var(--ada-glass-blur-thick)) saturate(var(--ada-glass-saturate));
+    backdrop-filter: blur(var(--ada-glass-blur-thick)) saturate(var(--ada-glass-saturate));
+    border: 1px solid var(--ada-glass-edge);
+    box-shadow:
+      inset 1px 1px 0 var(--ada-glass-stroke),
+      inset -1px -1px 0 var(--ada-glass-shade),
+      var(--ada-shadow-e4);
+  }
+  .ada-glass-scrim {
+    background-color: var(--ada-overlay);
+    -webkit-backdrop-filter: blur(6px) saturate(1.2);
+    backdrop-filter: blur(6px) saturate(1.2);
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .ada-glass-panel {
+      background-color: var(--ada-glass-solid-thick);
+      background-image: none;
+    }
+    .ada-glass-scrim {
+      background-color: var(--ada-overlay);
+    }
+  }
+  @media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+    .ada-glass-panel {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: var(--ada-glass-solid-thick);
+      background-image: none;
+      border-color: var(--ada-border-strong);
+    }
+    .ada-glass-scrim {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  /* -------------------------------------------------------------- liquid selection pill (tabs, chips) */
+  .ada-liquid-pill,
+  .ada-liquid-halo {
+    position: absolute;
+    inset: 4px auto 4px 0; /* physical on purpose: x is measured with offsetLeft */
+    width: 0;
+    border-radius: var(--ada-radius-pill);
+    pointer-events: none;
+    transform-origin: 0 50%;
+    opacity: 0;
+    will-change: transform;
+  }
+  .ada-liquid-pill {
+    z-index: 0;
+    background-color: color-mix(in srgb, var(--ada-brand) 12%, transparent);
+    background-image: linear-gradient(180deg, color-mix(in srgb, white 55%, transparent), transparent 62%);
+    box-shadow:
+      inset 0 1px 0 var(--ada-glass-stroke),
+      inset 0 0 0 1px color-mix(in srgb, var(--ada-brand) 24%, transparent),
+      0 3px 8px -4px color-mix(in srgb, var(--ada-brand) 30%, transparent);
+  }
+  .ada-liquid-halo {
+    z-index: 0;
+    background: color-mix(in srgb, var(--ada-brand) 36%, transparent);
+    filter: blur(10px);
+    inset: 8px auto 8px 0;
+  }
+  [data-pill="ready"] > .ada-liquid-pill {
+    opacity: 1;
+  }
+  [data-pill="ready"] > .ada-liquid-halo {
+    opacity: 0.22;
+  }
+  /* before JS measures the pill (and for no-JS) the active tab carries the fill itself */
+  [data-pill-host]:not([data-pill="ready"]) [aria-current="page"],
+  [data-pill-host]:not([data-pill="ready"]) [aria-checked="true"],
+  [data-pill-host]:not([data-pill="ready"]) [data-state="active"] {
+    background-color: var(--ada-brand-soft);
+    border-radius: var(--ada-radius-pill);
+  }
+  @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+    .ada-liquid-pill {
+      background-color: var(--ada-brand-soft);
+      background-image: none;
+      box-shadow: inset 0 0 0 1.5px var(--ada-brand);
+    }
+    .ada-liquid-halo {
+      display: none;
+    }
+  }
+
+  /* -------------------------------------------------------------- pointer sheen (hover devices only) */
+  @media (hover: hover) and (pointer: fine) {
+    .ada-sheen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(
+        320px circle at var(--mx, 50%) var(--my, 0%),
+        color-mix(in srgb, var(--ada-glass-specular) 38%, transparent),
+        transparent 62%
+      );
+      transition: opacity var(--ada-dur-base) var(--ada-ease-standard);
+    }
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .ada-sheen:hover::after {
+      opacity: 0.55;
+    }
+  }
+
+  /* -------------------------------------------------------------- header condensing (scroll-driven, CSS only) */
+  .ada-header {
+    /* row 1 (logo, region, search) scrolls away; the category row stays pinned as a compact glass bar */
+    top: calc(var(--ada-header-h) * -1);
+  }
+  .ada-header-mark {
+    opacity: 0;
+    pointer-events: none;
+  }
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .ada-header-mark {
+        animation: ada-mark-in linear both;
+        animation-timeline: scroll(root block);
+        animation-range: calc(var(--ada-header-h) * 0.4) var(--ada-header-h);
+      }
+      .ada-header-shadow {
+        animation: ada-fade-to-1 linear both;
+        animation-timeline: scroll(root block);
+        animation-range: calc(var(--ada-header-h) * 0.6) calc(var(--ada-header-h) * 1.4);
+      }
+    }
+  }
+  .ada-header-shadow {
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    height: 24px;
+    pointer-events: none;
+    opacity: 0;
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--ada-text-1) 10%, transparent),
+      transparent
+    );
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ada-header-mark {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  }
+}
+
+/* Magnetic hover (MotionRoot writes --mgx/--my). `translate` composes with the press `transform`; the extra
+   transition-property entry reuses the element's own spring timing (list values cycle). */
+[data-magnetic] {
+  translate: var(--mgx, 0px) var(--mgy, 0px);
+  transition-property: transform, box-shadow, opacity, translate;
+}
+
+/* ------------------------------------------------------------------ keyframes */
+@keyframes ada-mark-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ada-fade-to-1 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes ada-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(var(--ada-reveal-distance)) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ada-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ada-parallax {
+  from {
+    transform: translateY(-5%) scale(1.1);
+  }
+  to {
+    transform: translateY(5%) scale(1.1);
+  }
+}
+@keyframes ada-pill-drop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -18px) scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+@keyframes ada-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ada-toast-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes ada-bump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes ada-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ada-breathe {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+@keyframes ada-select-pop {
+  0% {
+    transform: scale(0.94);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ------------------------------------------------------------------ scroll-driven reveal + parallax (progressive) */
+/* Default = fully visible. Only browsers with scroll timelines animate; everyone else just sees the content. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .ada-reveal {
+      animation: ada-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 42%;
+    }
+    .ada-parallax {
+      animation: ada-parallax linear both;
+      animation-timeline: view();
+      animation-range: cover;
+      will-change: transform;
+    }
+  }
+}
+
+/* One-shot entrance with index-based stagger (first 8 children). Not for the LCP image. */
+@media (prefers-reduced-motion: no-preference) {
+  .ada-stagger > * {
+    animation: ada-rise var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+    animation-delay: calc(var(--i, 0) * var(--ada-stagger));
+  }
+  .ada-stagger > :nth-child(2) {
+    --i: 1;
+  }
+  .ada-stagger > :nth-child(3) {
+    --i: 2;
+  }
+  .ada-stagger > :nth-child(4) {
+    --i: 3;
+  }
+  .ada-stagger > :nth-child(5) {
+    --i: 4;
+  }
+  .ada-stagger > :nth-child(6) {
+    --i: 5;
+  }
+  .ada-stagger > :nth-child(7) {
+    --i: 6;
+  }
+  .ada-stagger > :nth-child(n + 8) {
+    --i: 7;
+  }
+}
+
+/* ------------------------------------------------------------------ small physics */
+.ada-pill-drop {
+  animation: ada-pill-drop var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy) both;
+}
+.ada-toast {
+  animation: ada-toast-in var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy) both;
+}
+.ada-toast[data-leaving] {
+  animation: ada-toast-out 140ms linear both;
+}
+.ada-bump {
+  animation: ada-bump var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy);
+}
+.ada-select-pop {
+  animation: ada-select-pop var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ada-pill-drop {
+    animation: ada-fade-in var(--ada-dur-fast) linear both;
+    transform: translate(-50%, 0);
+  }
+  .ada-toast {
+    animation: ada-fade-in var(--ada-dur-fast) linear both;
+  }
+  .ada-bump,
+  .ada-select-pop {
+    animation: none;
+  }
+}
+
+/* + to check morph (follow buttons): the plus rotates away while the check draws itself */
+.ada-pc-plus {
+  transform-origin: center;
+  transition:
+    transform var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy),
+    opacity var(--ada-dur-fast) linear;
+}
+.ada-pc-check {
+  stroke-dasharray: 26;
+  stroke-dashoffset: 26;
+  transition: stroke-dashoffset var(--ada-spring-bouncy-dur) var(--ada-spring-bouncy);
+}
+[data-on="true"] .ada-pc-plus {
+  transform: rotate(135deg) scale(0.3);
+  opacity: 0;
+}
+[data-on="true"] .ada-pc-check {
+  stroke-dashoffset: 0;
+}
+
+/* number ticker: one clipped column of digits per place, translated by a spring */
+.ada-ticker {
+  position: relative; /* contains the sr-only text (otherwise it escapes overflow clipping and widens the page) */
+  display: inline-flex;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ada-digit {
+  display: inline-block;
+  height: 1.25em;
+  line-height: 1.25em;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+.ada-digit-col {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(calc(var(--d, 0) * -1.25em));
+  transition: transform var(--ada-spring-soft-dur) var(--ada-spring-soft);
+}
+.ada-digit-col > span {
+  height: 1.25em;
+}
+/* first paint: roll in from a per-place offset. `backwards` only, so later --d changes use the transition above */
+@keyframes ada-digit-in {
+  from {
+    transform: translateY(calc(var(--from, 0) * -1.25em));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ada-digit-col {
+    animation: ada-digit-in var(--ada-spring-soft-dur) var(--ada-spring-soft) backwards;
+    animation-delay: calc(var(--p, 0) * 45ms);
+  }
+}
+
+/* skeleton to content crossfade (both stacked in one grid cell: no layout shift) */
+.ada-crossfade {
+  display: grid;
+}
+.ada-crossfade > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.ada-crossfade-skel {
+  transition:
+    opacity var(--ada-dur-base) var(--ada-ease-standard),
+    visibility 0s linear var(--ada-dur-base);
+}
+.ada-crossfade-body {
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity var(--ada-dur-slow) var(--ada-ease-decelerate),
+    transform var(--ada-dur-slow) var(--ada-ease-emphasized);
+}
+.ada-crossfade[data-ready="true"] > .ada-crossfade-skel {
+  opacity: 0;
+  visibility: hidden;
+}
+.ada-crossfade[data-ready="true"] > .ada-crossfade-body {
+  opacity: 1;
+  transform: none;
+}
+
+/* AI summarising orbit: three satellites on tilted arms around a breathing core */
+.ada-orbit {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  color: var(--ada-accent-text);
+}
+.ada-orbit-core {
+  position: absolute;
+  inset: 12px;
+  border-radius: var(--ada-radius-pill);
+  background: radial-gradient(
+    circle at 35% 30%,
+    color-mix(in srgb, white 75%, transparent),
+    var(--ada-accent) 70%
+  );
+  animation: ada-breathe 1.8s ease-in-out infinite;
+}
+.ada-orbit-arm {
+  position: absolute;
+  inset: 0;
+  animation: ada-orbit 1.6s linear infinite;
+}
+.ada-orbit-arm::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline-start: calc(50% - 3px);
+  width: 6px;
+  height: 6px;
+  border-radius: var(--ada-radius-pill);
+  background: var(--ada-brand);
+}
+.ada-orbit-arm:nth-child(3) {
+  animation-duration: 2.4s;
+  animation-direction: reverse;
+  inset: 4px;
+}
+.ada-orbit-arm:nth-child(3)::after {
+  background: var(--ada-accent);
+  width: 5px;
+  height: 5px;
+}
+.ada-orbit-arm:nth-child(4) {
+  animation-duration: 3.4s;
+  inset: -2px;
+  opacity: 0.6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ada-orbit-arm,
+  .ada-orbit-core {
+    animation: none;
+  }
+}
+
+/* ------------------------------------------------------------------ view transitions */
+/* Route changes: React <ViewTransition> (feed card image -> story hero morph). Root crossfade stays short. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+  animation-timing-function: var(--ada-ease-standard);
+}
+::view-transition-group(.ada-morph) {
+  animation-duration: 520ms;
+  animation-timing-function: var(--ada-ease-emphasized);
+}
+::view-transition-image-pair(.ada-morph) {
+  animation-name: ada-morph-lift;
+}
+::view-transition-old(.ada-morph),
+::view-transition-new(.ada-morph) {
+  mix-blend-mode: normal;
+}
+@keyframes ada-morph-lift {
+  40% {
+    filter: saturate(1.15);
+  }
+}
+/* Theme switch: circular reveal from the control (class set only while the theme transition runs) */
+html.ada-theme-vt::view-transition-old(root),
+html.ada-theme-vt::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html.ada-theme-vt::view-transition-old(root) {
+  z-index: 1;
+}
+html.ada-theme-vt::view-transition-new(root) {
+  z-index: 2;
+  clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 0%));
+  animation: ada-theme-reveal 620ms var(--ada-ease-emphasized) forwards;
+}
+@keyframes ada-theme-reveal {
+  to {
+    clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 0%));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 1ms;
+  }
+}
+
+/* reading progress: a hairline under the header that fills with page scroll (scroll-driven, CSS only) */
+.ada-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .ada-progress {
+      display: block;
+      position: fixed;
+      inset-inline: 0;
+      top: 0;
+      z-index: calc(var(--ada-z-header) + 1);
+      height: 3px;
+      transform-origin: 0 50%;
+      background: linear-gradient(90deg, var(--ada-brand), var(--ada-accent));
+      animation: ada-grow linear both;
+      animation-timeline: scroll(root block);
+      pointer-events: none;
+    }
+    [dir="rtl"] .ada-progress {
+      transform-origin: 100% 50%;
+    }
+  }
+}
+@keyframes ada-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

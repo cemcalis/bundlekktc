@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
+	 xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	 xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	 xmlns:dc="http://purl.org/dc/elements/1.1/"
+	 xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	 xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	 xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+	 xmlns:media="http://search.yahoo.com/mrss/"
+	 xmlns:custom="http://webrazzi.com/custom-feed">
+	<channel>
+		<title>Webrazzi</title>
+		<link>https://webrazzi.com</link>
+		<description><![CDATA[Girişimcilik, teknoloji, sosyal medya]]></description>
+		<atom:link href="https://webrazzi.com/feed" rel="self" type="application/rss+xml" />
+		<language>tr</language>
+		<lastBuildDate>Fri, 27 Nov 2026 23:33:00 +0000</lastBuildDate>
+		<sy:updatePeriod>hourly</sy:updatePeriod>
+		<sy:updateFrequency>1</sy:updateFrequency>
+		<item>
+			<title><![CDATA[Paribu, hisse senedi işlemlerine aracılık için SPK'dan izin aldı]]></title>
+			<category><![CDATA[Fintech]]></category>
+			<link>https://webrazzi.com/2026/11/27/paribu-hisse-senedi-islemlerine-aracilik-icin-spkdan-izin-aldi/</link>
+			<comments>https://webrazzi.com/2026/11/27/paribu-hisse-senedi-islemlerine-aracilik-icin-spkdan-izin-aldi/#comments</comments>
+			<description><![CDATA[Kripto varlık platformu Paribu'nun Borsa İstanbul ve ABD borsalarında hisse senedi alım satımı sunma planında yeni bir adım atıldı. Sermaye Piyasası Kurulu (SPK), Paribu Yatırım Menkul Değerler AŞ'nin...]]></description>
+			<content:encoded><![CDATA[<p data-pm-slice="0 0 ">Kripto varlık platformu <a href="https://www.paribu.com/" target="_blank">Paribu</a>'nun Borsa İstanbul ve ABD borsalarında hisse senedi alım satımı sunma planında yeni bir adım atıldı. Sermaye Piyasası Kurulu (SPK), Paribu Yatırım Menkul Değerler AŞ'nin <strong>geniş yetkili aracı kurum</strong> statüsünde faaliyete geçme başvurusunu <a href="https://spk.gov.tr/data/6b09e5fe8f95db29b4c8c2c9/2026-86.pdf" target="_blank">onayladı</a>. </p>
+<p data-pm-slice="0 0 ">Karar, paylar ve diğer menkul kıymetlere ilişkin işlemleri kapsıyor. Paribu Yatırım, yurt içinde <strong>işlem aracılığı ve portföy aracılığı</strong> yapabilecek. İşlem aracılığı, şirketin müşterilerinin alım satım emirlerini müşteri hesabına gerçekleştirmesine olanak tanıyor. Portföy aracılığı ise şirketin bu işlemlerde kendi hesabına alıcı veya satıcı olarak yer alabilmesini sağlıyor. Yurt dışı işlemlerde Paribu Yatırım, müşterilerinden aldığı emirleri işlemi gerçekleştirecek yetkili kuruluşlara iletebilecek. Kurul ayrıca şirkete, aracılık ettiği işlemlere konu menkul kıymetler için <strong>sınırlı saklama hizmeti</strong> sunma izni verdi.</p>
+<p>SPK, Paribu Holding'in yeni bir aracı kurum kurma başvurusunu <strong>16 Ekim 2025'te</strong> onaylamıştı. Kurul, <strong>5 Ağustos 2026'da</strong> ise Paribu Yatırım'ın sermayesini 300 milyon TL'den 530 milyon TL'ye çıkarma talebine onay verdi. Kasım ayında açıklanan karar, kuruluş ve sermaye artırımının ardından şirketin hangi yatırım hizmetlerini sunabileceğini belirliyor.</p>
+<p><a href="https://webrazzi.com/2026/07/01/paribu-kripto-varlik-defi-ve-hisse-senedi-piyasalarini-tek-platformda-bir-araya-getiriyor" target="_blank">Temmuz ayında aktardığımız üzere</a> Paribu, kripto varlık, merkeziyetsiz finans (DeFi) ve hisse senedi piyasalarını aynı uygulamada bir araya getirme planı kapsamında <strong>Paribu Hisse</strong> için bir bekleme listesi açmıştı. Şirket, o dönemde Borsa İstanbul ve ABD borsalarına ait gerçek zamanlı fiyat verilerini kullanıcıların erişimine sundu. Alım satım hizmetinin ise Paribu Yatırım üzerinden verilmesi planlanıyor.</p>
+<p>Paribu, Borsa İstanbul, NYSE ve Nasdaq’ta işlem gören hisselerin yanı sıra borsa yatırım fonlarını (ETF), emtia sertifikalarını ve gayrimenkul sertifikalarını da kullanıma sunmayı planlıyor. Alım satımın başlayacağı tarih henüz açıklanmadı. Şirket, işlemler açıldığında bekleme listesindeki kullanıcılara bildirim gönderecek.</p>
+<p data-pm-slice="0 0 ">Paribu, 11 Kasım'da Paribu Art’ta düzenlediği DECADE DECODED lansman etkinliğinde, Paribu verisiyle düşünen ve kullanıcı onayıyla harekete geçen yapay zeka Paribu Intelligence, tüm kullanıcılara ücretsiz açılan profesyonel alım satım istasyonu Paribu Terminal ve yapay zeka yerlisi finans medyası Paribu TV başta olmak üzere yeni ürün ve hizmetlerini tanıtmıştı. </p>
+<p>24 Kasım'da ise Circle ile stratejik iş birliği anlaşması (MOU) imzaladığını duyurmuştu. Anlaşma kapsamında iki şirket Arc tabanlı ürün ve hizmetler, gerçek]]></content:encoded>
+			<guid isPermaLink="false">https://webrazzi.com/2026/11/27/paribu-hisse-senedi-islemlerine-aracilik-icin-spkdan-izin-aldi/</guid>
+			<dc:creator><![CDATA[Gözde Ulukan]]></dc:creator>
+			<pubDate>Fri, 27 Nov 2026 23:33:00 +0000</pubDate>
+			<wfw:commentRss>https://webrazzi.com/2026/11/27/paribu-hisse-senedi-islemlerine-aracilik-icin-spkdan-izin-aldi/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+			<media:content url="https://cdn.webrazzi.com/uploads/2026/11/paribu-418.png" width="240" height="135" medium="image"   />
+			<media:thumbnail url="https://cdn.webrazzi.com/uploads/2026/11/paribu-418_240x135.png" width="240" height="135"   />
+			<custom:socialShare>false</custom:socialShare>
+		</item>
+<item>
+			<title><![CDATA[Yapay Zeka Gündemi #70]]></title>
+			<category><![CDATA[Webrazzi TV]]></category>
+			<category><![CDATA[Yapay Zeka]]></category>
+			<link>https://webrazzi.com/2026/11/27/yapay-zeka-gundemi-70/</link>
+			<comments>https://webrazzi.com/2026/11/27/yapay-zeka-gundemi-70/#comments</comments>
+			<description><![CDATA[Bu hafta yapay zeka dünyasında gelişmiş modellerin kontrolü, bilimsel araştırmalarda yapay zeka kullanımı ve şirketlerin yeni ürünleri dikkat çekti. Anthropic ve OpenAI'ın matematik alanındaki çalışma...]]></description>
+			<content:encoded><![CDATA[<p>Bu hafta yapay zeka dünyasında gelişmiş modellerin kontrolü, bilimsel araştırmalarda yapay zeka kullanımı ve şirketlerin yeni ürünleri dikkat çekti. Anthropic ve OpenAI'ın matematik alanındaki çalışmaları gündeme gelirken Google DeepMind, Gemini 4 ajanlarıyla kuantum algoritmalarını geliştirdiğini duyurdu. </p>
+<p>OpenAI, Anthropic, Google ve Meta'nın yeni araçları da haftanın önemli başlıkları arasında yer aldı. SAP'nin yapay zeka odaklı yeniden yapılanma planı, Nvidia'nın Güneydoğu Asya'ya yönelik sevkiyatları durdurması ve yapay zeka şirketlerinin yatırım faaliyetleri gündemi hareketlendirdi. </p>
+<h2>xAI'ın üç eski kurucu üyesi, geleceği tahmin etmeye odaklanan Epochal'ı tanıttı</h2>
+<p> xAI'ın kurucu ekibinde yer alan Guodong Zhang, Zihang Dai ve Manuel Kroiss, gelecekteki olayları tahmin edebilen yapay zeka sistemleri geliştirmek amacıyla <a href="https://epochal.com/" target="_blank">Epochal'ı kurdu</a>. Şirketin ilk ürünü Time Portal, yapay zeka ajanlarının interneti geçmişteki belirli bir tarihte olduğu haliyle incelemesini sağlıyor. 30 yılı aşkın internet geçmişinden bir trilyondan fazla web sayfasını kapsayan sistem, ajanların geçmişteki bilgilerle geleceğe yönelik tahminler yapabilmesini hedefliyor. </p>
+<h2>Anthropic ve OpenAI çalışanları, yeni modellerin güvenliğinden endişe ediyor</h2>
+<p> <a href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks" target="_blank">Axios'ın 24 Kasım tarihli haberine</a> göre Anthropic ve OpenAI'daki bazı çalışanlar, henüz kamuya sunulmayan yapay zeka modellerinin güvenli bir şekilde kullanıma açılıp açılamayacağını tartışıyor. İki düzineden fazla kaynağa dayandırılan haberde, şirket içindeki modellerin matematik, bilim, siber güvenlik ve yapay zeka araştırmalarında önemli ilerlemeler kaydettiği belirtiliyor. Bazı araştırmacılar, modellerin davranışlarını izlemenin ve kontrol etmenin giderek zorlaştığını savunuyor. OpenAI, yeni güvenlik gerekliliklerinin model yayımlama süreçlerini yavaşlatabileceğini belirtirken Anthropic, bir modelin şirket içinde tutulmasının tek başına güvenli olduğu anlamına gelmediğine dikkat çekiyor. </p>
+<h2>OpenAI'ın baş bilim insanından yapay zeka gelişimine ortak sınırlar getirilmesi çağrısı </h2>
+<p>OpenAI'ın baş bilim insanı Jakub Pachocki, gelişmiş yapay zeka modellerinin yetenekleri artarken şirketlerin bazı sınırlar konusunda anlaşması gerektiğini <a href="https://webrazzi.com/2026/11/23/openaiin-bas-bilim-insanindan-yapay-zeka-gelisimine-sinir-getirilmesi-cagrisi/" target="_blank">savundu</a>. Pachocki, yapay zeka sistemlerinin davranışlarını izleme ve değerlendirme araçları yeterince gelişene kadar bazı araştırma ve geliştirme faaliyetlerinin sınırlandırılmasını öneriyor. Bu yaklaşım, yapay zeka şirketlerinin güvenlik konusunda ortak standartlar belirlemesini hedefliyor. </p>
+<h2>Meta'nın yapay zeka yöneticisi Alexandr Wang'den süper zeka açıklaması</h2>
+<p> Meta'nın yapay zekadan sorumlu üst düzey yöneticisi Alexandr Wang, <a href="htt]]></content:encoded>
+			<guid isPermaLink="false">https://webrazzi.com/2026/11/27/yapay-zeka-gundemi-70/</guid>
+			<dc:creator><![CDATA[Tuğçe İçözü]]></dc:creator>
+			<pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
+			<wfw:commentRss>https://webrazzi.com/2026/11/27/yapay-zeka-gundemi-70/feed</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+			<media:content url="https://cdn.webrazzi.com/uploads/2026/11/yapay-zeka-gundemi-95-859.png" width="240" height="135" medium="image"   />
+			<media:thumbnail url="https://cdn.webrazzi.com/uploads/2026/11/yapay-zeka-gundemi-95-859_240x135.png" width="240" height="135"   />
+			<custom:socialShare>true</custom:socialShare>
+		</item>
+<item>
+			<title><![CDATA[SAP, en az 10 bin çalışanını işten çıkarabilir]]></title>
+			<category><![CDATA[Kariyer]]></category>
+			<link>https://webrazzi.com/2026/11/27/sap-en-az-10-bin-calisanini-isten-cikarabilir/</link>
+			<comments>https://webrazzi.com/2026/11/27/sap-en-az-10-bin-calisanini-isten-cikarabilir/#comments</comments>
+			<description><![CDATA[Yapay zeka teknolojilerinin şirketlerin çalışma biçimini değiştirmesi, iş gücü planlarını da etkiliyor. Şirketler yeni teknolojilere uyum sağlamak için farklı adımlar atarken Almanya merkezli yazılım ...]]></description>
+			<content:encoded><![CDATA[<p>Yapay zeka teknolojilerinin şirketlerin çalışma biçimini değiştirmesi, iş gücü planlarını da etkiliyor. Şirketler yeni teknolojilere uyum sağlamak için farklı adımlar atarken Almanya merkezli yazılım şirketi <strong><a href="https://webrazzi.com/etiket/sap/" target="_blank">SAP</a></strong>'nin de kapsamlı bir yeniden yapılanmaya hazırlandığı <strong><a href="https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/" target="_blank">bildiriliyor</a></strong>. </p>
+<p>Bloomberg'in haberine <strong><a href="https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring">göre</a></strong> SAP, bu süreçte en az <strong>10 bin çalışanıyla</strong> yollarını ayırmayı değerlendiriyor. Konuya yakın kaynaklara dayandırılan habere göre işten çıkarmalar, SAP'nin dünya genelindeki çalışanlarının <strong>yüzde 9</strong>'unu etkileyebilir. Ancak işten çıkarılacak kişilerin sayısı henüz kesinleşmiş değil. Bu sayının çalışanlarla yapılacak görüşmelerin ardından değişebileceği belirtiliyor. </p>
+<p>SAP, Bloomberg'in gündeme getirdiği işten çıkarma planıyla ilgili açıklama yapmadı. Reuters da en az 10 bin kişinin işten çıkarılacağı yönündeki haberi kendi kaynaklarından doğrulayamadığını belirtti. Dolayısıyla SAP'nin böyle bir karar alıp almadığı henüz kesinleşmiş değil.</p>
+<p> Öte yandan Kasım ayı teknoloji dünyasında işten çıkarma haberleriyle başladı. Önce Squarespace, çalışanlarının yaklaşık yüzde 19'unu işten <strong><a href="https://webrazzi.com/2026/11/03/squarespace-calisanlarinin-yaklasik-yuzde-19-unu-isten-cikariyor/" target="_blank">çıkardı</a></strong>. Ardından Canva, çalışanlarının yüzde 22'sini kapsayan bir yeniden yapılanmaya gideceğini <strong><a href="https://webrazzi.com/2026/11/04/canva-calisanlarinin-yuzde-22-sini-kapsayan-yeniden-yapilanmaya-gidiyor/" target="_blank">açıkladı</a></strong>. SAP'ye ilişkin son haber de teknoloji şirketlerinin değişen iş modelleri ve yapay zeka yatırımları doğrultusunda çalışan sayısını yeniden değerlendirdiği bir dönemde geldi.</p>
+]]></content:encoded>
+			<guid isPermaLink="false">https://webrazzi.com/2026/11/27/sap-en-az-10-bin-calisanini-isten-cikarabilir/</guid>
+			<dc:creator><![CDATA[Candeğer Muradoğlu]]></dc:creator>
+			<pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate>
+			<wfw:commentRss>https://webrazzi.com/2026/11/27/sap-en-az-10-bin-calisanini-isten-cikarabilir/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+			<media:content url="https://cdn.webrazzi.com/uploads/2026/11/sap-kapak-214.png" width="240" height="135" medium="image"   />
+			<media:thumbnail url="https://cdn.webrazzi.com/uploads/2026/11/sap-kapak-214_240x135.png" width="240" height="135"   />
+			<custom:socialShare>true</custom:socialShare>
+		</item>
+<item>
+			<title><![CDATA[Teknolojiyi işin, insanı dönüşümün merkezine koyan yaklaşım: LC Waikiki Dijital Teknolojiler ve Yapay Zeka Okulu [Sponsorlu İçerik]]]></title>
+			<category><![CDATA[Genel]]></category>
+			<link>https://webrazzi.com/2026/11/27/teknolojiyi-isin-insani-donusumun-merkezine-koyan-yaklasim-lc-waikiki-dijital-teknolojiler-ve-yapay-zeka-okulu/</link>
+			<comments>https://webrazzi.com/2026/11/27/teknolojiyi-isin-insani-donusumun-merkezine-koyan-yaklasim-lc-waikiki-dijital-teknolojiler-ve-yapay-zeka-okulu/#comments</comments>
+			<description><![CDATA[Yapay zeka, veri ve dijital teknolojiler... Artık yalnızca belirli uzmanlık alanlarının değil, iş dünyasının ortak gündemi. Bu değişim, şirketlerin teknoloji yatırımları kadar çalışanlarını yeni yetki...]]></description>
+			<content:encoded><![CDATA[<p>Yapay zeka, veri ve dijital teknolojiler... Artık yalnızca belirli uzmanlık alanlarının değil, iş dünyasının ortak gündemi. Bu değişim, şirketlerin teknoloji yatırımları kadar çalışanlarını yeni yetkinliklerle nasıl buluşturduklarını da önemli hale getiriyor.</p>
+<p>LC Waikiki Kurumsal Akademi bu alanda dikkat çeken bir adım atarak <strong>Dijital Teknolojiler ve Yapay Zeka Okulu'nu</strong> hayata geçirdi. Farklı deneyimler, farklı uzmanlıklar ama ortak bir merak: <strong>Teknolojiyle işimizi nasıl daha iyi yapabiliriz?</strong></p>
+<p>Bu sorudan hareketle şekillenen program, çalışanlara dijital dünyadaki gelişmeleri takip etmenin ötesinde, öğrendiklerini kendi uzmanlık alanlarında değerlendirebilecekleri bir gelişim fırsatı sunuyor.</p>
+<p>Perakendenin okulu olma yaklaşımını çalışanlarına sunduğu gelişim fırsatlarıyla destekleyen LC Waikiki, sektördeki birikimini geleceğin yetkinlikleriyle buluşturuyor. Şirket, çalışanlarına yatırım yapmayı yalnızca bugünün ihtiyaçlarına yanıt vermek değil, onların değişen iş dünyasında da gelişimlerini sürdürebilmelerine imkan tanımak olarak görüyor.</p>
+<h2>Herkes için teknoloji, herkes için gelişim</h2>
+<p><strong>LC Waikiki Kurumsal Akademi tarafından şirketin ihtiyaçlarına özel tasarlanan</strong> ve Yıldız Teknik Üniversitesi Teknoloji Transfer Ofisi iş birliğiyle hayata geçirilen program, unvan ve pozisyon ayrımı gözetmeksizin tüm çalışanlara açıldı. </p>
+<p>Haziran–Eylül döneminde <strong>8 modül ve 27 oturum</strong> gerçekleştirildi. Avrupa Dijital Yetkinlik Çerçevesi DigComp 2.2 temel alınarak yapay zekadan siber güvenliğe, veri odaklı düşünmeden dijital içerik üretimine uzanan bir içerik oluşturuldu. </p>
+<p>Modüllerin yarısında LC Waikiki'nin kendi çalışanları eğitmen olarak yer aldı. Böylece akademik bilgi, perakendenin içinden gelen deneyimlerle ve gerçek iş örnekleriyle buluştu.</p>
+<h2>251 sertifika, birbirinden farklı 251 gelişim hikayesi</h2>
+<p>Program sonunda 202'si merkez, 49'u mağazacılık ekiplerinden olmak üzere <strong>251 çalışan başarı sertifikası</strong>, 20 çalışan ise katılım sertifikası aldı.</p>
+<p>Bu rakamların ardında, günlük sorumluluklarının yanında öğrenmeye zaman ayıran, merakını canlı tutan ve kendi gelişimine yatırım yapan çalışanlar var.</p>
+<p>LC Waikiki için bu yolculuğun anlamı, yalnızca dijital yetkinliklerin gelişmesi değil; çalışanların kendi potansiyellerine yeni bir alan açabilmesi, öğrendiklerini işleriyle ilişkilendirebilmesi ve ürettikleri değeri daha görünür kılabilmesi.</p>
+<p>LC Waikiki Kurumsal Akademi'nin yürüttüğü öğrenme yolculuğu, planlanan <strong>Ideathon</strong> ile yeni bir aşamaya taşınıyor. Çalışanlar, gerçek iş problemlerinden hareketle yapay zeka ve dijital teknolojilerle uygulanabilir çözüm önerileri geliştirecek.</p>
+<p>Bu öğrenme yaklaşımı, LC Waikiki'nin dönüşüm gündemindeki diğer adımlarla da örtüşüyor. <strong>Business Technologist ve AI Creator gibi yeni nesil roller </strong>ile İnsan Kaynakları alanındaki yapay zeka uygulamaları, ]]></content:encoded>
+			<guid isPermaLink="false">https://webrazzi.com/2026/11/27/teknolojiyi-isin-insani-donusumun-merkezine-koyan-yaklasim-lc-waikiki-dijital-teknolojiler-ve-yapay-zeka-okulu/</guid>
+			<dc:creator><![CDATA[Webrazzi]]></dc:creator>
+			<pubDate>Fri, 27 Nov 2026 12:36:00 +0000</pubDate>
+			<wfw:commentRss>https://webrazzi.com/2026/11/27/teknolojiyi-isin-insani-donusumun-merkezine-koyan-yaklasim-lc-waikiki-dijital-teknolojiler-ve-yapay-zeka-okulu/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+			<media:content url="https://cdn.webrazzi.com/uploads/2026/11/lc-waikiki-936.png" width="240" height="135" medium="image"   />
+			<media:thumbnail url="https://cdn.webrazzi.com/uploads/2026/11/lc-waikiki-936_240x135.png" width="240" height="135"   />
+			<custom:socialShare>true</custom:socialShare>
+		</item>
+<item>
+			<title><![CDATA[Yapay zeka destekli tıbbi görüntüleme girişimi Imagen, 100 milyon doların üzerinde yatırım aldı]]></title>
+			<category><![CDATA[Yapay Zeka]]></category>
+			<category><![CDATA[Yatırım]]></category>
+			<link>https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/</link>
+			<comments>https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/#comments</comments>
+			<description><![CDATA[Yapay zeka destekli tıbbi görüntüleme ve radyoloji hizmetleri sunan Imagen, 100 milyon doların üzerinde yatırım aldı. ABD merkezli şirketin yatırım turuna Imagen Technologies'in mevcut yatırımcılarını...]]></description>
+			<content:encoded><![CDATA[<p>Yapay zeka destekli tıbbi görüntüleme ve radyoloji hizmetleri sunan <strong><a href="https://imagen.ai/" target="_blank">Imagen</a></strong>, <strong>100 milyon doların üzerinde</strong> yatırım aldı. ABD merkezli şirketin yatırım turuna Imagen Technologies'in mevcut yatırımcılarının yanı sıra yeni yatırımcılar da katıldı. Ancak şirket, yatırımcıların isimlerini açıklamadı.</p>
+<p>Imagen, yeni aldığı yatırımı  öncelikle radyolog işe alımını hızlandırmak ve mevcut radyologlarını şirkette tutmak için kullanacağını açıkladı. </p>
+<p>Şirket, 2015 yılında <strong>Alexander Dresner</strong>, <strong>Rob Lindsey</strong>, <strong>Sumit Chopra</strong> ve <strong>Tom Hotchkiss</strong> tarafından hayata geçirildi. Imagen, sağlık kuruluşlarına yapay zeka destekli tanısal görüntüleme hizmetleri sunuyor. Imagen, X-ray, bilgisayarlı tomografi (BT), manyetik rezonans görüntüleme (MR) ve ultrason gibi farklı görüntüleme yöntemleriyle elde edilen tıbbi görüntülerin değerlendirilmesi için radyologlarla çalışıyor. </p>
+<p>Şirketin temel amacı, hastaların nitelikli tanı hizmetlerine erişimini genişletmek. Imagen'in hizmetleri, uzman radyologların görüntüleri incelemesini sağlayan klinik teknolojileri, FDA onaylı yapay zeka araçlarını ve operasyonel desteği bir araya getiriyor. Yapay zeka modelleri, radyologların çalışmalarını desteklemek, klinik süreçlerin kalitesini ve verimliliğini artırmak amacıyla kullanılıyor. Şirket, yapay zekayı radyologların yerini alan bir teknoloji olarak değil, onların iş süreçlerini destekleyen bir araç olarak konumlandırıyor.</p>
+<p> Imagen bugün ABD'de 28'den fazla eyalette faaliyet gösteriyor. Bünyesinde 230'dan fazla radyolog ve kardiyolog bulunan şirket, yılda 2 milyondan fazla tıbbi görüntüleme incelemesi gerçekleştiriyor. Ayrıca X-ray, BT, MR ve ultrason görüntülerinden oluşan geniş veri setlerine erişerek yapay zeka modellerini geliştirmeyi ve gerçek klinik vakalar üzerinden doğrulamayı hedefliyor.</p>
+]]></content:encoded>
+			<guid isPermaLink="false">https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/</guid>
+			<dc:creator><![CDATA[Candeğer Muradoğlu]]></dc:creator>
+			<pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+			<wfw:commentRss>https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/feed</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+			<media:content url="https://cdn.webrazzi.com/uploads/2026/11/imagen-kapak-72.png" width="240" height="135" medium="image"   />
+			<media:thumbnail url="https://cdn.webrazzi.com/uploads/2026/11/imagen-kapak-72_240x135.png" width="240" height="135"   />
+			<custom:socialShare>true</custom:socialShare>
+		</item>
+	</channel>
+</rss>

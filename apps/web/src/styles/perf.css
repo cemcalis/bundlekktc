@@ -1,0 +1,15 @@
+/*
+ * Perf hints (docs/PERFORMANCE.md). Off-screen cards are not rendered, and their lazy images are not fetched,
+ * until they are near the viewport: Chrome otherwise pulls every lazy image within ~1250 px (all carousel slides
+ * and the first cards), which Lighthouse's simulated LCP charges as bytes before LCP.
+ * `auto` in contain-intrinsic-size remembers the real size after the first render (no scroll jump on return).
+ * Not applied in Kolay mod's one-column layout (taller cards) beyond what the same rules already give.
+ */
+.ada-carousel-slide:not(:first-child) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
+}
+main ul.grid > li:nth-child(n + 3) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 400px;
+}

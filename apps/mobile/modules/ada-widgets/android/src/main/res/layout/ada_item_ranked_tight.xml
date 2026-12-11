@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@+id/ada_item"
+  android:layout_width="match_parent"
+  android:layout_height="0dp"
+  android:layout_weight="1"
+  android:gravity="center_vertical"
+  android:orientation="horizontal"
+  android:paddingStart="8dp"
+  android:paddingEnd="8dp"
+  android:paddingTop="4dp"
+  android:paddingBottom="4dp">
+    <TextView
+      android:id="@+id/ada_rank"
+      android:layout_width="28dp"
+      android:layout_height="wrap_content"
+      android:fontFamily="serif"
+      android:gravity="start"
+      android:text="1"
+      android:textColor="@color/ada_brand"
+      android:textSize="24sp"
+      android:textStyle="bold" />
+    <LinearLayout
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:orientation="vertical">
+      <TextView
+        android:id="@+id/ada_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="serif"
+        android:maxLines="2"
+        android:text="@string/ada_sample_title1"
+        android:textColor="@color/ada_text1"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

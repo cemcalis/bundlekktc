@@ -1,0 +1,817 @@
+[
+  {
+    "id": "yeniduzen",
+    "name": "Yenidüzen",
+    "shortName": "Yenidüzen",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.yeniduzen.com/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.yeniduzen.com/rss/",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: 'User-agent: *' with no Disallow. Feed served with no-store cache headers and no ETag/Last-Modified: always full fetch. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T14:30:00.000Z",
+      "notes": "40 items spanning ~10 h. CM News CMS. <description> is an HTML <table> wrapping an <img> plus excerpt text (needs HTML-to-text and first-img extraction). Dates use RFC-822 with +0200 offset, consistent with UTC instants (lastBuildDate checked against wall clock). Title/description are CDATA. guids are permalinks, 40/40 stable across two fetches. Single mixed feed; no category feeds found (/rss/gundem is 404) so category=null -> classifier. [check 2026-12-05] 1/1 feeds ok; ~35.8 items/day (sum over feeds, overlap possible); images 100%; excerpts 93%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibris-gazetesi",
+    "name": "Kıbrıs Gazetesi",
+    "shortName": "Kıbrıs Gazetesi",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://kibrisgazetesi.com/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://kibrisgazetesi.com/wp-json/wp/v2/posts?per_page=20&_embed=1",
+        "type": "wp-json",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "wp-embed"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt only restricts WordPress admin/plugin paths for Googlebot/Bingbot/*; wp-json and /feed/ not disallowed. Yoast block. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:11:49.000Z",
+      "notes": "WordPress. Plain RSS (https://kibrisgazetesi.com/feed/, 10 items, UTC dates, ETag/Last-Modified supported) is also valid but has only 10 items and images only inside description HTML (<img> 300px thumbnail); wp-json gives 20 items with featured media. Categories in wp-json _embedded wp:term (Kıbrıs, Türkiye, Adli Haber, Ekonomi...): map via classifier. Title/excerpt contain HTML entities (&#8217; etc.) and excerpt is HTML. Decode entities. [check 2026-12-05] 1/1 feeds ok; ~64.8 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "ozgur-gazete-kibris",
+    "name": "Özgür Gazete Kıbrıs",
+    "shortName": "Özgür Gazete Kıbrıs",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://ozgurgazetekibris.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://ozgurgazetekibris.com/wp-json/wp/v2/posts?per_page=20&_embed=1",
+        "type": "wp-json",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "wp-embed"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: User-agent * Disallow empty. Editorially partisan (political-movement outlet): attribute claims; weight limited. [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T14:53:53.000Z",
+      "notes": "WordPress. Old domains ozgurgazete.com does not resolve (DNS), ozgurgazete.org/ozgurgazete.net not the paper; working canonical host is ozgurgazetekibris.com. RSS https://ozgurgazetekibris.com/feed has 10 items (images in description for only 5/10) so wp-json preferred (featured media on all). ~20 posts in 2 days. Excerpt is HTML. [check 2026-12-05] 1/1 feeds ok; ~8.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 95%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "detay-kibris",
+    "name": "Detay Kıbrıs Gazetesi",
+    "shortName": "Detay Kıbrıs Gazetesi",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.detaykibris.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.detaykibris.com/rss/",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: User-agent * only a Sitemap line (no Disallow). Self-described online 'gazete'/portal. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05",
+      "aiProcessing": "none"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 5,
+      "newestItemAt": "2026-12-04T13:22:00.000Z",
+      "notes": "CM News CMS (same template as Yenidüzen: HTML table + <img> in description, CDATA). Only 12 items spanning 2 days (low volume), dates +0300. guids stable 12/12. Cache-Control no-cache, no ETag. [check 2026-12-05] 1/1 feeds ok; ~3.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "gundem-kibris",
+    "name": "Gündem Kıbrıs",
+    "shortName": "Gündem Kıbrıs",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.gundemkibris.com/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.gundemkibris.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.gundemkibris.com/rss/kibris",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Kıbrıs",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.gundemkibris.com/rss/ekonomi",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.gundemkibris.com/rss/spor",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.gundemkibris.com/rss/dunya",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.gundemkibris.com/rss/saglik",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt blocks /api, /service/*, /arama/ and utm/page query URLs for all agents (including named AI bots) but not /rss*. /.well-known/tdmrep.json returns a JSON 'not found' body (no reservation). magazin/teknoloji category feeds exist but newest item >72 h so not listed. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05",
+      "aiProcessing": "none"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T18:21:00.000Z",
+      "notes": "Same CMS family as Kıbrıs Manşet and Kıbrıs Genç TV. Main feed mixes pinned/old items (oldest 2025-03) so sort by pubDate. Category list at /rss-baglantilari. <enclosure> image (length attr present), description plain text ~120 chars, dates +0300. Category feeds validated: kibris/ekonomi/spor/dunya/saglik 20 items each, xmllint OK. [check 2026-12-05] 6/6 feeds ok; ~58 items/day (sum over feeds, overlap possible); images 100%; excerpts 92%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibris-manset",
+    "name": "Kıbrıs Manşet",
+    "shortName": "Kıbrıs Manşet",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.kibrismanset.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.kibrismanset.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.kibrismanset.com/rss/ekonomi",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.kibrismanset.com/rss/spor-1",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.kibrismanset.com/rss/dunya",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.kibrismanset.com/rss/bilim-teknoloji",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Bilim Teknoloji",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      },
+      {
+        "url": "https://www.kibrismanset.com/rss/saglik",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt identical pattern to Gündem Kıbrıs; /rss* allowed. /rss/siyaset exists in the site but returns 0 items; /rss/gundem has 5 items with newest 2026-11-12 (stale) so not listed. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T17:15:00.000Z",
+      "notes": "Aggregates many categories, partly republished newspaper front-page headlines ('KKTC gazete manşetleri'); aggregator-like, hence lower weight. Main feed contains old pinned items (oldest 2018-08). Enclosure images, plain-text description ~90 chars, +0300 dates. Verify duplicate overlap with other KKTC sources in clustering. [check 2026-12-05] 6/6 feeds ok; ~11.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 94%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibris-genc-tv",
+    "name": "Kıbrıs Genç TV",
+    "shortName": "Kıbrıs Genç TV",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.kibrisgenctv.com/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.kibrisgenctv.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt blocks only utility paths; /rss allowed. TV-branded news portal (belongs conceptually to the tv/portal scope; included here because it is a KKTC daily-news website that surfaced during discovery). Contains sponsored/advertorial items (e.g. a Black Friday internet-provider promo): flag as sponsored or deprioritise. [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T11:14:00.000Z",
+      "notes": "Same CMS family as Gündem Kıbrıs. Enclosure image (crop/1280x720 CDN), plain-text description ~160 chars, dates +0300. Oldest item in feed is 2023-06 (pinned) so sort by pubDate. [check 2026-12-05] 1/1 feeds ok; ~2.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 53%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "haberkibris",
+    "name": "Haberkıbrıs",
+    "shortName": "Haberkıbrıs",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://haberkibris.com/",
+    "enabled": true,
+    "weight": 0.45,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://haberkibris.com/rss.php",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: User-agent * with nothing disallowed. Behind Cloudflare. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T17:16:00.000Z",
+      "notes": "QUIRKS: (1) response body has a Cloudflare script appended AFTER </rss>, so strict XML parsers (xmllint) fail 'Extra content at end of document': truncate at first </rss> before parsing (fixture keeps this trailer on purpose). (2) <description> is empty (<p></p>) so no excerpt; (3) no image in feed: needs og:image from the article page (robots permits). (4) titles wrapped in CDATA with leading/trailing whitespace/newlines: trim. Dates +0200 labelled, instants consistent. Enabled only if the ingest adapter implements these; otherwise set enabled=false. [check 2026-12-05] 1/1 feeds ok; ~43.6 items/day (sum over feeds, overlap possible); images 0%; excerpts 10%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibris-aktuel",
+    "name": "Kıbrıs Aktüel",
+    "shortName": "Kıbrıs Aktüel",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://kibrisaktuel.com/",
+    "enabled": false,
+    "weight": 0.4,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://kibrisaktuel.com/feed/",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: only wp-admin disallowed. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-05-13T14:19:19.000Z",
+      "notes": "STALE: newest item 2026-05-13, ~6 months before verification date, so enabled=false. WordPress feed otherwise valid (10 items, content:encoded, no media). Recheck periodically; could be a monthly/infrequent publication. [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibris-postasi",
+    "name": "Kıbrıs Postası",
+    "shortName": "Kıbrıs Postası",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.kibrispostasi.com/",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.kibrispostasi.com/",
+        "type": "html",
+        "category": null,
+        "label": "Ana sayfa (HTML liste)",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": {
+          "listUrl": "https://www.kibrispostasi.com/",
+          "itemSelector": "div.swiper-slide, div.news-grid",
+          "titleSelector": "img@alt",
+          "linkSelector": "a@href",
+          "imageSelector": "source[type=\"image/jpeg\"]@data-srcset",
+          "dateSelector": ".timestamp, .reading-time:has(.fa-calendar-alt)",
+          "dateFormat": null,
+          "dateTimeZone": "Europe/Nicosia"
+        },
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "ogImageFallback": false
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. robots.txt: 'User-agent: * Disallow:' (allow all). NO RSS/Atom/JSON/news-sitemap exists: /rss, /feed, /rss.xml, /wp-json, /sitemap-news.xml all return the HTML homepage (HTTP 200 catch-all) and sitemap.xml only lists a 2019 homepage entry. The only public machine path is HTML scraping of the homepage. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T19:00:38.501Z",
+      "notes": "Major KKTC daily with the largest online readership, but NO feed, so enabled=false. HTML selectors above are UNVERIFIED placeholders (not run through an adapter): article links match /c<id>-<CATEGORY>/n<id>-<slug>, homepage has ~41 distinct article links, images via <picture><source srcset> under /imagecache/. An html adapter (item = anchor containing /n<digits>-, date from article page JSON-LD/og:published_time) is required before enabling. Category is encoded in the URL path (/c87-LEFKOSA, /c35-KIBRIS_HABERLERI, /c36-TURKIYE). [check 2026-12-05] 1/1 feeds ok; ~44.4 items/day (sum over feeds, overlap possible); images 95%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "star-kibris",
+    "name": "Star Kıbrıs",
+    "shortName": "Star Kıbrıs",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.starkibris.net/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.starkibris.net/",
+        "type": "html",
+        "category": null,
+        "label": "Ana sayfa (HTML liste)",
+        "intervalMin": 20,
+        "encoding": "windows-1254",
+        "html": {
+          "listUrl": "https://www.starkibris.net/",
+          "itemSelector": "li:has(a[href*=\"haberID=\"]):has(img):not(:has(a[href*=\"yazar.asp\"])):not(:has(img[src*=\"/yazarlar/\"])), div[data-image-small]:has(a[href*=\"haberID=\"]):has(img):not(:has(a[href*=\"yazar.asp\"])):not(:has(img[src*=\"/yazarlar/\"]))",
+          "titleSelector": "span",
+          "linkSelector": "a[href*=\"haberID=\"]@href",
+          "imageSelector": "img@src",
+          "dateSelector": "img@src",
+          "dateFormat": "ddMMyyyy",
+          "dateTimeZone": "Europe/Nicosia"
+        },
+        "maxItems": 60,
+        "maxAgeDays": 7,
+        "ogImageFallback": false
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "link-only",
+      "notes": "robots.txt consists only of a Content-Signal explanatory preamble (comments) that expressly reserves rights under Article 4 of EU Directive 2019/790; it contains NO concrete signal values and NO Disallow rules. Treat as a general TDM/AI reservation: link-only until reviewed. Terms of use pages were NOT read (tosReviewed=false); only robots.txt, /.well-known/tdmrep.json and homepage meta were checked. No noai/noimageai/TDM-reservation signal found. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 60,
+      "newestItemAt": "2026-12-04T22:00:00.000Z",
+      "notes": "starkibris.com redirects to https://www.starkibris.net/. No feed: /rss, /rss.xml, /feed, /rss.asp (linked from the homepage) are all 404. enabled=false. Needs an html adapter and a legal decision on the content-signal text before use. [check 2026-12-05] 1/1 feeds ok; ~5.6 items/day (sum over feeds, overlap possible); images 100%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "gazedda-kibris",
+    "name": "Gazedda Kıbrıs",
+    "shortName": "Gazedda Kıbrıs",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "blog",
+    "homepage": "https://gazeddakibris.com/",
+    "enabled": true,
+    "weight": 0.3,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://gazeddakibris.com/wp-json/wp/v2/posts?per_page=20&_embed=1",
+        "type": "wp-json",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "wp-embed",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "notes": "[ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-02T14:44:03.000Z",
+      "notes": "[check 2026-12-05] 1/1 feeds ok; ~0.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "note": "Hand-curated + recorded model outputs for real-corpus clusters (2026-12-06). expect = what the gates must decide. Inputs are the real titles/excerpts of the cluster; outputs 'good-*' are faithful, 'bad-*' reproduce failure modes seen from small models.",
+  "cases": [
+    {
+      "id": "liderler-ny",
+      "originalTitle": "Liderler, 10 Aralık’ta New York’ta Guterres’le görüşecek",
+      "items": [
+        { "shortId": "aa11bb22", "sourceName": "Kıbrıs Manşet", "title": "Liderler, 10 Aralık’ta New York’ta Guterres’le görüşecek", "excerpt": "Cumhurbaşkanı Tufan Erhürman ile Kıbrıslı Rum lider Nikos Hristodulidis, 10 Aralık’ta New York’ta Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres’le üçlü görüşmede bir araya gelecek." },
+        { "shortId": "cc33dd44", "sourceName": "Yenidüzen", "title": "3’lü görüşme 10 Aralık’ta New York’ta", "excerpt": "Kıbrıslı liderler Tufan Erhürman ile Nikos Hristodulidis, 10 Aralık’ta New York’ta, BM Genel Sekreteri Antonio Guterres ile üçlü görüşme gerçekleştiriyor." }
+      ],
+      "outputs": [
+        {
+          "name": "good-1",
+          "expect": "ok",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre Cumhurbaşkanı Tufan Erhürman ile Kıbrıslı Rum lider Nikos Hristodulidis, BM Genel Sekreteri Guterres ile 10 Aralık’ta New York’ta bir araya gelecek. Yenidüzen de görüşmenin üçlü formatta yapılacağını bildirdi.",
+            "why": null,
+            "keyPoints": [
+              { "text": "Görüşme 10 Aralık’ta New York’ta yapılacak", "evidence": ["aa11bb22"] },
+              { "text": "Erhürman ve Hristodulidis, Guterres ile üçlü görüşecek", "evidence": ["cc33dd44"] }
+            ],
+            "synthesis": null,
+            "tags": { "category": "dunya", "topics": [], "entities": ["Tufan Erhürman", "Nikos Hristodulidis", "Antonio Guterres", "New York"] }
+          }
+        },
+        {
+          "name": "bad-invented-number-and-name",
+          "expect": "gate:grounding",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre Tufan Erhürman ile Nikos Hristodulidis, Mehmet Öztürk’ün de katılacağı 12 Aralık’taki görüşmede Guterres ile bir araya gelecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-cause-claim",
+          "expect": "gate:grounding",
+          "data": {
+            "headline": null,
+            "summary": "Yenidüzen’e göre liderler, müzakerelerin tıkanması yüzünden New York’ta Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-english",
+          "expect": "gate:language",
+          "data": {
+            "headline": null,
+            "summary": "According to Kıbrıs Manşet, the leaders will meet the Secretary General of the United Nations in New York and the talks will start on 10 Aralık.",
+            "why": null,
+            "keyPoints": [{ "text": "Meeting in New York", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-cjk-leak",
+          "expect": "gate:language",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre liderler 10 Aralık’ta 纽约 kentinde Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-loaded-term",
+          "expect": "gate:neutrality",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre liderler, sözde müzakere masasında 10 Aralık’ta New York’ta Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-copied-sentence",
+          "expect": "gate:overlap",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre Cumhurbaşkanı Tufan Erhürman ile Kıbrıslı Rum lider Nikos Hristodulidis, 10 Aralık’ta New York’ta Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres’le üçlü görüşmede bir araya gelecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-no-attribution",
+          "expect": "gate:attribution",
+          "data": {
+            "headline": null,
+            "summary": "Liderler 10 Aralık’ta New York’ta Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-invented-quote",
+          "expect": "gate:grounding",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre Erhürman, “bu görüşme tarihi bir fırsattır” dedi ve New York’ta Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-repetition",
+          "expect": "gate:repetition",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre liderler New York’ta görüşecek. Kıbrıs Manşet’e göre liderler New York’ta görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-written-number",
+          "expect": "gate:grounding",
+          "data": {
+            "headline": null,
+            "summary": "Kıbrıs Manşet’e göre beş liderin katılacağı görüşme 10 Aralık’ta New York’ta yapılacak.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        },
+        {
+          "name": "bad-headline-changes-number",
+          "expect": "ok-headline-rejected",
+          "data": {
+            "headline": "Liderler 11 Aralık’ta New York’ta Guterres’le görüşecek",
+            "summary": "Kıbrıs Manşet’e göre liderler 10 Aralık’ta New York’ta Guterres ile görüşecek.",
+            "why": null,
+            "keyPoints": [{ "text": "Görüşme New York’ta yapılacak", "evidence": ["aa11bb22"] }],
+            "synthesis": null
+          }
+        }
+      ]
+    }
+  ]
+}

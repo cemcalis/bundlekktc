@@ -1,0 +1,11 @@
+# final-gate-5 progress
+- [ ] started 2026-12-02; running gates
+- [x] typecheck, tests (152/126/155/1076 + 30 scripts), colors, logical, contrast 220/0 green; lint had 7 format/import-order errors in games + lazy-client + AppIcon icon.json -> biome --write, now 0 errors
+- [ ] NEXT: build, smoke, expo export, screenshots, lighthouse, docs
+- [x] pnpm build OK, smoke 86/86, expo export web/ios/android OK
+- [ ] NEXT: xcodebuild sim + gradle assembleDebug, screenshots review, lighthouse, docs
+- [ ] native builds started in bg (.tmp/final-gate-5/native.sh -> native.status); xcode scheme Adadev arm64 + gradle assembleDebug
+- web dev 5812 / api 5811 via scratchpad/final-gate-5/up.sh, stop with down.sh
+- [x] web screenshots reviewed (home 390/1280, admin push panel/compose/rules light+dark): fix = hide topic-chip row on phones (HomePage.tsx) so first story is above the fold; mobile feed + logo sheet look good
+- [x] iOS xcodebuild Debug sim (scheme Adadev, arm64, incl AdaWidget) BUILD SUCCEEDED; gradle :app:assembleDebug (JAVA_HOME via scripts/env.sh) BUILD SUCCESSFUL; typecheck/tests 152+126+155+1076 +30 scripts/lint 0 err/colors/logical/contrast 220-0 re-run green after HomePage tweak
+- [ ] NEXT: lighthouse home, ui-polish done on home; docs (PARITY, README, OWNER-GUIDE, STATUS gap status), DEVIATIONS, stop servers

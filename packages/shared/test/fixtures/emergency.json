@@ -1,0 +1,16 @@
+{
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "items": [
+    {
+      "key": "emergency",
+      "nameTr": "Acil",
+      "nameEn": "Emergency",
+      "number": "112",
+      "note": null,
+      "verifiedAt": "2026-11-25"
+    }
+  ]
+}

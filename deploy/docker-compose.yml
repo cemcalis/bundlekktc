@@ -1,0 +1,123 @@
+# Production stack: Caddy (TLS) -> web (Next.js) + api (Fastify + SQLite).
+#
+#   cp deploy/.env.production.example deploy/.env.production   # then fill it in
+#   docker compose -f deploy/docker-compose.yml --env-file deploy/.env.production up -d --build
+#
+# Only Caddy publishes ports (80/443). api and web live on the private network.
+# Volumes: ada-db (SQLite), ada-cache (image + social card caches), ada-sources (data/sources incl. user.json),
+# caddy-data (certificates: back this up or you hit Let's Encrypt limits), caddy-config.
+name: ${COMPOSE_PROJECT_NAME:-ada}
+
+x-hardening: &hardening
+  restart: unless-stopped
+  init: true
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: ["ALL"]
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "5" }
+
+services:
+  api:
+    <<: *hardening
+    build:
+      context: ..
+      dockerfile: deploy/docker/api.Dockerfile
+    image: ${ADA_IMAGE_PREFIX:-ada}-api:${ADA_IMAGE_TAG:-latest}
+    env_file: [.env.production]
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "4000"
+      ADA_DB_PATH: /data/ada.db
+      ADA_IMG_CACHE_DIR: /cache/img
+      ADA_SOCIAL_CACHE_DIR: /cache/social
+      ADA_PUBLIC_URL: https://${ADA_DOMAIN}
+      # Production never seeds the demo dataset. The very first boot ingests real sources instead.
+      ADA_SEED_DEMO_ON_EMPTY: "false"
+    volumes:
+      - ada-db:/data
+      - ada-cache:/cache
+      - ada-sources:/app/apps/api/data/sources
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/ready').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 15s
+      timeout: 4s
+      retries: 4
+      start_period: 40s
+    networks: [internal]
+
+  web:
+    <<: *hardening
+    build:
+      context: ..
+      dockerfile: deploy/docker/web.Dockerfile
+      args:
+        # Build-time: Next bakes rewrites() and NEXT_PUBLIC_* into the build.
+        ADA_API_URL: http://api:4000
+        NEXT_PUBLIC_SITE_URL: https://${ADA_DOMAIN}
+        NEXT_PUBLIC_VAPID_PUBLIC_KEY: ${NEXT_PUBLIC_VAPID_PUBLIC_KEY:-}
+        NEXT_PUBLIC_ANALYTICS_ENABLED: ${NEXT_PUBLIC_ANALYTICS_ENABLED:-false}
+    image: ${ADA_IMAGE_PREFIX:-ada}-web:${ADA_IMAGE_TAG:-latest}
+    env_file: [.env.production]
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      ADA_API_URL: http://api:4000
+      ADA_PUBLIC_URL: https://${ADA_DOMAIN}
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.status<500?0:1),()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 40s
+    networks: [internal]
+
+  caddy:
+    image: caddy:2.10-alpine
+    restart: unless-stopped
+    init: true
+    security_opt: ["no-new-privileges:true"]
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      ADA_DOMAIN: ${ADA_DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL}
+      APPLE_TEAM_ID: ${APPLE_TEAM_ID:-TEAMID0000}
+      IOS_BUNDLE_ID: ${IOS_BUNDLE_ID:-com.example.app}
+      ANDROID_PACKAGE: ${ANDROID_PACKAGE:-com.example.app}
+      ANDROID_SHA256_FINGERPRINT: ${ANDROID_SHA256_FINGERPRINT:-00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./well-known:/srv/static/.well-known:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      web:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:2019/config/"]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+    networks: [internal, public]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "5" }
+
+networks:
+  internal: {}
+  public: {}
+
+volumes:
+  ada-db:
+  ada-cache:
+  ada-sources:
+  caddy-data:
+  caddy-config:

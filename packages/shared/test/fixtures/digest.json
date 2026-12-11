@@ -1,0 +1,23 @@
+{
+  "id": "dg_20261126_morning",
+  "date": "2026-11-26",
+  "edition": "morning",
+  "title": "Sabah özeti",
+  "state": "ok",
+  "aiLabel": "AI özeti",
+  "script": "Günaydın. İşte bugünün öne çıkan haberleri.",
+  "locale": "tr-TR",
+  "estimatedSeconds": 95,
+  "items": [
+    {
+      "storyShortId": "k3f9a2xq",
+      "path": "/haber/girne-sahil-yolu-calismasi-k3f9a2xq",
+      "headline": "Girne’de sahil yolu çalışması bu hafta tamamlanıyor",
+      "line": "Girne sahil yolundaki çalışma cuma günü bitiyor.",
+      "sourceCount": 3
+    }
+  ],
+  "whatsappText": "*Sabah özeti*\n1. Girne sahil yolu\nhttps://adahaber.example/l/abc",
+  "publishedAt": "2026-11-26T09:40:00.000Z",
+  "path": "/ozet/2026-11-26/sabah"
+}

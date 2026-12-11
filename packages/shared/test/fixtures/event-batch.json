@@ -1,0 +1,17 @@
+{
+  "analyticsId": "5b0f6c2e-8a41-4a57-9c1a-1f3c2d4e5f60",
+  "sessionId": "s_8f3a2c1d",
+  "platform": "web",
+  "appVersion": "1.0.0",
+  "events": [
+    {
+      "name": "story_open",
+      "at": "2026-11-26T09:40:00.000Z",
+      "props": {
+        "shortId": "k3f9a2xq",
+        "surface": "feed",
+        "position": 2
+      }
+    }
+  ]
+}

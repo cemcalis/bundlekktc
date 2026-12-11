@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:dcterms="http://purl.org/dc/terms/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+	>
+
+<channel>
+	<title>Gizmodo</title>
+	<atom:link href="https://gizmodo.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://gizmodo.com/</link>
+	<description>The Future Is Here</description>
+	<lastBuildDate>Fri, 27 Nov 2026 20:15:31 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>OpenAI Files Counterclaim Against Apple in Ongoing Trade Secrets Fight</title>
+		<link>https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263</link>
+					<comments>https://gizmodo.com/openai-files-counterclaim-against-apple-in-ongoing-trade-secrets-fight-2000846263#respond</comments>
+		
+		<dc:creator><![CDATA[Gizmodo staff]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 20:08:53 +0000</pubDate>
+		<category><![CDATA[Tech News]]></category>
+		<guid isPermaLink="false">https://gizmodo.com/?p=2000846263</guid>
+
+					<description><![CDATA[Relations between the two companies have soured as they compete to put AI-powered personal devices on the market]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://gizmodo.com/app/uploads/2026/09/OpenAIlogo-1280x853.jpg" medium="image" type="image/jpeg" width="1280" height="853" />
+		<media:thumbnail url="https://gizmodo.com/app/uploads/2026/09/OpenAIlogo-1280x853.jpg" width="1280" height="853" />
+		<enclosure url="https://gizmodo.com/app/uploads/2026/09/OpenAIlogo-1280x853.jpg" type="image/jpeg" length="254488" />
+	</item>
+<item>
+		<title>Texas Lifts Short-Lived Data Center Moratorium Despite Clear Public Opposition to Such Projects</title>
+		<link>https://gizmodo.com/texas-lifts-short-lived-data-center-moratorium-despite-clear-public-opposition-to-such-projects-2000846251</link>
+					<comments>https://gizmodo.com/texas-lifts-short-lived-data-center-moratorium-despite-clear-public-opposition-to-such-projects-2000846251#respond</comments>
+		
+		<dc:creator><![CDATA[Tom Hawking]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 18:25:51 +0000</pubDate>
+		<category><![CDATA[Politics]]></category>
+		<guid isPermaLink="false">https://gizmodo.com/?p=2000846251</guid>
+
+					<description><![CDATA[It's a free-for-all until Governor-elect Gina Hinojosa takes office in January.]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://gizmodo.com/app/uploads/2026/01/Crusoe-data-center-Texas-1280x853.jpg" medium="image" type="image/jpeg" width="1280" height="853" />
+		<media:thumbnail url="https://gizmodo.com/app/uploads/2026/01/Crusoe-data-center-Texas-1280x853.jpg" width="1280" height="853" />
+		<enclosure url="https://gizmodo.com/app/uploads/2026/01/Crusoe-data-center-Texas-1280x853.jpg" type="image/jpeg" length="659447" />
+	</item>
+<item>
+		<title>Hackers Have Been Remotely Hijacking Bitcoin Miners&#8217; Computing Power</title>
+		<link>https://gizmodo.com/hackers-have-been-remotely-hijacking-bitcoin-miners-computing-power-2000846211</link>
+					<comments>https://gizmodo.com/hackers-have-been-remotely-hijacking-bitcoin-miners-computing-power-2000846211#respond</comments>
+		
+		<dc:creator><![CDATA[Kyle Torpey]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 18:06:50 +0000</pubDate>
+		<category><![CDATA[Cryptocurrencies]]></category>
+		<guid isPermaLink="false">https://gizmodo.com/?p=2000846211</guid>
+
+					<description><![CDATA[Miners don’t get the bitcoin their hardware has produced if someone else is controlling the payout address.]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://gizmodo.com/app/uploads/2025/12/bitcoin_miner-1280x853.jpg" medium="image" type="image/jpeg" width="1280" height="853" />
+		<media:thumbnail url="https://gizmodo.com/app/uploads/2025/12/bitcoin_miner-1280x853.jpg" width="1280" height="853" />
+		<enclosure url="https://gizmodo.com/app/uploads/2025/12/bitcoin_miner-1280x853.jpg" type="image/jpeg" length="1178527" />
+	</item>
+<item>
+		<title>Australia&#8217;s Mysterious Trenches Reveal a Vast Underground World</title>
+		<link>https://gizmodo.com/australias-mysterious-trenches-reveal-a-vast-underground-world-2000846193</link>
+					<comments>https://gizmodo.com/australias-mysterious-trenches-reveal-a-vast-underground-world-2000846193#respond</comments>
+		
+		<dc:creator><![CDATA[Passant Rabie]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 17:23:18 +0000</pubDate>
+		<category><![CDATA[Earth Science]]></category>
+		<guid isPermaLink="false">https://gizmodo.com/?p=2000846193</guid>
+
+					<description><![CDATA[Scientists find clues to underground caves hiding beneath ancient riverbeds.]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://gizmodo.com/app/uploads/2026/11/nullarbor_plain-1280x853.jpg" medium="image" type="image/jpeg" width="1280" height="853" />
+		<media:thumbnail url="https://gizmodo.com/app/uploads/2026/11/nullarbor_plain-1280x853.jpg" width="1280" height="853" />
+		<enclosure url="https://gizmodo.com/app/uploads/2026/11/nullarbor_plain-1280x853.jpg" type="image/jpeg" length="246190" />
+	</item>
+<item>
+		<title>Silksong&#8217;s Free Sea of Sorrow Expansion Brings Fishing to the Game in December</title>
+		<link>https://gizmodo.com/silksongs-free-sea-of-sorrow-expansion-brings-fishing-to-the-game-in-decembe-2000846209</link>
+					<comments>https://gizmodo.com/silksongs-free-sea-of-sorrow-expansion-brings-fishing-to-the-game-in-decembe-2000846209#respond</comments>
+		
+		<dc:creator><![CDATA[Wes Davis]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 17:17:44 +0000</pubDate>
+		<category><![CDATA[Culture]]></category>
+		<guid isPermaLink="false">https://gizmodo.com/?p=2000846209</guid>
+
+					<description><![CDATA[Maybe you'll need a Hollow Knight break from GTA VI by then.]]></description>
+		
+					<wfw:commentRss></wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://gizmodo.com/app/uploads/2026/11/SilksongSeaofSorrow-1280x853.jpg" medium="image" type="image/jpeg" width="1280" height="853" />
+		<media:thumbnail url="https://gizmodo.com/app/uploads/2026/11/SilksongSeaofSorrow-1280x853.jpg" width="1280" height="853" />
+		<enclosure url="https://gizmodo.com/app/uploads/2026/11/SilksongSeaofSorrow-1280x853.jpg" type="image/jpeg" length="284750" />
+	</item>
+	</channel>
+</rss>

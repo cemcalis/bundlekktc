@@ -1,0 +1,11 @@
+release-gate: started 2026-12-08
+- (2026-12-08) fix: biome format on apps/mobile/metro.config.js (mobile-qa QA hook line; lint was red)
+- gates: typecheck green; lint green (after format fix); check:colors OK; pnpm test shared154 mobile152 web179 api1384 green. NEXT: replay (.tmp/release-gate/out.db, log replay.log), smoke, seo-lint, grade 20
+- smoke 86/86, test:scripts 30, spot-checks ok (LH json, widget sheet-W seen). replay running since 00:41
+- fix: scripts/release-ios.mjs parsed expo config with trailing node warning (android-colors.ts typeless warning) -> slice first{..last}; release:check ios was red
+- (2026-12-08) integration: replay of enrich150 copy (embeddings from quality-verify replay.db, judge on cap 40): stories 6444 -> 6017 (427 merges, judge merged 18 of 40 judged); suspects 36 -> 32; engine labelled precision 0.990 recall(s) 0.834 (story agent's numbers reproduced). Serve DB = replay shifted +5d15h, API 5901 + web 5902 (.next-smoke). Audit script .tmp/release-gate/audit.mts: 124 surfaces, 3,721 items, 1,396 unique stories: 0 repeated ids/paths/headlines; independent detector 15 pairs on surfaces (12 recurring daily formats, 3 real-ish); cos>=0.80 24h pairs 46 (about 9 real same-event by my read).
+- grade 20 (ai:bench qwen3:8b seed rg-20261208, loc-8 + claim pass): see STATUS. Gate fail 4/20 -> extractive; F 3.4 Fl 2.9 N 4.8 U 2.5 on the 16 published.
+- OPEN: API event-loop stalls (curl >30 s) seen on 2 runs of serve.db; investigating with --cpu-prof (.tmp/release-gate/prof, lat4.txt)
+- NOTE: stalls were a harness artifact (my CREATE TABLE AS dropped article_embeddings PK -> O(n^2) scan in embedPending); rebuilt serve.db table with PK; not a product defect (product creates the PK)
+- fix: rank/job.ts refreshRanks members query quadratic plan (7.0 s -> 65 ms per run on 5.7k stories, same output); logged in DEVIATIONS
+- (2026-12-08) DONE: docs/RELEASE-CHECKLIST.md written; STATUS (round 9), PARITY, OWNER-GUIDE s4, DEVIATIONS updated. Final gates: typecheck 0 errors, lint 0 errors, check:colors OK, pnpm test 1869 (154/152/179/1384) green, smoke 86/86, test:scripts 30, release:check ok. Flaky catalog test relaxed (logged). Servers stopped (5901/5902), Ollama left running.

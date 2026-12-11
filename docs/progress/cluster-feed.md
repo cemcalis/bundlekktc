@@ -1,0 +1,14 @@
+# cluster-feed progress
+- 2026-11-26 started. Read brief/schema/contract. Routes follow packages/shared client (/feed/stories, /categories/:slug/stories, ...) plus task aliases.
+- Plan: cluster (text,similarity,engine,service,job) -> rank (pure+job) -> feed (mapper,routes) -> search -> seed (db/seed/*, cli) -> tests -> verify.
+- cluster: text/similarity/engine/service/index written, typechecks. next: labeled tests + tuning
+- cluster tests green (13). tuned threshold 0.36; KNOWN_HARD near-miss documented. next: rank
+- rank done + tests (14). next: feed module (i18n, mapper, queries, detail, routes)
+- feed module written (ctx,cursor,mapper,queries,detail,home,foryou,routes); tsc clean for my modules, untested. next: seed (db/seed), then feed tests, search
+- seed done (db/seed/{data,index,cli}.ts; seed:demo now points to it, 150 stories/382 articles OK). next: search module, feed tests, verify (curl, p95), biome
+- search module written (query.ts, index.ts); publicSource moved to feed/mapper. next: tsc, search+feed tests, curl verify
+- search tests green (11); feed minimal-app helper (test/feed/helpers.ts); autoload cli bug filed in REQUESTS. next: feed contract tests, curl/p95 verify, biome
+- feed contract tests green (18). next: curl verify with p95, biome, full test+typecheck, final
+- DONE: all 4 modules + seed; 56 tests green (cluster 13, rank 14, feed 18, search 11); tsc + biome clean on owned files. Verified 16 routes via db/seed/serve.ts (feed+search only; real server blocked by ingest/cli autoload bug, see REQUESTS): all 200, p95 7-11 ms (curl-inclusive, 200 req each).
+- Search ranking: 0.6 bm25 + 0.25 recency (tau 96h) + 0.1 source + 0.05 heat. Extra params /v1/search: source, from, to. /v1/search/trending reads analytics_daily metric 'search_query'.
+- Known: clusterBatch not yet exercised against live ingest data; real buildApp() fails until autoload ignores modules/ingest/cli.

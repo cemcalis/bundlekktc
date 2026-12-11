@@ -1,0 +1,1135 @@
+{
+  "Home": {
+    "title": "Nordzypern Nachrichten, an einem Ort",
+    "lead": "Ein Nachrichten-Feed aus lokalen Quellen mit KI-gestützten Zusammenfassungen.",
+    "switchLanguage": "Türkisch | Englisch",
+    "district": {
+      "title": "In welchem Bezirk sind Sie?",
+      "text": "Für Wetter und die nöbetrende Apotheke benötigt. Sie können es jederzeit ändern.",
+      "skip": "Jetzt nicht"
+    }
+  },
+  "Meta": {
+    "description": "Eine KI-gestützte Nachrichten-App, die Nordzypern-Nachrichten aus lokalen Quellen sammelt."
+  },
+  "Shell": {
+    "skip": "Zum Inhalt springen",
+    "homeLink": "{brand} Startseite",
+    "header": {
+      "label": "Seitenkopf"
+    },
+    "search": {
+      "label": "Suchen",
+      "placeholder": "In den Nachrichten suchen",
+      "submit": "Suche starten"
+    },
+    "nav": {
+      "label": "Rubriken",
+      "guide": "Ratgeber",
+      "kisa": "Kompakt",
+      "digest": "Tagesüberblick",
+      "store": "Katalog",
+      "games": "Spiele",
+      "more": "Entdecken",
+      "home": "Start",
+      "myAda": "Mein Ada"
+    },
+    "region": {
+      "label": "Region",
+      "kktc": "Zypern",
+      "tr": "Türkei",
+      "world": "Welt",
+      "global": "Weltausgabe"
+    },
+    "theme": {
+      "label": "Darstellung",
+      "system": "System",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "auto": "Automatisch",
+      "current": "Darstellung: {mode}"
+    },
+    "language": {
+      "label": "Sprache",
+      "current": "Sprache: {language}"
+    },
+    "footer": {
+      "label": "Seitenfuß",
+      "categories": "Rubriken",
+      "legal": "Rechtliche Hinweise",
+      "follow": "Folgen Sie uns",
+      "aiNote": "Zusammenfassungen werden mit KI erstellt. Nachrichteninhalt gehört seinen Verlagen; jede Seite verweist auf das Originalartikel.",
+      "copyright": "© {year} {brand}. Alle Rechte vorbehalten.",
+      "links": {
+        "privacy": "Datenschutz",
+        "terms": "Nutzungsbedingungen",
+        "imprint": "Impressum",
+        "cookies": "Cookie-Richtlinie",
+        "kvkk": "KVKK Information",
+        "takedown": "Inhaltsentfernung und Urheberrecht",
+        "publisher": "Anfrage von Verlagen",
+        "corrections": "Korrekturen",
+        "bot": "AdaBot",
+        "about": "Über uns",
+        "contact": "Kontakt",
+        "advertise": "Werben und Verleger"
+      },
+      "me": "Für dich",
+      "meLinks": {
+        "guide": "Ratgeber",
+        "digest": "Tagesüberblick",
+        "kisa": "Kompakt",
+        "store": "Inhaltsstore",
+        "games": "Spiele",
+        "myAda": "Mein Ada",
+        "ask": "Habern Fragen",
+        "saved": "Gespeichert",
+        "following": "Was ich folge",
+        "settings": "Einstellungen",
+        "interests": "Meine Interessen",
+        "reader": "Lesemodus"
+      }
+    },
+    "election": {
+      "label": "Wahlperiode"
+    },
+    "appBanner": {
+      "title": "{brand} in Ihrer Tasche",
+      "text": "Schneller lesen, Benachrichtigungen und Offline-Modus.",
+      "cta": "App laden",
+      "dismiss": "Schließen",
+      "scan": "Mit dem Handy scannen, um die App zu laden."
+    },
+    "widgets": {
+      "label": "Live-Anzeigen",
+      "more": "Ratgeber",
+      "city": "Stadt"
+    },
+    "tabbar": {
+      "label": "Hauptnavigation",
+      "news": "Nachrichten",
+      "guide": "Ratgeber",
+      "listen": "Hören",
+      "search": "Suchen",
+      "me": "Ich"
+    }
+  },
+  "Ui": {
+    "close": "Schließen",
+    "back": "Zurück",
+    "loading": "Wird geladen",
+    "more": "Mehr",
+    "less": "Weniger",
+    "empty": {
+      "title": "Hier ist noch nichts",
+      "text": "Bleiben Sie einen Moment, neue Nachrichten werden hier erscheinen."
+    },
+    "error": {
+      "title": "Etwas ist schiefgelaufen",
+      "text": "Die Seite konnte nicht geladen werden. Versuchen Sie es in ein paar Sekunden erneut."
+    },
+    "apiDown": {
+      "title": "Die Nachrichten sind derzeit nicht erreichbar",
+      "text": "Wir konnten den Server nicht erreichen. Das könnte vorübergehend sein; versuchen Sie es erneut."
+    },
+    "offline": {
+      "title": "Sie sind offline",
+      "text": "Wenn die Verbindung wiederhergestellt wird, aktualisiert sich die Seite automatisch."
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "text": "Der Artikel, den Sie suchen, wurde möglicherweise verschoben oder gelöscht.",
+      "home": "Zur Startseite"
+    },
+    "gone": {
+      "title": "Dieser Inhalt wurde entfernt",
+      "text": "Diese Seite wurde auf Wunsch des Verlegers oder Rechtsinhabers aus dem Netz genommen."
+    },
+    "pagination": {
+      "label": "Seitennummerierung",
+      "prev": "Vorherige Seite",
+      "next": "Nächste Seite",
+      "page": "Seite {n}",
+      "current": "Seite {n}, aktuelle Seite",
+      "more": "Weitere Nachrichten",
+      "endOfFeed": "Heute ist das alles",
+      "older": "Ältere Nachrichten"
+    },
+    "breadcrumbs": {
+      "label": "Breadcrumbs"
+    },
+    "card": {
+      "aria": "{title}. {source}, {time}. {sources}",
+      "breaking": "Live /no",
+      "sponsored": "Sponsorlu",
+      "sponsoredBy": "Sponsorlu · {advertiser}",
+      "bookmark": "Haberi kaydet",
+      "unbookmark": "Aus gespeicherten Nachrichten entfernen",
+      "rank": "Nummer {n}",
+      "updated": "Güncellendi"
+    },
+    "headline": {
+      "toggleLabel": "Titelart",
+      "aiNote": "Der neutrale Titel wurde von KI geschrieben"
+    },
+    "ai": {
+      "explainerTitle": "Yapay zeka özeti nedir?",
+      "explainerOpen": "Öffnen Sie die KI-Erklärung"
+    },
+    "evidence": {
+      "show": "Beleg: {source}",
+      "hide": "Beleg ausblenden",
+      "multiple": "Beweise: {count} Quellen",
+      "none": "Keine Beweise gefunden"
+    },
+    "coverage": {
+      "neutral": "Neutral",
+      "publisher": "Verlagstitel",
+      "first": "İlk haber",
+      "showAll": "Tümünü göster",
+      "showLess": "Daha az göster"
+    },
+    "timeline": {
+      "more": "Daha fazla göster",
+      "less": "Daha az göster",
+      "updatedAt": "Aktualisiert {time}"
+    },
+    "image": {
+      "credit": "Bild: {source}",
+      "decorative": "Bild konnte nicht geladen werden"
+    },
+    "share": {
+      "title": "Teilen",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram-Geschichte",
+      "facebook": "Facebook",
+      "copy": "Link kopieren",
+      "saveCard": "Karte speichern",
+      "copied": "Link kopiert",
+      "preview": "Vorschau der Teilkarte"
+    },
+    "widget": {
+      "lastChecked": "Zuletzt geprüft: {time}",
+      "stale": "Veraltete Daten",
+      "source": "Quelle: {source}",
+      "loading": "Daten werden geladen"
+    },
+    "toast": {
+      "dismiss": "Benachrichtigung schließen",
+      "undo": "Rückgängig"
+    },
+    "summarySheet": {
+      "title": "{count, plural, one {Basierend auf # Quelle} other {Basierend auf # Quellen}}"
+    }
+  },
+  "Pages": {
+    "home": {
+      "breaking": "Eilmeldung",
+      "topics": "Themen der Stunde",
+      "aside": "Seitenleiste",
+      "weather": "Wetter",
+      "prayer": "Gebetszeiten",
+      "minMax": "Tief {min}°, Hoch {max}°",
+      "nextPrayer": "Nächstes: {name} um {time}"
+    },
+    "prayer": {
+      "imsak": "Imsak",
+      "gunes": "Sonnenaufgang",
+      "ogle": "Dhuhr",
+      "ikindi": "Asr",
+      "aksam": "Maghrib",
+      "yatsi": "Isha"
+    },
+    "hub": {
+      "pageOf": "Seite {n}",
+      "emptyTitle": "Hier sind noch keine Nachrichten",
+      "emptyText": "Neue Nachrichten werden hier erscheinen. In der Zwischenzeit können Sie die Startseite ansehen.",
+      "category": "Kategorie",
+      "topic": "Thema",
+      "district": "Bezirk",
+      "source": "Quelle",
+      "archive": "Nachrichtenarchiv",
+      "related": "Verwandte Themen und Kategorien",
+      "visitSite": "Zu {domain} gehen",
+      "days": "Tag durchblättern",
+      "prevDay": "Vorheriger Tag",
+      "nextDay": "Nächster Tag"
+    },
+    "article": {
+      "imageCredit": "Bild: {credit}",
+      "thin": "Für diese Geschichte gibt es nicht genug Informationen.",
+      "bodyLabel": "Habertext",
+      "keyPoints": "Wichtige Punkte",
+      "report": "Etwas falsch? Melden Sie es",
+      "rights": "Der Überblick auf dieser Seite wurde von KI basierend nur auf dem Titel und Auszug veröffentlicht von {source} erstellt. Alle Rechte an der Geschichte gehören ihrem Verleger.",
+      "aside": "Seitenleiste",
+      "explore": "Weiter erkunden",
+      "related": "Verwandte Geschichten",
+      "ctaLabel": "Weiterlesen",
+      "ctaTitle": "Lesen Sie die vollständige Geschichte auf {source}"
+    },
+    "story": {
+      "imageCredit": "Bild: {credit}",
+      "thin": "Für diese Geschichte gibt es nicht genug Informationen.",
+      "synthesis": "Geschichte im Detail",
+      "sourcesAndComparison": "Quellen und Vergleich",
+      "sourceLinks": "Quellverknüpfungen ({count})",
+      "adaPage": "Geschichten-Seite",
+      "report": "Etwas falsch? Melden Sie es",
+      "rights": "Die Texte auf dieser Seite wurden von KI basierend auf Titeln und Auszügen veröffentlicht von den Quellen erstellt; jede Aussage wird zugeordnet. Alle Rechte an den Geschichten gehören ihren Verlegern.",
+      "aside": "Seitenleiste",
+      "explore": "Weiter erkunden",
+      "related": "Verwandte Geschichten",
+      "bar": {
+        "label": "Aktionen zur Nachricht",
+        "listen": "Hören",
+        "stop": "Stopp",
+        "whatsapp": "WhatsApp",
+        "whatsappLong": "Per WhatsApp senden",
+        "save": "Speichern",
+        "saved": "Gespeichert",
+        "savedToast": "Gespeichert",
+        "unsavedToast": "Aus Gespeichertem entfernt",
+        "textSize": "Text",
+        "size": {
+          "m": "Schriftgröße: normal",
+          "l": "Schriftgröße: groß",
+          "xl": "Schriftgröße: sehr groß"
+        }
+      }
+    },
+    "search": {
+      "title": "In den Nachrichten suchen",
+      "description": "Nachrichten, Quellen und Themen aus Nordzypern suchen.",
+      "resultsFor": "Ergebnisse für „{q}“",
+      "clear": "Suche zurücksetzen",
+      "suggestions": "Suchvorschläge",
+      "kind": {
+        "query": "Suchen",
+        "source": "Quelle",
+        "topic": "Thema",
+        "district": "Bezirk",
+        "story": "Geschichte",
+        "author": "Autor"
+      },
+      "types": "Ergebnistyp",
+      "filters": "Kategoriefilter",
+      "allCategories": "Alle Kategorien",
+      "tab": {
+        "all": "Alle",
+        "stories": "Geschichten",
+        "sources": "Quellen",
+        "topics": "Themen",
+        "authors": "Autoren"
+      },
+      "articles": "Quellenartikel",
+      "failedTitle": "Suche ist im Moment nicht verfügbar",
+      "failedText": "Ein paar Sekunden warten und erneut versuchen.",
+      "noResultsHelp": "Schreibweise prüfen oder einen kürzeren, allgemeineren Ausdruck verwenden.",
+      "popularTopics": "Beliebte Themen"
+    }
+  },
+  "Rest": {
+    "rehber": {
+      "title": "Ratgeber",
+      "hubTitle": "Rehber: GGTC tägliche Dienstleistungen",
+      "lead": "Wetter, Wechselkurse und Gold, Gebetszeiten, Notapotheken, gesetzliche Feiertage und Notrufnummern: an einem Ort, täglich aktualisiert.",
+      "hubMeta": "Wetter, Wechselkurse und Gold für Nordzypern, mit Quellen und letztem Aktualisierungszeitpunkt.",
+      "updated": "Aktualisiert {time}",
+      "verified": "Letzte Überprüfung {time}",
+      "source": "Quelle",
+      "today": "Heute",
+      "districtPick": "Bezirk auswählen",
+      "districts": "Bezirke",
+      "otherDistricts": "Andere Bezirke",
+      "relatedTitle": "Weitere Reihen",
+      "faq": "Häufige Fragen",
+      "openGuide": "Rehber öffnen",
+      "staleNote": "Die Quelle antwortet nicht; die letzte bekannte Daten werden angezeigt.",
+      "noData": "Diese Information ist derzeit nicht verfügbar. Bitte versuchen Sie es später erneut.",
+      "externalLink": "Externe Verknüpfung: in einem neuen Tab öffnen",
+      "askTitle": "Habern Fragen",
+      "askText": "Frage zu den heutigen Nachrichten stellen; Antworten werden nur aus Quellen gebaut.",
+      "digestTitle": "Tagesüberblick",
+      "digestText": "Lesen oder hören Sie den Morgen- und Abendbrief.",
+      "cards": {
+        "weather": "Wetter",
+        "fx": "Wechselkurse und Gold",
+        "prayer": "Gebetszeiten",
+        "pharmacies": "Diensteczan",
+        "holidays": "Feiertage",
+        "emergency": "Notrufnummern",
+        "outages": "Kesinti, Flüge und Fähren"
+      },
+      "weather": {
+        "title": "{district} Wetter",
+        "h1": "{district} Wetter",
+        "metaTitle": "{district} Wetter heute",
+        "metaDesc": "Wetter für {district} heute: aktuelle Temperatur, stündliche Vorhersage und 10-tägige Aussicht. {summary}",
+        "summary": "Am {date} in {district} ist es {condition}, {temp}°C. Heutige Tiefsttemperatur {min}°C, Höchsttemperatur {max}°C.",
+        "feels": "Gefühlt",
+        "humidity": "Feuchtigkeit",
+        "wind": "Wind",
+        "hourly": "Stündliche Vorhersage",
+        "daily": "10-tägige Vorhersage",
+        "min": "Tiefsttemperatur",
+        "max": "Höchsttemperatur",
+        "precip": "Regenwahrscheinlichkeit",
+        "kph": "km/h",
+        "now": "Jetzt",
+        "intro": "Aktuelle Bedingungen und die Aussicht für die kommenden Tage. Die Daten stammen von einem internationalen Wetterdienst und sind ungefähr; folgen Sie dem Meteorologischen Dienst für offizielle Warnungen."
+      },
+      "fx": {
+        "h1": "Wechselkurse und Goldkurse",
+        "metaTitle": "Wechselkurse und Goldkurse heute: USD, EUR, GBP, Gramm Gold",
+        "metaDesc": "Wechselkurse und Goldpreise für {date}. {summary}",
+        "summary": "USD {usd}, EUR {eur}, GBP {gbp}; gram gold {gold}.",
+        "currency": "Currency",
+        "buy": "Buy",
+        "sell": "Sell",
+        "mid": "Mid rate",
+        "change": "Change",
+        "gold": "Gold",
+        "goldGram": "Gram gold",
+        "goldCeyrek": "Quarter coin",
+        "goldYarim": "Half coin",
+        "goldTam": "Full coin",
+        "goldOns": "Gold ounce (USD)",
+        "indicative": "Goldpreise sind anzeigend; Schmuckpreise können sich unterscheiden.",
+        "intro": "Today’s rates in Turkish lira. This page is not investment advice."
+      },
+      "prayer": {
+        "h1": "{district} prayer times",
+        "metaTitle": "{district} prayer times today",
+        "metaDesc": "{date} Gebetszeiten für {district}: Fajr {imsak}, Dhuhr {ogle}, Maghrib {aksam}. Mit nächster Gebetszeit und Methode.",
+        "summary": "Am {date} in {district}: imsak {imsak}, sunrise {gunes}, dhuhr {ogle}, asr {ikindi}, maghrib {aksam}, isha {yatsi}.",
+        "next": "Next prayer: {name}, {time}",
+        "method": "Calculation method: {method}",
+        "intro": "Die Zeiten werden in der lokalen Zeit angezeigt und können sich um einige Minuten von der offiziellen Tabelle unterscheiden.",
+        "faq1q": "Ist imsak dasselbe wie der Morgenruf?",
+        "faq1a": "Imsak markiert den Beginn der Morgengebetszeit, zu der der Morgenruf gesprochen wird.",
+        "faq2q": "Unterscheiden sich die Zeiten zwischen den Bezirken?",
+        "faq2a": "Ja, sie können sich auf der Insel um einige Minuten unterscheiden, also wählen Sie Ihren Bezirk."
+      },
+      "pharmacies": {
+        "h1": "{district} nöbetçi eczaneler",
+        "metaTitle": "{district} nöbetçi eczane heute ({date})",
+        "metaDesc": "Nöbetçi eczaneler in {district} für {date}: Adresse, Telefon und Nöbetzeiten. {summary}",
+        "summary": "Heute {count} nöbetçi eczaneler sind für {district} gelistet.",
+        "summaryNone": "Heute konnte für {district} keine Liste der nöbetçi eczaneler abgerufen werden.",
+        "hours": "Nöbetzeiten",
+        "call": "Anrufen",
+        "map": "In Karten öffnen",
+        "intro": "Die Liste basiert auf dem von der Türkischen Apothekerkammer von Zypern veröffentlichten Nöbetplan. Bitte bestätigen Sie vorab per Telefon.",
+        "faq1q": "Welche Zeiten sind die nöbetçi eczaneler geöffnet?",
+        "faq1a": "Die Nöbetzeiten variieren pro Apotheke; Start- und Endzeiten sind in jeder Zeile angegeben. Im Notfall rufen Sie 112 an.",
+        "faq2q": "Wie oft wird die Liste aktualisiert?",
+        "faq2a": "Der Plan wird täglich aktualisiert; schauen Sie auf die Überprüfungzeit oben auf der Seite.",
+        "empty": "Für diesen Bezirk ist heute keine nöbetçi eczane gelistet. Schauen Sie in die angrenzenden Bezirke."
+      },
+      "holidays": {
+        "h1": "KKTC öffentliche Feiertage {year}",
+        "metaTitle": "{year} Nordzypern öffentliche Feiertage",
+        "metaDesc": "{year} Nordzypern öffentlicher Feiertagskalender: religiöse Feiertage, nationale Tage und Halbtag. {summary}",
+        "summary": "Nächste Feier: {name}, {date}.",
+        "summaryNone": "Es bleiben keine öffentlichen Feiertage dieses Jahr.",
+        "next": "Nächste Feier",
+        "daysLeft": "{count, plural, =0 {heute} =1 {morgen} other {in # Tagen}}",
+        "kind": {
+          "official": "Öffentliche Feier",
+          "religious": "Religiöse Feier",
+          "national": "Nationale Tag",
+          "half-day": "Halbtag"
+        },
+        "intro": "Öffentliche Feiertage und religiöse Festtage. Religiöse Daten verschieben sich jedes Jahr mit dem Mondkalender.",
+        "passed": "Vorher",
+        "upcoming": "Kommend",
+        "faq1q": "Warum ändern sich die Daten der religiösen Feiertage jedes Jahr?",
+        "faq1a": "Sie folgen dem Mondkalender, also verschieben sie sich jedes Jahr um etwa elf Tage früher im Gregorianischen Kalender."
+      },
+      "emergency": {
+        "h1": "Nordzypern Notrufnummern",
+        "metaTitle": "Nordzypern Notrufnummern: Rettungswagen, Polizei, Feuerwehr",
+        "metaDesc": "Notrufnummern in Nordzypern: Rettungswagen, Polizei, Feuerwehr und mehr, mit dem letzten Überprüfungstermin.",
+        "summary": "Im Notfall zuerst 112 anrufen.",
+        "call": "Anrufen",
+        "intro": "Die Nummern werden von offiziellen Seiten überprüft. Speichern Sie diese Seite, um sie offline anzuzeigen.",
+        "faq1q": "Welche Nummer sollte ich im Notfall zuerst anrufen?",
+        "faq1a": "Lebensbedrohende Situation: 112 für einen Notarzt rufen; zur Polizei und Feuerwehr siehe untenstehende Liste."
+      },
+      "outages": {
+        "h1": "Kesintiler, Flüge und Fähren",
+        "metaTitle": "Nordzypern elektrik und wasserunterbrechungen, flüge und fähren verbindungen",
+        "metaDesc": "Planmäßige elektrik und wasserunterbrechungen, sowie schnelle verbindungen zu offiziellen seiten für ercan flüge und fähren-timetable.",
+        "intro": "Unterbrechungen werden so weit gelistet, wie sie veröffentlicht werden; eine leere liste bedeutet, dass keine veröffentlicht wurde. Für flüge und fähren verweisen wir auf die eigenen seiten der betreiber.",
+        "none": "Es wird derzeit keine planmäßige unterbrechung veröffentlicht.",
+        "power": "Elektrik",
+        "water": "Wasser",
+        "other": "Andere",
+        "from": "Von",
+        "to": "Bis",
+        "links": "Offizielle verbindungen",
+        "linkKibtek": "Kıb-Tek: elektrik mitteilungen",
+        "linkKibtekText": "Planmäßige elektrik unterbrechungen und arbeitsstörungen.",
+        "linkFlights": "Ercan fluginformation",
+        "linkFlightsText": "Flughafenseite für abflüge und ankünfte.",
+        "linkFerry": "Fähren-timetable",
+        "linkFerryText": "Girne–Taşucu seeüberquerung planung.",
+        "linkNote": "Verbindungen werden von redakteuren ausgewählt; wir sind nicht für ihr inhalt verantwortlich."
+      },
+      "hub": {
+        "pharmacyTitle": "Eczane heute im dienst: {district}",
+        "call": "Anrufen",
+        "directions": "Route | Yol tarifi",
+        "weatherNow": "{district} gerade jetzt",
+        "nextPrayer": "Nächste Gebetszeit",
+        "usd": "US-Dollar | Dolar",
+        "eur": "Euro",
+        "gold": "Gold (Gramm)"
+      }
+    },
+    "ozet": {
+      "title": "Tagesüberblick",
+      "morning": "Morgensperrbrief | Sabah bülteni",
+      "evening": "Abendbriefing",
+      "metaDesc": "{date} {edition}: Tagesüberblick über Nordzypern mit Verweisen auf Quellen für jede Geschichte.",
+      "notFound": "Zum Datum wurde kein Tagesüberblick gefunden.",
+      "notFoundText": "Es erscheint hier, sobald es veröffentlicht wird. In der Zwischenzeit durchsuchen Sie die neuesten Nachrichten.",
+      "latest": "Neueste Nachrichten | Son haberler",
+      "script": "Text des Überblicks | Bülten metni",
+      "stories": "Nachrichten in diesem Überblick | Bültendeki haberler",
+      "sources": "{count, plural, one {# Quelle} other {# Quellen}}",
+      "listen": "Hören",
+      "play": "Abspielen | Dinle",
+      "pause": "Pause | Duraklat",
+      "resume": "Fortsetzen | Devam et",
+      "stop": "Stopp",
+      "speed": "Geschwindigkeit",
+      "voice": "Stimme | Ses",
+      "noVoice": "Ihr Browser unterstützt keine Sprachwiedergabe. Sie können den Text lesen.",
+      "duration": "Ca. {min} min",
+      "share": "Teilen Sie den Bericht",
+      "whatsapp": "Auf WhatsApp teilen",
+      "copy": "Link kopieren",
+      "other": "Andere Übersicht",
+      "prev": "Vorheriger Tag",
+      "today": "Bugünün özeti",
+      "aiNote": "Dieser Bülten wird künstlicher Intelligenz aus Nachrichten-Zusammenfassungen erstellt und kann Fehler enthalten."
+    },
+    "me": {
+      "savedTitle": "Gespeichert",
+      "savedMeta": "Gespeicherte Nachrichten werden auf diesem Gerät gespeichert.",
+      "savedEmpty": "Noch keine gespeicherten Nachrichten",
+      "savedEmptyText": "Tippen Sie auf „Speichern“ neben einer Nachricht, um sie hier zu sehen.",
+      "remove": "Entfernen",
+      "savedAt": "Gespeichert {time}",
+      "followTitle": "Was ich folge",
+      "followMeta": "Quellen, Themen und Bezirke, die Sie verfolgen.",
+      "followEmpty": "Sie verfolgen noch nichts",
+      "followEmptyText": "Verwenden Sie den „Verfolgen“-Knopf auf Quellenseiten, Themen- oder Bezirksseiten, oder wählen Sie unten aus.",
+      "followSuggest": "Empfohlene Verfolgungen",
+      "kind": {
+        "source": "Quellen",
+        "topic": "Themen",
+        "district": "Bezirke",
+        "category": "Rubriken",
+        "author": "Autoren"
+      },
+      "unfollow": "Verfolgen aufheben",
+      "follow": "Verfolgen",
+      "following": "Was ich folge",
+      "settingsTitle": "Einstellungen",
+      "settingsMeta": "Erscheinungsbild, Sprache, Bezirk und Privatsphäre-Einstellungen.",
+      "appearance": "Darstellung",
+      "language": "Sprache",
+      "district": "Mein Bezirk",
+      "districtNone": "Nicht ausgewählt",
+      "districtHint": "Die Nachrichten Ihres Bezirks werden auf der Startseite hervorgehoben.",
+      "headline": "Titelstil",
+      "headlineNeutral": "Neutrale Schlagzeile",
+      "headlineOriginal": "Originalschlagzeile",
+      "notifications": "Benachrichtigungen",
+      "notificationsText": "Aktivieren Sie unten unter dieser Browser-Bildschirm die Benachrichtigungen für Nachrichten und den Tagesüberblick; die Mobil-App bietet feinere Einstellungen.",
+      "privacy": "Datenschutz",
+      "analytics": "Anonyme Nutzungsmessung",
+      "analyticsText": "Wir messen, welche Seiten in anonymer und aggregierter Form genutzt werden. Sie können dies deaktivieren.",
+      "rotateId": "Messungskennung drehen",
+      "rotated": "Messungskennung gedreht",
+      "export": "Meine Daten herunterladen",
+      "exportText": "Laden Sie die Follows, Speicherungen und Präferenzen Ihres Geräteprofils als JSON herunter.",
+      "exportNone": "Nichts zum Herunterladen: kein Profil wurde auf diesem Gerät erstellt.",
+      "delete": "Meine Daten löschen",
+      "deleteText": "Das Geräteprofil und alles damit verbunden wird dauerhaft gelöscht.",
+      "deleteConfirmTitle": "Ihre Daten löschen?",
+      "deleteConfirmText": "Ihre Follows, gespeicherten Nachrichten und Präferenzen werden dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden.",
+      "deleteDone": "Ihre Daten wurden gelöscht",
+      "deleteNone": "Auf diesem Gerät gibt es kein zu löschendes Profil.",
+      "hasProfile": "Dieses Gerät hat ein Profil",
+      "noProfile": "Bislang wurde auf diesem Gerät kein Profil erstellt",
+      "on": "Auf",
+      "off": "Ab",
+      "legalLinks": "Datenschutzrichtlinie",
+      "install": "Die App installieren",
+      "installText": "{brand} zum Home-Bildschirm hinzufügen; sie öffnet sich auch offline.",
+      "installCta": "Installieren",
+      "installed": "Installiert",
+      "installIos": "In Safari auf „Teilen“ tippen, dann auf „Home-Bildschirm hinzufügen“."
+    },
+    "ask": {
+      "title": "Habern Fragen",
+      "meta": "Frage zu den heutigen Nachrichten stellen; Antworten werden nur aus Quellen gebaut.",
+      "lead": "Frage stellen; die Antwort wird nur aus Nachrichtentiteln und Zusammenfassungen mit Quellen gebaut.",
+      "label": "Ihre Frage",
+      "submit": "Frage",
+      "asking": "Antwort wird vorbereitet…",
+      "citations": "Quellen",
+      "consentTitle": "Ihre Frage wird an einen KI-Anbieter gesendet",
+      "consentBody": "Die von Ihnen eingegebene Frage wird an eine KI-Dienstleistung weitergeleitet, um eine Antwort zu generieren; sie wird nicht mit Ihrer Gerätekennung verknüpft und wird 30 Tage gespeichert.",
+      "consentAccept": "Ich stimme zu",
+      "consentDecline": "Abbrechen",
+      "consentMore": "Datenschutzrichtlinie lesen",
+      "refused": "Diese Frage können wir nicht beantworten",
+      "refusal": {
+        "thin_evidence": "Auf diesem Thema wurden nicht genügend Nachrichten gefunden.",
+        "election": "Wahlperiode: zu diesem Thema können Sie nur die Quellartikel lesen.",
+        "advice": "Wir können keine medizinischen, rechtlichen oder finanziellen Ratschläge geben.",
+        "off_topic": "Die Frage scheint nicht über Nachrichten zu gehen.",
+        "personal_data": "Wir antworten nicht auf Fragen mit persönlichen Daten.",
+        "unavailable": "Der Dienst ist im Moment nicht verfügbar."
+      },
+      "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "rate": "Zu viele Fragen; bitte einen Moment warten.",
+      "examples": "Beispielfragen",
+      "ex1": "Was ist heute in Kyrenia passiert?",
+      "ex2": "Gibt es eine Stromausfallmeldung?",
+      "ex3": "Was sind die wichtigsten Punkte der heutigen Wirtschaft?"
+    },
+    "legal": {
+      "draft": "TASLAK",
+      "draftNote": "Dieser Text ist ein Entwurf und keine rechtliche Beratung; eine Anwältin muss ihn vor der Veröffentlichung prüfen. Markierte Felder werden ausgefüllt.",
+      "onlyTr": "Dieses Dokument ist nur in Türkisch verfügbar.",
+      "toc": "Inhaltsverzeichnis"
+    },
+    "publisher": {
+      "title": "Verlagsantrag",
+      "meta": "Für Verleger: Steuern Sie, wie Ihre Geschichten erscheinen, oder senden Sie einen Entfernungsantrag oder einen Partnerschaftsantrag.",
+      "form": "Antragsformular",
+      "name": "Vollständiger Name",
+      "email": "E-Mail (korporativ bevorzugt)",
+      "org": "Veröffentlichung / Organisation",
+      "role": "Ihre Rolle",
+      "url": "Geschichte-Link (falls vorhanden)",
+      "scope": "Ihre Anfrage",
+      "scopes": {
+        "remove_source": "Meinen Quelltext vollständig entfernen",
+        "headline_link_only": "Nur Titel und Link anzeigen",
+        "no_ai": "Keine KI-Zusammenfassungen",
+        "no_images": "Meine Bilder nicht anzeigen",
+        "no_social": "Nicht auf sozialen Medien verwenden",
+        "snippet_length": "Zitate kürzen",
+        "remove_item": "Ein bestimmtes Element entfernen"
+      },
+      "message": "Details",
+      "affirm": "Ich erkläre, dass meine Informationen korrekt sind und ich berechtigt bin.",
+      "privacy": "Meine Anfrage wird zur Bearbeitung weitergeleitet (Datenschutzinformation).",
+      "submit": "Senden",
+      "sending": "Wird gesendet…",
+      "ok": "Anfrage erhalten",
+      "okText": "Referenz: {id}. Wir antworten bis {time}.",
+      "error": "Konnte nicht gesendet werden. Bitte prüfen Sie die Felder und versuchen Sie es erneut.",
+      "required": "Dieses Feld ist erforderlich"
+    },
+    "corrections": {
+      "title": "Korrekturen",
+      "meta": "Ein offenes Protokoll der Korrekturen an den KI-Zusammenfassungen und Bülletin, die wir veröffentlichen.",
+      "lead": "Wenn wir einen Fehler finden, veröffentlichen wir ihn hier öffentlich.",
+      "empty": "Noch keine Korrekturen",
+      "emptyText": "Wenn eine Korrektur vorgenommen wird, erscheint sie hier mit dem Datum.",
+      "kind": {
+        "article": "Artikel",
+        "story": "Geschichte",
+        "ai_text": "KI-Text",
+        "digest": "Tagesüberblick",
+        "ask": "Habern Fragen"
+      },
+      "view": "Verwandte Seite"
+    },
+    "bot": {
+      "title": "AdaBot",
+      "meta": "AdaBot ist der Spider, der {brand}-Hinweisen und Zusammenfassungen sammelt. Wie es funktioniert, wie es blockiert werden kann und wie man sich meldet.",
+      "lead": "AdaBot ist der Spider, der {brand}-offizielle News-Feeds und Seiten liest.",
+      "h1": "Was macht AdaBot?",
+      "p1": "Er liest nur öffentliche RSS/Atom-Feeds und News-Seiten und betritt niemals Bereiche, die einen Login erfordern.",
+      "p2": "Um Verlage nicht zu belasten, sendet er Anfragen langsam mit Quellenspezifika und folgt den robots.txt-Richtlinien.",
+      "p3": "Er zeigt den Titel, eine kurze Zusammenfassung und ein kleines Bild an; auf jeder Seite gibt es einen Link zum Original. Leser-IP-Adressen werden den Verlagen niemals übermittelt.",
+      "h2": "Wie man es blockiert oder verlangsamt",
+      "block": "Füge dies deinen robots.txt ein:",
+      "blockAlt": "Wir überprüfen auch automatisch die page-level nosnippet, noai und max-snippet Signale erneut.",
+      "h3": "Kontakt",
+      "contact": "Verwende das Verleger-Formular: Entfernungsanfragen werden innerhalb von 24 Stunden mit einer vorläufigen Maßnahme beantwortet.",
+      "ua": "User-Agent"
+    }
+  },
+  "Company": {
+    "about": {
+      "title": "Über uns",
+      "emailMissing": "Der Betreiber fügt die E-Mail-Adresse vor der Veröffentlichung hinzu. In der Zwischenzeit können Sie das unten verlinkte Formular verwenden.",
+      "metaDesc": "Was {brand} ist, wie es Nachrichten sammelt und wie es KI verwendet: unsere Prinzipien und Arbeitsweise.",
+      "lead": "{brand} sammelt Nachrichten aus lokalen, türkischen und weltweiten Quellen und präsentiert sie in einem Feed mit kurzen, belegten Zusammenfassungen.",
+      "s1": {
+        "h": "Was wir tun",
+        "p": "Wir ziehen Titel, kurze Zusammenfassungen und Bilder aus den öffentlichen Feeds der Verlage und fassen jeden Ereignis auf einer einzigen Story-Seite zusammen. Für den vollständigen Artikel verlinken wir immer zur Seite des Verlags; Leser auf die Quelle zu leiten, ist Teil unserer Arbeit."
+      },
+      "s2": {
+        "h": "Wie wir KI nutzen",
+        "p": "Zusammenfassungen, „warum es wichtig ist“-Notizen, neutrale Titelvorschläge und Übersetzungen werden von KI erzeugt und tragen jeweils das „KI“-Label. Der ursprüngliche Titel und der ursprüngliche Text sind immer mit einem Tip weg. Wenn Sie etwas Falsches oder irreführendes sehen, melden Sie es; Meldungen werden geprüft."
+      },
+      "s3": {
+        "h": "Redaktionelle Prinzipien",
+        "p": "Wir schreiben keine Nachrichten; wir unterstützen Verlage, indem wir ihnen Leser schicken. Während Wahlen interpretieren wir keine politischen Inhalte. Korrekturen werden in einem öffentlichen Log gespeichert."
+      },
+      "s4": {
+        "h": "Datenschutz",
+        "p": "Sie benötigen kein Konto. Personalisierung erfolgt über ein anonymes Profil, das an Ihr Gerät gebunden ist, und Sie können alles jederzeit löschen."
+      },
+      "contact": "Kontaktieren Sie uns",
+      "corrections": "Korrekturlog",
+      "imprint": "Rechtliche Erklärung"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "metaDesc": "Kontakt {brand}: Allgemeine Fragen, Verlagsanfragen, Korrekturen und Entfernung von Inhalten, Anfragen zu personenbezogenen Daten.",
+      "lead": "Wählen Sie den Kanal, der zu Ihrem Thema passt, damit wir schneller antworten können.",
+      "general": "Allgemeine Fragen und Feedback",
+      "ads": "Werbung und Partnerschaften",
+      "privacy": "Personenbezogene Daten (KVKK)",
+      "emailMissing": "Der Betreiber fügt die E-Mail-Adresse vor der Veröffentlichung hinzu.",
+      "topics": "Der richtige Kanal",
+      "t1": {
+        "h": "Verlagsantrag",
+        "p": "Um Ihre Quelle hinzuzufügen oder Ihre Inhaltsvorlieben zu aktualisieren.",
+        "a": "Verlagsantrag"
+      },
+      "t2": {
+        "h": "Inhaltsentfernung und Urheberrecht",
+        "p": "Für Urheberrechts- oder Persönlichkeitsrechtsanzeigen.",
+        "a": "Inhaltsentfernungsantrag"
+      },
+      "t3": {
+        "h": "Korrekturen und Antworten",
+        "p": "Für einen falschen Fakt oder eine irreführende Überschrift.",
+        "a": "Korrekturen"
+      },
+      "t4": {
+        "h": "Anfragen zu personenbezogenen Daten",
+        "p": "Sie können Ihre Daten selbst in den Einstellungen löschen oder exportieren.",
+        "a": "Einstellungen"
+      },
+      "social": "Folgen Sie uns"
+    },
+    "advertise": {
+      "title": "Werben und Verleger",
+      "emailMissing": "Der Betreiber fügt die E-Mail-Adresse vor der Veröffentlichung hinzu. In der Zwischenzeit können Sie das unten verlinkte Formular verwenden.",
+      "metaDesc": "So werben Sie auf {brand} oder als Verleger mitmachen.",
+      "lead": "{brand} wurde für Marken entwickelt, die lokale Leser erreichen möchten, und für Verleger, die mehr von ihren Lesern erreichen möchten.",
+      "brands": {
+        "h": "Für Marken",
+        "p": "Reklamen sind immer mit dem Label „Reklam“ versehen und werden in Bereichen neben dem Inhalt angezeigt; sie nutzen feste Slots, die den Layout nicht verändern. Reklamslots sind noch nicht live; schreiben Sie an die untenstehende Adresse, um Interesse zu bekunden."
+      },
+      "publishers": {
+        "h": "Für Verleger",
+        "p": "Mitmachen ist kostenlos. Wir zeigen die Überschrift, einen kurzen Absatz und ein kleines Bild mit einer klaren Verlinkung zu Ihrer Seite bei jedem Artikel. Die Links enthalten Tracking-Parameter, damit Sie die Leser messen können, die wir Ihnen senden. Sie können jederzeit eine Entfernung anfordern."
+      },
+      "readers": {
+        "h": "Unsere Leser",
+        "p": "Eine mobilorientierte Zielgruppe, die sich auf Nordzypern konzentriert und den Nachrichten den ganzen Tag folgt. Unsere Messungen sammeln keine personenbezogenen Daten."
+      },
+      "apply": "Verlagsantrag",
+      "contact": "Schreiben Sie uns"
+    }
+  },
+  "Engage": {
+    "like": "Teilen",
+    "liked": "Geteilt",
+    "likeCount": "{count, plural, one {# Like} other {# Likes}}",
+    "likeError": "Ihre Teilnahme konnte im Moment nicht gespeichert werden",
+    "author": "Autor",
+    "byAuthor": "Von {name}",
+    "authorPage": "Artikel von {name}",
+    "authorKicker": "Autor",
+    "authorEmpty": "Für diesen Autor wurden keine Artikel gefunden.",
+    "authors": "Autoren",
+    "followAuthor": "Autor folgen",
+    "translated": "Durch KI übersetzt | KI ile çevrildi",
+    "seeOriginal": "Orijinalini gör | Orijinalini gör",
+    "seeTranslation": "Çeviriyi göster | Çeviriyi göster",
+    "translating": "Çeviriliyor… | Çeviriliyor…",
+    "translateNote": "Der Titel und der kurze Überblick wurden von KI übersetzt und können Fehler enthalten.",
+    "originalLang": "Orijinal dil | Orijinal dil",
+    "readerTitle": "Lesemodus",
+    "readerLead": "In einer ruhigen, ablenkungsfreien Ansicht lesen: Schriftgröße, Zeilenabstand und Thema passen sich Ihnen an.",
+    "mute": "Sessize al | Sessize al",
+    "unmute": "Lautstärke erhöhen",
+    "carouselPrev": "Vorheriger Highlight",
+    "carouselNext": "Nächster Highlight",
+    "filter": "Filtre | Filtre",
+    "filterTitle": "Haberleri filtrele | Haberleri filtrele",
+    "filterCategory": "Kategorie",
+    "filterAll": "Alle",
+    "filterSort": "Nach Sortierung",
+    "sortLatest": "Son haberler | Son haberler",
+    "sortPopular": "Popüler | Popüler",
+    "filterRegion": "Region",
+    "filterRegionHeader": "Üstteki seçim | Üstteki seçim",
+    "filterApply": "Uygula | Uygula",
+    "filterReset": "Zurücksetzen",
+    "filterEmpty": "Es wurden keine Nachrichten zu diesem Filter gefunden",
+    "filterEmptyText": "Filter locksen oder zurücksetzen.",
+    "density": {
+      "label": "Ansicht",
+      "card": "Karten",
+      "list": "Liste"
+    }
+  },
+  "PushHelp": {
+    "ios": {
+      "title": "Auf dem iPhone zuerst Ada auf den Home-Bildschirm hinzufügen",
+      "s1": "Auf den Share-Button tippen",
+      "s1h": "In Safari ist es das Quadrat mit Pfeil unten.",
+      "s2": "„Auf den Home-Bildschirm hinzufügen“ auswählen",
+      "s2h": "Die Liste scrollen, dann „Hinzufügen“ oben rechts tippen.",
+      "s3": "Ada vom Home-Bildschirm öffnen",
+      "s3h": "Auf „Benachrichtigungen einschalten“ tippen und erlauben."
+    },
+    "denied": {
+      "title": "Benachrichtigungen sind aus. So schalten Sie sie ein",
+      "a1": "Auf das Schloss- oder Einstellungszeichen links vom Adressleiste tippen.",
+      "a2": "„Benachrichtigungen“ finden.",
+      "a3": "„Erlauben“ auswählen.",
+      "i1": "Die iPhone-Einstellungen-App öffnen.",
+      "i2": "„Benachrichtigungen“, dann Ada tippen.",
+      "i3": "„Benachrichtigungen erlauben“ einschalten.",
+      "after": "Dann zurückkehren und diese Seite aktualisieren."
+    },
+    "prefs": {
+      "breaking": "Breaking news",
+      "breakingHint": "Sie erfahren, wenn etwas Wichtiges passiert.",
+      "digest": "Tagesüberblick",
+      "digestHint": "Kurze Zusammenfassung morgens und abends.",
+      "district": "Nachrichten aus meinem Bezirk",
+      "districtHint": "Nur über Dinge, die den gewählten Bezirk betreffen.",
+      "perDay": "Höchstens einmal pro Tag",
+      "quiet": "Nachts ruhig bleiben",
+      "quietHint": "Keine Benachrichtigungen zwischen {from} und {to}."
+    }
+  },
+  "Briefing": {
+    "title": "Tagesüberblick",
+    "metaTitle": "Tagesüberblick: Heutige Nachrichten, hören Sie zu",
+    "metaDesc": "Nachrichten aus Nordzypern an einem Ort: Kurze Zusammenfassung pro Nachricht, Quellennamen und Audio.",
+    "edition": {
+      "morning": "Morgen",
+      "evening": "Abend"
+    },
+    "scopeLabel": "Region",
+    "scopeAll": "Ganz Nordzypern",
+    "count": "{count} Nachrichten, etwa {minutes} min",
+    "cardSub": "{count} Nachrichten, {minutes} min",
+    "cardCta": "Überblick öffnen",
+    "listen": "Hören",
+    "playerLabel": "Audio-Überblicksplayer",
+    "play": "Abspielen | Dinle",
+    "pause": "Pause | Duraklat",
+    "replay": "Nochmal abspielen",
+    "prev": "Vorheriger Bericht",
+    "next": "Nächster Bericht",
+    "speed": "Geschwindigkeit {value}x. Wähle um zu ändern",
+    "speedChange": "Geschwindigkeit",
+    "voice": "Stimme | Ses",
+    "goTo": "Zu Bericht {n} gehen",
+    "storyOf": "Bericht {current} von {total}",
+    "intro": "Einleitung",
+    "outro": "Abschluss",
+    "time": "{elapsed} / {total}",
+    "progress": "Berichtsfortschritt",
+    "noSpeech": "Dieser Browser unterstützt keine Sprachausgabe. Du kannst den Bericht unten lesen.",
+    "noVoice": "Auf diesem Gerät wurde keine Türkische Stimme gefunden. Die Standardstimme wird verwendet, Aussprache kann fehlerhaft sein.",
+    "stories": "Heutige Berichte",
+    "openStory": "Bericht öffnen",
+    "sourceNote": "Kurze Nachricht von der Quelle",
+    "sourcesMore": "+{count} Quellen",
+    "nowReading": "Aktuell gelesen",
+    "aiNote": "Zusammenfassungen werden von KI erstellt und basieren nur auf den Quellenüberschriften und Beschreibungen. Für Details zur Quelle gehen Sie hier hin.",
+    "unavailable": "Heutiges Briefing ist noch nicht fertig",
+    "unavailableText": "Es füllt sich, sobald Berichte ankommen. Schauen Sie später nochmal nach.",
+    "latest": "Neueste Nachrichten | Son haberler",
+    "homeEyebrow": "Heute"
+  },
+  "Growth": {
+    "common": {
+      "later": "Jetzt nicht",
+      "never": "Nicht mehr anzeigen",
+      "close": "Schließen",
+      "free": "Kostenlos",
+      "findLater": "Das finden Sie jederzeit in den Einstellungen."
+    },
+    "widget": {
+      "title": "Haben Sie die Nachrichten auf Ihrem Home-Bildschirm.",
+      "body": "Der Ada-Widget zeigt die neuesten Titel ohne das Öffnen der App an.",
+      "cta": "So fügen Sie es hinzu"
+    },
+    "storyWidget": {
+      "title": "Folgen Sie dieser Geschichte im Widget",
+      "body": "Wenn es eine neue Entwicklung gibt, sehen Sie es auf Ihrem Home-Bildschirm.",
+      "cta": "Widget hinzufügen"
+    },
+    "install": {
+      "title": "Ada zum Home-Bildschirm hinzufügen",
+      "body": "Öffnet sich mit einem Tipp im Vollbild, ohne Adressleiste.",
+      "cta": "Zum Home-Bildschirm hinzufügen",
+      "guide": "So geht’s",
+      "iosTitle": "Ada zum Home-Bildschirm hinzufügen",
+      "iosStep1": "Tippen Sie in Safari unten auf die Schaltfläche „Teilen“.",
+      "iosStep2": "Suchen Sie in der Liste „Zum Home-Bildschirm“.",
+      "iosStep3": "Tippen Sie oben rechts auf „Hinzufügen“. Ada erscheint auf Ihrem Home-Bildschirm.",
+      "chromeStep": "Tippen Sie auf das Installationssymbol neben der Adressleiste oder wählen Sie im Menü „App installieren“.",
+      "done": "Verstanden"
+    },
+    "app": {
+      "title": "Die Ada-App, in Ihrem Portemonnaie",
+      "body": "Sie öffnet sich schneller, und Breaking-News-Benachrichtigungen und Widgets kommen mit.",
+      "cta": "App laden"
+    },
+    "account": {
+      "title": "Ihre gespeicherten Nachrichten, auf jedem Gerät",
+      "body": "Ein kostenloses Konto bewahrt Ihre gespeicherten Nachrichten und folgt demselben auf Ihrem Handy und Computer. Kein Passwort.",
+      "cta": "Konto erstellen",
+      "save": {
+        "title": "Diesen Artikel nicht verlieren",
+        "body": "Mit einem Konto sind deine gespeicherten Nachrichten auf allen anderen Geräten bereit. Kein Passwort."
+      },
+      "follow": {
+        "title": "Was du folgst, bleibt bei dir",
+        "body": "Mit einem Konto bleiben die Themen und Quellen, die du folgst, auf jedem Gerät gleich. Kein Passwort."
+      },
+      "syncSaved": {
+        "title": "Deine gespeicherten Nachrichten auf anderen Geräten",
+        "body": "Mit einem kostenlosen Konto bleiben deine gespeicherten Nachrichten auf Handy und Computer zusammen."
+      },
+      "districtAlerts": {
+        "title": "Deine Warnungseinstellungen für dein Bezirk nicht verlieren",
+        "body": "Mit einem Konto werden deine Einstellungen für deinen Bezirk und für Nachrichten im Moment auf einem neuen Gerät übernommen."
+      },
+      "push": {
+        "title": "Deine Warnungseinstellungen sicherhalten",
+        "body": "Mit einem Konto bleiben deine Einstellungen, wenn du dein Handy wechselst."
+      }
+    },
+    "note": {
+      "openGuide": "So geht’s",
+      "openAccount": "Konto erstellen"
+    },
+    "widgetsPage": {
+      "title": "Widgets und Startbildschirm",
+      "meta": "Füge Ada-Widgets deinem Startbildschirm und deinem Sperrbildschirm hinzu und installiere die App auf deinem Startbildschirm.",
+      "intro": "Halt die Nachrichten auf deinem Startbildschirm und deinem Sperrbildschirm frisch. Alles kostenlos.",
+      "previewsTitle": "Vorschau",
+      "previewsNote": "Mit Live-Daten. Der Widget in der App zeigt das gleiche.",
+      "previewEmpty": "Es gibt derzeit nichts zu zeigen.",
+      "kind": {
+        "top": "Top-Nachrichten",
+        "trending": "Trending",
+        "markets": "Märkte",
+        "briefing": "Tagesüberblick"
+      },
+      "iosTitle": "iPhone und iPad",
+      "iosStep1": "Tippen Sie an eine leere Stelle auf dem Home-Bildschirm.",
+      "iosStep2": "Tippen Sie auf das + Symbol in der linken oberen Ecke.",
+      "iosStep3": "Suchen Sie Ada in der Liste und wählen Sie eine Größe.",
+      "iosStep4": "Tippen Sie auf „Widget hinzufügen“.",
+      "iosLock": "Für den Sperrbildschirm: Tippen Sie darauf, „Benutzerdefiniert“ und dann „Widget hinzufügen“.",
+      "androidTitle": "Android",
+      "androidStep1": "Tippen Sie an eine leere Stelle auf dem Home-Bildschirm.",
+      "androidStep2": "Tippen Sie auf „Widget“.",
+      "androidStep3": "Suchen Sie Ada und ziehen Sie das gewünschte Widget auf den Home-Bildschirm.",
+      "androidHub": "Tipp: Platzieren Sie das „Nachrichten-Zentrum“-Widget auf dem linksten Home-Bildschirm, und öffnen Sie die Nachrichten mit einem Wisch nach links.",
+      "webTitle": "Im Browser",
+      "webStep": "Fügen Sie Ada auf Ihrem Home-Bildschirm hinzu und öffnen Sie es mit einem Tippen.",
+      "webInstalled": "Ada ist auf diesem Gerät installiert.",
+      "appTitle": "App laden",
+      "appBody": "Widgets und Benachrichtigungen sind mit der App enthalten.",
+      "stepLabel": "Schritt {n}",
+      "animLabel": "Kurze Animation mit den Schritten"
+    },
+    "accountPage": {
+      "title": "Konto",
+      "meta": "Ada-Konto: Synchronisieren Sie Ihre gespeicherten Nachrichten und Abonnements über verschiedene Geräte.",
+      "intro": "Ein Konto ist optional. Mit einem Konto synchronisieren sich Ihre gespeicherten Nachrichten und Abonnements über verschiedene Geräte. Kein Passwort.",
+      "b1": "Gespeicherte Nachrichten auf jedem Gerät",
+      "b2": "Gefolgte Themen und Bezirks-Einstellungen",
+      "b3": "Kostenlos, kein Passwort",
+      "emailLabel": "Ihre E-Mail-Adresse",
+      "emailPlaceholder": "name@example.com",
+      "sendCode": "Code senden",
+      "sending": "Wird gesendet",
+      "codeSent": "Wir haben einen 6-stelligen Code an {hint} gesendet. Er ist 10 Minuten gültig.",
+      "codeLabel": "6-stelliger Code",
+      "verify": "Anmelden",
+      "verifying": "Wird geprüft",
+      "resend": "Code erneut senden",
+      "changeEmail": "E-Mail-Adresse ändern",
+      "wrongCode": "Der Code ist falsch oder abgelaufen. Sie können einen neuen anfordern.",
+      "tooMany": "Zu viele Versuche. Bitte versuchen Sie es in ein paar Minuten erneut.",
+      "failed": "Etwas ist schiefgelaufen. Bitte versuchen Sie es in Kürze erneut.",
+      "emailOff": "E-Mail-Anmeldung ist derzeit deaktiviert.",
+      "devMail": "Entwicklungsmodus: der Code wird in die Serverkonsole geschrieben, keine E-Mail wird gesendet.",
+      "or": "oder",
+      "passkey": "Mit einem Passkey weitermachen",
+      "passkeyCreate": "Neuen Passkey erstellen",
+      "passkeyHelp": "Mit Fingerabdruck, Gesichtserkennung oder Ihrem Bildschirmschutz. Kein Passwort erforderlich.",
+      "passkeyUnsupported": "Dieser Browser unterstützt Passkeys nicht.",
+      "passkeyFailed": "Der Passkey konnte nicht verwendet werden. Du kannst mit einem E-Mail-Code fortfahren.",
+      "google": "Mit Google fortfahren",
+      "apple": "Mit Apple fortfahren",
+      "privacy": "Deine E-Mail-Adresse wird nicht im Klartext auf dem Server gespeichert. Du kannst das Konto jederzeit löschen.",
+      "welcome": "Konto erstellt. Willkommen!",
+      "signedIn": "Angemeldet",
+      "merged": "{bookmarks} gespeicherte Nachrichten und {follows} Follows wurden dem Konto hinzugefügt.",
+      "account": "Dein Konto",
+      "createdAt": "Erstellt: {date}",
+      "methods": "Anmeldemethoden",
+      "method_email": "E-Mail-Code",
+      "method_passkey": "Passkey ({count})",
+      "method_google": "Google",
+      "method_apple": "Apple",
+      "addPasskey": "Passkey auf diesem Gerät hinzufügen",
+      "passkeyAdded": "Passkey hinzugefügt.",
+      "devices": "Gerät, auf dem angemeldet",
+      "thisDevice": "Dieses Gerät",
+      "lastUsed": "Letzte Nutzung: {time}",
+      "signOutDevice": "Abmelden",
+      "signOut": "Von diesem Gerät abmelden",
+      "signOutAll": "Überall abmelden",
+      "signOutNote": "Auch wenn Sie sich abmelden, bleiben Ihre gespeicherten Nachrichten in Ihrem Konto.",
+      "dataTitle": "Ihre Daten",
+      "export": "Meine Daten herunterladen",
+      "exportNote": "Eine Kopie Ihres Kontos und synchronisierte gespeicherte Nachrichten (JSON).",
+      "deleteTitle": "Konto löschen?",
+      "deleteBody": "Ihr Konto, Sitzungen, Passkeys und synchronisierte gespeicherte Nachrichten und Abonnements werden gelöscht. Dies kann nicht rückgängig gemacht werden. Das anonyme Profil auf diesem Gerät bleibt erhalten.",
+      "delete": "Konto löschen",
+      "deleteConfirm": "Ja, Konto löschen",
+      "keep": "Abbrechen",
+      "deleted": "Ihr Konto wurde gelöscht.",
+      "loading": "Wird geladen"
+    }
+  },
+  "Parity": {
+    "kisa": {
+      "title": "Kompakt",
+      "metaTitle": "Kompakt: 60-Wort-Haubezette",
+      "metaDescription": "Heutige Nachrichten als swipebare Kompaktzusammenfassungskarten.",
+      "close": "Schließen",
+      "prev": "Vorheriger Bericht",
+      "next": "Nächster Bericht",
+      "position": "{n} / {total}",
+      "hint": "Zur nächsten Nachricht scrollen oder die Pfeiltasten benutzen",
+      "openStory": "Ganze Nachricht",
+      "reader": "Lesemodus",
+      "loadingMore": "Mehr Nachrichten werden geladen",
+      "end": "Das ist alles für jetzt. Neue Nachrichten werden hier erscheinen.",
+      "empty": "Aktuell sind keine Nachrichten zum Anzeigen vorhanden.",
+      "sources": "{count, plural, one {# Quelle} other {# Quellen}}",
+      "summaryPending": "Zusammenfassung wird vorbereitet…",
+      "region": "Kompakte Nachrichtenkarten",
+      "keys": "Tastatur: Pfeil nach oben/unten, J/K, Leertaste, Esc"
+    },
+    "reader": {
+      "title": "Lesemodus",
+      "metaDescription": "Klarer Lesemodus",
+      "back": "Zur Geschichte zurück",
+      "controls": "Leseeinstellungen",
+      "fontSize": "Textgröße",
+      "smaller": "Klein",
+      "larger": "Groß",
+      "face": "Schriftart",
+      "serif": "Serif",
+      "sans": "Sans",
+      "width": "Zeilenbreite",
+      "narrow": "Schmal",
+      "normal": "Normal",
+      "wide": "Breit",
+      "theme": "Hintergrund",
+      "themeAuto": "Automatisch",
+      "themePaper": "Papier",
+      "themeDark": "Dunkel",
+      "note": "Dieser Blickwinkel ist {brand} eigener Überblick und Zusammenfassung. Der vollständige Text der Verleger wird hier niemals angezeigt; Links zu den Quellen finden Sie unten.",
+      "keyPoints": "Wichtige Punkte",
+      "sourcesHeading": "Quellen",
+      "readOriginal": "Original lesen",
+      "reset": "Zurücksetzen"
+    },
+    "mark": {
+      "aiEdited": "Der Titel wurde vom KI bearbeitet",
+      "aiEditedHint": "Der Titel wurde durch die KI neutralisiert. Tippen Sie, um den Originaltitel zu sehen.",
+      "showingOriginal": "Originaltitel wird angezeigt",
+      "showNeutral": "Zur neutralen Überschrift zurück",
+      "showOriginal": "Originalschlagzeile",
+      "publisherHeadline": "Verleger Titel",
+      "misleading": "Ist der Titel irreführend?",
+      "reportTitle": "Ist der Titel irreführend?",
+      "reportIntro": "Sagen Sie uns, ob der künstliche Intelligenz-Titel oder der Originaltitel die Geschichte falsch oder übertrieben darstellt. Drei unabhängige Berichte revertieren den Titel automatisch zum Original.",
+      "reasonWrongFact": "Enthält eine falsche Tatsache",
+      "reasonBiased": "Voreingenommen oder übertrieben",
+      "reasonOther": "Etwas anderes",
+      "note": "Hinweis (optional)",
+      "send": "Senden",
+      "cancel": "Abbrechen",
+      "sent": "Danke, Ihr Bericht wurde erhalten.",
+      "failed": "Konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+    },
+    "summary": {
+      "pill": "Zusammenfassung",
+      "pillLabel": "Zusammenfassung: {title}",
+      "sheetTitle": "Zusammenfassung des Artikels",
+      "loading": "Zusammenfassung wird geladen…",
+      "error": "Die Zusammenfassung konnte nicht geladen werden.",
+      "retry": "Erneut versuchen",
+      "extractive": "Kurze Zusammenfassung aus dem Quelltext (keine KI genutzt)",
+      "why": "Warum ist das wichtig?",
+      "whyNone": "Für diesen Artikel wurde keine Wichtigkeitshinweis generiert.",
+      "openStory": "Ganze Nachricht",
+      "reader": "Im Lesemodus öffnen"
+    },
+    "push": {
+      "title": "Mit wichtigen Nachrichten im Einklang bleiben",
+      "text": "Erhalten Sie Nachrichten im Browser und den Tagesüberblick als Benachrichtigungen. Maximal 3 pro Tag, Ruhezeiten respektiert.",
+      "breaking": "Breaking news",
+      "digest": "Tagesüberblick",
+      "enable": "Benachrichtigungen einschalten",
+      "enabled": "Benachrichtigungen sind eingeschaltet",
+      "disable": "Ausstellen",
+      "working": "Wird eingeschaltet…",
+      "denied": "Benachrichtigungen sind blockiert. Sie können sie in den Site-Einstellungen in der Adressleiste erlauben.",
+      "unsupported": "Dieser Browser unterstützt keine Web-Benachrichtigungen.",
+      "iosHint": "Auf dem iPhone müssen Sie die Website zunächst auf dem Home-Bildschirm hinzufügen, um Benachrichtigungen zu erhalten.",
+      "unavailable": "Benachrichtigungen sind derzeit nicht konfiguriert.",
+      "error": "Benachrichtigungen konnten nicht eingeschaltet werden. Bitte versuchen Sie es erneut.",
+      "later": "Jetzt nicht",
+      "done": "Alles bereit. Sie erhalten Benachrichtigungen zu wichtigen Nachrichten."
+    },
+    "offline": {
+      "banner": "Sie sind offline. Kürzlich geladene und gespeicherte Nachrichten sind verfügbar.",
+      "stale": "Offline: Letzte geladene Nachrichten werden angezeigt.",
+      "available": "Offline verfügbar",
+      "updated": "Nachrichten wurden im Hintergrund aktualisiert."
+    },
+    "digest": {
+      "queue": "Nächste",
+      "upNext": "Nächste",
+      "transcript": "Transkript (der gesprochene Satz ist hervorgehoben)",
+      "autoplay": "Automatisches Abspielen",
+      "skipNext": "Weiter",
+      "skipPrev": "Zurück"
+    }
+  }
+}

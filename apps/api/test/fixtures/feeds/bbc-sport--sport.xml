@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC Sport]]></title>
+        <description><![CDATA[BBC Sport - Sport Front Page]]></description>
+        <link>https://www.bbc.co.uk/sport</link>
+        <image>
+            <url>http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif</url>
+            <title>BBC Sport</title>
+            <link>https://www.bbc.co.uk/sport</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:01:08 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/sport/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Will 2024 version of Palmer ever re-emerge for Chelsea?]]></title>
+            <description><![CDATA[Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o#0</guid>
+            <pubDate>Sat, 28 Nov 2026 11:53:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA['I was trying to be someone I wasn't' – Steward on All Blacks shot]]></title>
+            <description><![CDATA[Freddie Steward says he has previously been distracted by comparisons with different sorts of players on previous England starts.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/c67420k9jyxgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/c67420k9jyxgo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 09:11:50 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b392/live/8b7dcfe0-eb08-11f1-a1b8-23a74ada3757.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[How a football team rebuilt after 19 players died in plane crash]]></title>
+            <description><![CDATA[How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 06:30:34 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5321/live/168241f0-e98a-11f1-9d1c-4dcc8fcde666.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Are these three brothers British skiing's next family dynasty?]]></title>
+            <description><![CDATA[With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no#0</guid>
+            <pubDate>Sat, 28 Nov 2026 06:17:50 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe03/live/9d76d680-e278-11f1-b4f7-1f4d673c7508.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Work in progress but Liverpool find belief again with Iraola]]></title>
+            <description><![CDATA[With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo#1</guid>
+            <pubDate>Sat, 28 Nov 2026 12:36:26 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg"/>
+        </item>
+    </channel>
+</rss>

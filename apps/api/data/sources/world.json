@@ -1,0 +1,218 @@
+[
+  {
+    "id": "bbc-turkce",
+    "name": "BBC Türkçe",
+    "shortName": "BBC Türkçe",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.bbc.com/turkce",
+    "enabled": true,
+    "weight": 0.9,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 16,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 16,
+      "newestItemAt": "2026-12-05T18:30:28.000Z",
+      "notes": "Ana akış: 16 items, newest 1.6h old, 16 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~2.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "dw-turkce",
+    "name": "DW Türkçe",
+    "shortName": "DW Türkçe",
+    "region": "world",
+    "country": "Almanya",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.dw.com/tr",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://rss.dw.com/rdf/rss-tur-all",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 15,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T15:27:00.000Z",
+      "notes": "Ana akış: 15 items, newest 0.7h old, 0 with image. UTF-8 decoded cleanly (no mojibake). RDF feed, no images in feed. [check 2026-12-05] 1/1 feeds ok; ~27 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "euronews-turkce",
+    "name": "Euronews Türkçe",
+    "shortName": "Euronews TR",
+    "region": "world",
+    "country": "Fransa",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://tr.euronews.com/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://tr.euronews.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 50,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T15:57:22.000Z",
+      "notes": "Ana akış: 50 items, newest 0.2h old, 0 with image. UTF-8 decoded cleanly (no mojibake). No images in feed. [check 2026-12-05] 1/1 feeds ok; ~39.3 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

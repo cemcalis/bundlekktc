@@ -1,0 +1,12 @@
+# ai-content progress
+- [x] read BRIEF/ARCH/POLICY; @anthropic-ai/sdk 1.14 installed (apps/api). Haiku/Sonnet 5.5 reject non-default temperature -> omitted (deviation).
+- [ ] content module (policy, sensitive lexicon, election, private text)
+- [ ] ai module (types, gates, extractive, anthropic, pipeline, digest, ask, translate, reports, routes)
+- [ ] tests, contested-terms.json, verify-live-ai.mjs, ai-prompts.md
+- 2026-11-26 code written: content/{policy,sensitive,election,extract,private-text,terms}, ai/{types,text,gates,extractive,prompts,anthropic,store,pipeline,digest,ask,translate,reports,routes,index}. typecheck clean. NEXT: tests, biome, live run, docs.
+- 2026-11-27 tests written: content/{policy,sensitive}, ai/gates (pass). NEXT: pipeline(fake provider), ask, digest, reports, golden, routes tests; biome; live; docs
+- 2026-11-27 pipeline tests pass (22). pipeline now reports failedGates on extractive fallback. NEXT: ask, digest, reports, translate, golden, routes tests; biome; live; docs
+- ask/digest/reports/translate tests pass; ask lexicons widened. NEXT: golden set, routes test, biome, live script, ai-prompts.md, API run
+- golden+routes tests pass (153 total), biome+typecheck clean. NEXT: verify-live-ai.mjs, ai-prompts.md, API run
+- verify-live-ai.mjs (SKIPPED w/o key) + cli/verify-live.ts + docs/research/ai-prompts.md done. NEXT: API run, DEVIATIONS/REQUESTS, final
+- API run verified (extractive digest+ask 200). DEVIATIONS/REQUESTS appended. DONE pending final JSON

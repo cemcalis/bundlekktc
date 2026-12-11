@@ -1,0 +1,103 @@
+# Caddy: automatic TLS (Let's Encrypt), www -> apex redirect, API on a subdomain, cache headers.
+# Variables come from deploy/.env.production through docker-compose: ADA_DOMAIN (no scheme, no www), ACME_EMAIL.
+{
+	email {$ACME_EMAIL}
+	# Uncomment while testing to avoid Let's Encrypt rate limits:
+	# acme_ca https://acme-staging-v02.api.letsencrypt.org/directory
+}
+
+(security_headers) {
+	header {
+		-Server
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+}
+
+www.{$ADA_DOMAIN} {
+	redir https://{$ADA_DOMAIN}{uri} permanent
+}
+
+{$ADA_DOMAIN} {
+	import security_headers
+	encode zstd gzip
+
+	# Liveness probe for uptime monitors (does not touch the app).
+	handle /healthz {
+		respond "ok" 200
+	}
+
+	# Deep-link verification files for the iOS/Android apps (rendered from env by Caddy templates, no redirects).
+	handle /.well-known/apple-app-site-association {
+		root * /srv/static
+		templates
+		header Content-Type "application/json"
+		header Cache-Control "public, max-age=3600"
+		file_server
+	}
+	handle /.well-known/assetlinks.json {
+		root * /srv/static
+		templates
+		header Content-Type "application/json"
+		header Cache-Control "public, max-age=3600"
+		file_server
+	}
+
+	# Short links (/l/<code>) must never be cached by a CDN or browser; cards (/og/*) and webhooks go to the API.
+	@api_direct path /l/* /og/* /webhooks/*
+	handle @api_direct {
+		reverse_proxy api:4000 {
+			header_up X-Forwarded-Proto https
+		}
+	}
+
+	# Same-origin API used by the website (strip /api). The API sets its own ETag/Cache-Control per route.
+	handle_path /api/* {
+		reverse_proxy api:4000 {
+			header_up X-Forwarded-Proto https
+		}
+	}
+
+	# Next.js build assets are content-hashed: cache forever.
+	@next_static path /_next/static/*
+	header @next_static Cache-Control "public, max-age=31536000, immutable"
+
+	# Brand and icon files change only on a rename: cache a day.
+	@brand path /brand/* /favicon.svg /icon-192.png /icon-512.png /apple-touch-icon.png
+	header @brand Cache-Control "public, max-age=86400"
+
+	handle {
+		reverse_proxy web:3000 {
+			header_up X-Forwarded-Proto https
+		}
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}
+
+# Public API for the mobile apps (EXPO_PUBLIC_API_URL=https://api.<domain>).
+api.{$ADA_DOMAIN} {
+	import security_headers
+	encode zstd gzip
+
+	handle /healthz {
+		respond "ok" 200
+	}
+
+	# The admin API is only for the web admin console (server to server over the private network).
+	# Remove this block only if you really want to call /v1/admin from outside.
+	@admin path /v1/admin /v1/admin/*
+	handle @admin {
+		respond "Not found" 404
+	}
+
+	handle {
+		reverse_proxy api:4000 {
+			header_up X-Forwarded-Proto https
+		}
+	}
+}

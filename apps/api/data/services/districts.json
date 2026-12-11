@@ -1,0 +1,231 @@
+{
+  "_meta": {
+    "schema": "ada.districts.v1",
+    "verified_at": "2026-11-25",
+    "coordinate_precision": "4 decimals (MET Norway requires <=4 decimals)",
+    "method": "Primary: OpenStreetMap Nominatim (https://nominatim.openstreetmap.org/search, ODbL). Cross-check: Wikidata P625 (CC0). delta_km = great-circle distance between the two.",
+    "note": "Population omitted on purpose: no single neutral source covers the KKTC side only (Wikidata Q3856 population 276410 is the whole Nicosia urban area incl. the south).",
+    "prayer_reference_note": "KKTC Din İşleri Başkanlığı publishes one table whose values equal Diyanet \"LEFKE\" (see local-services.md section 3); prayer_profile.lat/lon below is the point used for that profile."
+  },
+  "districts": [
+    {
+      "id": "lefkosa",
+      "kind": "district",
+      "name_tr": "Lefkoşa",
+      "name_en": "Nicosia",
+      "lat": 35.1854,
+      "lon": 33.361,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16283715",
+        "primary_url": "https://www.openstreetmap.org/relation/16283715",
+        "crosscheck": "Wikidata Q3856",
+        "crosscheck_lat": 35.1725,
+        "crosscheck_lon": 33.365,
+        "delta_km": 1.48,
+        "verified_at": "2026-11-25"
+      },
+      "notes": "Lefkoşa Türk Belediyesi merkezi (Nominatim). Wikidata noktası surı içi, ~1.5 km güneybatıda."
+    },
+    {
+      "id": "girne",
+      "kind": "district",
+      "name_tr": "Girne",
+      "name_en": "Kyrenia",
+      "lat": 35.3396,
+      "lon": 33.3205,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16272388",
+        "primary_url": "https://www.openstreetmap.org/relation/16272388",
+        "crosscheck": "Wikidata Q206760",
+        "crosscheck_lat": 35.3403,
+        "crosscheck_lon": 33.3192,
+        "delta_km": 0.14,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "gazimagusa",
+      "kind": "district",
+      "name_tr": "Gazimağusa",
+      "name_en": "Famagusta",
+      "lat": 35.1205,
+      "lon": 33.9388,
+      "source": {
+        "primary": "OpenStreetMap Nominatim node/306213529",
+        "primary_url": "https://www.openstreetmap.org/node/306213529",
+        "crosscheck": "Wikidata Q193190",
+        "crosscheck_lat": 35.1167,
+        "crosscheck_lon": 33.95,
+        "delta_km": 1.11,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "guzelyurt",
+      "kind": "district",
+      "name_tr": "Güzelyurt",
+      "name_en": "Morphou",
+      "lat": 35.1984,
+      "lon": 32.9929,
+      "source": {
+        "primary": "OpenStreetMap Nominatim way/337031440",
+        "primary_url": "https://www.openstreetmap.org/way/337031440",
+        "crosscheck": "Wikidata Q830638",
+        "crosscheck_lat": 35.1978,
+        "crosscheck_lon": 32.9927,
+        "delta_km": 0.07,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "iskele",
+      "kind": "district",
+      "name_tr": "İskele",
+      "name_en": "Trikomo",
+      "lat": 35.2857,
+      "lon": 33.8931,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16334944",
+        "primary_url": "https://www.openstreetmap.org/relation/16334944",
+        "crosscheck": "Wikidata Q344055",
+        "crosscheck_lat": 35.2857,
+        "crosscheck_lon": 33.8913,
+        "delta_km": 0.16,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "lefke",
+      "kind": "district",
+      "name_tr": "Lefke",
+      "name_en": "Lefka",
+      "lat": 35.1139,
+      "lon": 32.8499,
+      "source": {
+        "primary": "OpenStreetMap Nominatim way/696236231",
+        "primary_url": "https://www.openstreetmap.org/way/696236231",
+        "crosscheck": "Wikidata Q967211",
+        "crosscheck_lat": 35.1089,
+        "crosscheck_lon": 32.8453,
+        "delta_km": 0.7,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "alsancak",
+      "kind": "town",
+      "name_tr": "Alsancak",
+      "name_en": "Karavas",
+      "district": "girne",
+      "lat": 35.3394,
+      "lon": 33.1961,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16272276",
+        "primary_url": "https://www.openstreetmap.org/relation/16272276",
+        "crosscheck": "Wikidata Q2560200",
+        "crosscheck_lat": 35.3474,
+        "crosscheck_lon": 33.2019,
+        "delta_km": 1.04,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "lapta",
+      "kind": "town",
+      "name_tr": "Lapta",
+      "name_en": "Lapithos",
+      "district": "girne",
+      "lat": 35.3387,
+      "lon": 33.1723,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16272275",
+        "primary_url": "https://www.openstreetmap.org/relation/16272275",
+        "crosscheck": "Wikidata Q1805833",
+        "crosscheck_lat": 35.3441,
+        "crosscheck_lon": 33.1675,
+        "delta_km": 0.74,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "degirmenlik",
+      "kind": "town",
+      "name_tr": "Değirmenlik",
+      "name_en": "Kythrea",
+      "district": "lefkosa",
+      "lat": 35.2476,
+      "lon": 33.4807,
+      "source": {
+        "primary": "OpenStreetMap Nominatim node/317794242",
+        "primary_url": "https://www.openstreetmap.org/node/317794242",
+        "crosscheck": "Wikidata Q1795203",
+        "crosscheck_lat": 35.2451,
+        "crosscheck_lon": 33.4825,
+        "delta_km": 0.33,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "gecitkale",
+      "kind": "town",
+      "name_tr": "Geçitkale",
+      "name_en": "Lefkoniko",
+      "district": "gazimagusa",
+      "lat": 35.2605,
+      "lon": 33.7322,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16300870",
+        "primary_url": "https://www.openstreetmap.org/relation/16300870",
+        "crosscheck": "Wikidata Q934563",
+        "crosscheck_lat": 35.2598,
+        "crosscheck_lon": 33.7321,
+        "delta_km": 0.08,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "tatlisu",
+      "kind": "town",
+      "name_tr": "Tatlısu",
+      "name_en": "Akanthou",
+      "district": "gazimagusa",
+      "lat": 35.3726,
+      "lon": 33.7534,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16300857",
+        "primary_url": "https://www.openstreetmap.org/relation/16300857",
+        "crosscheck": "Wikidata Q2714727",
+        "crosscheck_lat": 35.3929,
+        "crosscheck_lon": 33.747,
+        "delta_km": 2.33,
+        "verified_at": "2026-11-25"
+      }
+    },
+    {
+      "id": "dipkarpaz",
+      "kind": "town",
+      "name_tr": "Dipkarpaz",
+      "name_en": "Rizokarpaso",
+      "district": "iskele",
+      "lat": 35.5977,
+      "lon": 34.3807,
+      "source": {
+        "primary": "OpenStreetMap Nominatim relation/16337170",
+        "primary_url": "https://www.openstreetmap.org/relation/16337170",
+        "crosscheck": "Wikidata Q1190325",
+        "crosscheck_lat": 35.6011,
+        "crosscheck_lon": 34.3832,
+        "delta_km": 0.44,
+        "verified_at": "2026-11-25"
+      },
+      "notes": "Karpaz yarımadası; en uzak kasaba, hava durumu merkezden belirgin farklı olabilir."
+    }
+  ],
+  "prayer_profile": {
+    "id": "kktc-dib-official",
+    "lat": 35.1138,
+    "lon": 32.8496,
+    "tz": "Europe/Nicosia",
+    "note": "Fitted/identified: adhan CalculationMethod.Turkey at Lefke coordinates reproduces the official KKTC DİB table within +-2 min over 246 days."
+  }
+}

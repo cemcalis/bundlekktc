@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Kıbrıs Türk Haber</title>
+    <link>https://www.kibristurk.com</link>
+    <description>Kıbrıs Türk Haber, en güncel Kıbrıs haberleri, KKTC son dakika haberleri, en son Kıbrıs ve KKTC haberleri için bizi takipte kalın.</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.kibristurk.com/rss/teknoloji" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2024. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:42 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.kibristurk.com/rss/teknoloji"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Nothing'in ilk yapay zeka cihazı için tarih belli oldu: Ekransız cihaz 8 Aralık'ta geliyor]]></title>
+      <link>https://www.kibristurk.com/nothingin-ilk-yapay-zeka-cihazi-icin-tarih-belli-oldu-ekransiz-cihaz-8-aralikta-geliyor</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/nothingin-ilk-yapay-zeka-cihazi-icin-tarih-belli-oldu-ekransiz-cihaz-8-aralikta-geliyor" type="application/rss+xml"/>
+      <description><![CDATA[Nothing, ekransız tasarıma sahip ilk yapay zeka odaklı cihazını 8 Aralık 2026'da tanıtacağını duyurdu.]]></description>
+      <category>TEKNOLOJİ</category>
+      <guid>https://www.kibristurk.com/nothingin-ilk-yapay-zeka-cihazi-icin-tarih-belli-oldu-ekransiz-cihaz-8-aralikta-geliyor</guid>
+      <pubDate>Mon, 23 Nov 2026 19:25:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/2-625.png" type="image/jpeg" length="87246"/>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI, çocukların çevrim içi istismarını tespit etmek için yeni yapay zeka aracı geliştirdi]]></title>
+      <link>https://www.kibristurk.com/openai-cocuklarin-cevrim-ici-istismarini-tespit-etmek-icin-yeni-yapay-zeka-araci-gelistirdi</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/openai-cocuklarin-cevrim-ici-istismarini-tespit-etmek-icin-yeni-yapay-zeka-araci-gelistirdi" type="application/rss+xml"/>
+      <description><![CDATA[Yapay zeka şirketi OpenAI, çocukların istismarına ilişkin çevrim içi görüntüleri, yapay zeka tarafından üretilenler de dahil olmak üzere, tespit edebilen "yeni bir sınıflandırma aracı" geliştirdiğini duyurdu.]]></description>
+      <category>TEKNOLOJİ</category>
+      <guid>https://www.kibristurk.com/openai-cocuklarin-cevrim-ici-istismarini-tespit-etmek-icin-yeni-yapay-zeka-araci-gelistirdi</guid>
+      <pubDate>Tue, 17 Nov 2026 17:52:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/fotograf-mucahit1-2026-11-17t165732164.png" type="image/jpeg" length="22332"/>
+    </item>
+    <item>
+      <title><![CDATA[Amazon'un yapay zekalı alışveriş asistanı Türkiye'de: "Alexa ile Alışveriş" kullanıma sunuldu]]></title>
+      <link>https://www.kibristurk.com/amazonun-yapay-zekali-alisveris-asistani-turkiyede-alexa-ile-alisveris-kullanima-sunuldu</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/amazonun-yapay-zekali-alisveris-asistani-turkiyede-alexa-ile-alisveris-kullanima-sunuldu" type="application/rss+xml"/>
+      <description><![CDATA[Amazon, yapay zeka destekli alışveriş asistanı "Alexa ile Alışveriş" özelliğini beta sürümüyle Türkiye'deki kullanıcılara açtı.]]></description>
+      <category>TEKNOLOJİ</category>
+      <guid>https://www.kibristurk.com/amazonun-yapay-zekali-alisveris-asistani-turkiyede-alexa-ile-alisveris-kullanima-sunuldu</guid>
+      <pubDate>Sun, 15 Nov 2026 20:39:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/10-471.png" type="image/jpeg" length="95884"/>
+    </item>
+    <item>
+      <title><![CDATA[Samsung'un ilk akıllı gözlüğü ön siparişe açıldı: İşte fiyatı ve özellikleri]]></title>
+      <link>https://www.kibristurk.com/samsungun-ilk-akilli-gozlugu-on-siparise-acildi-iste-fiyati-ve-ozellikleri</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/samsungun-ilk-akilli-gozlugu-on-siparise-acildi-iste-fiyati-ve-ozellikleri" type="application/rss+xml"/>
+      <description><![CDATA[Samsung'un Google, Gentle Monster ve Warby Parker iş birliğiyle geliştirdiği ilk akıllı gözlük Intelligent Eyewear, ABD ve Güney Kore'de 395 dolardan başlayan fiyatla ön siparişe sunuldu.]]></description>
+      <category>TEKNOLOJİ</category>
+      <guid>https://www.kibristurk.com/samsungun-ilk-akilli-gozlugu-on-siparise-acildi-iste-fiyati-ve-ozellikleri</guid>
+      <pubDate>Fri, 13 Nov 2026 20:37:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/5-576.png" type="image/jpeg" length="48931"/>
+    </item>
+    <item>
+      <title><![CDATA[Yapay Zekâ Modelleri Kendi Gelişimlerini Hızlandırıyor: İlerleme Hızı İkiye Katlandı]]></title>
+      <link>https://www.kibristurk.com/yapay-zeka-modelleri-kendi-gelisimlerini-hizlandiriyor-ilerleme-hizi-ikiye-katlandi</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/yapay-zeka-modelleri-kendi-gelisimlerini-hizlandiriyor-ilerleme-hizi-ikiye-katlandi" type="application/rss+xml"/>
+      <description><![CDATA[Yapay zekâ şirketi Anthropic'in geliştirdiği modellerin, yeni yapay zekâ sistemlerinin geliştirilmesinde daha fazla görev üstlenmesiyle teknolojik ilerleme hızının yaklaşık iki katına çıktığı belirlendi. Bağımsız araştırma kuruluşu METR'nin çalışması, yapay zekânın kendi gelişimini hızlandırmadaki rolünü ortaya koyarken, sistemlerin güvenliği ve insan denetimi konusunda yeni tartışmaları da beraberinde getirdi.]]></description>
+      <category>TEKNOLOJİ</category>
+      <guid>https://www.kibristurk.com/yapay-zeka-modelleri-kendi-gelisimlerini-hizlandiriyor-ilerleme-hizi-ikiye-katlandi</guid>
+      <pubDate>Fri, 06 Nov 2026 09:24:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/11/haber-foto-bulent-37-6.png" type="image/jpeg" length="65342"/>
+    </item>
+</channel>
+</rss>

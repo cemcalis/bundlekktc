@@ -1,0 +1,1132 @@
+{
+  "Home": {
+    "title": "Actualités de la Chypre du Nord, en un seul endroit",
+    "lead": "Un fil d’actualité réuni à partir de sources locales, avec des résumés aidés par l’IA.",
+    "switchLanguage": "Turque | Anglais",
+    "district": {
+      "title": "Dans quelle commune êtes-vous ?",
+      "text": "Utilisé pour la météo et l’apothicairerie en service. Vous pouvez le changer à tout moment.",
+      "skip": "Pas maintenant"
+    }
+  },
+  "Meta": {
+    "description": "Une application de nouvelles aidée par l’IA qui réunit les actualités de la Chypre du Nord à partir de sources locales."
+  },
+  "Shell": {
+    "skip": "Aller au contenu",
+    "homeLink": "{brand} accueil",
+    "header": {
+      "label": "En-tête du site"
+    },
+    "search": {
+      "label": "Rechercher",
+      "placeholder": "Rechercher dans les nouvelles",
+      "submit": "Lancer la recherche"
+    },
+    "nav": {
+      "label": "Rubriques",
+      "guide": "Guide",
+      "kisa": "En bref",
+      "digest": "Briefing du jour",
+      "store": "Catalogue",
+      "games": "Jeux",
+      "more": "Explorer",
+      "home": "Accueil",
+      "myAda": "Mon Ada"
+    },
+    "region": {
+      "label": "Région",
+      "kktc": "Chypre",
+      "tr": "Turquie",
+      "world": "Monde",
+      "global": "Édition internationale"
+    },
+    "theme": {
+      "label": "Apparence",
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre",
+      "auto": "Automatique",
+      "current": "Apparence : {mode}"
+    },
+    "language": {
+      "label": "Langue",
+      "current": "Langue : {language}"
+    },
+    "footer": {
+      "label": "Pied de page",
+      "categories": "Rubriques",
+      "legal": "Légal",
+      "follow": "Suivez-nous",
+      "aiNote": "Les résumés sont préparés avec l’IA. Le contenu des nouvelles appartient à ses éditeurs ; chaque page inclut un lien vers l’article original.",
+      "copyright": "© {year} {brand}. Tous droits réservés.",
+      "links": {
+        "privacy": "Confidentialité",
+        "terms": "Conditions d’utilisation",
+        "imprint": "Imprimé",
+        "cookies": "Politique des cookies",
+        "kvkk": "Notice KVKK",
+        "takedown": "Suppression du contenu et droits d’auteur",
+        "publisher": "Demande d’éditeur",
+        "corrections": "Corrections",
+        "bot": "AdaBot",
+        "about": "À propos de nous",
+        "contact": "Contact",
+        "advertise": "Publicité et éditeurs"
+      },
+      "me": "Pour vous",
+      "meLinks": {
+        "guide": "Guide",
+        "digest": "Briefing du jour",
+        "kisa": "En bref",
+        "store": "Magasin de contenu",
+        "games": "Jeux",
+        "myAda": "Mon Ada",
+        "ask": "Poser une question aux nouvelles",
+        "saved": "Enregistré",
+        "following": "En cours de suivi",
+        "settings": "Paramètres",
+        "interests": "Mes centres d’intérêt",
+        "reader": "Mode lecture"
+      }
+    },
+    "election": {
+      "label": "Période électorale"
+    },
+    "appBanner": {
+      "title": "{brand} dans votre poche",
+      "text": "Lecture plus rapide, notifications et mode hors ligne.",
+      "cta": "Obtenir l’appli",
+      "dismiss": "Fermer",
+      "scan": "Scannez avec votre téléphone pour obtenir l’appli."
+    },
+    "widgets": {
+      "label": "Indicateurs en temps réel",
+      "more": "Guide",
+      "city": "Ville"
+    },
+    "tabbar": {
+      "label": "Navigation principale",
+      "news": "Actualités",
+      "guide": "Guide",
+      "listen": "Écouter",
+      "search": "Rechercher",
+      "me": "Moi"
+    }
+  },
+  "Ui": {
+    "close": "Fermer",
+    "back": "Retour",
+    "loading": "Chargement",
+    "more": "Plus",
+    "less": "Moins",
+    "empty": {
+      "title": "Rien ici pour l’instant",
+      "text": "Veuillez revenir dans un instant ; de nouvelles histoires apparaîtront ici."
+    },
+    "error": {
+      "title": "Quelque chose a mal tourné",
+      "text": "La page ne peut pas être chargée. Réessayez dans quelques secondes."
+    },
+    "apiDown": {
+      "title": "Les nouvelles ne sont pas accessibles pour le moment",
+      "text": "Nous n’avons pas pu atteindre le serveur. Ce problème peut être temporaire ; réessayez."
+    },
+    "offline": {
+      "title": "Vous êtes hors ligne",
+      "text": "La page se recharge automatiquement lorsque la connexion est rétablie."
+    },
+    "notFound": {
+      "title": "Page non trouvée",
+      "text": "L’article que vous cherchez a pu être déplacé ou supprimé.",
+      "home": "Retour à l’accueil"
+    },
+    "gone": {
+      "title": "Ce contenu a été supprimé",
+      "text": "Cette page a été retirée sur demande du rédacteur ou du titulaire des droits."
+    },
+    "pagination": {
+      "label": "Pagination",
+      "prev": "Page précédente",
+      "next": "Page suivante",
+      "page": "Page {n}",
+      "current": "Page {n}, page actuelle",
+      "more": "Plus d’articles",
+      "endOfFeed": "C’est tout pour aujourd’hui",
+      "older": "Articles plus anciens"
+    },
+    "breadcrumbs": {
+      "label": "Breadcrumbs"
+    },
+    "card": {
+      "aria": "{title}. {source}, {time}. {sources}",
+      "breaking": "Incident",
+      "sponsored": "Sponsorlu",
+      "sponsoredBy": "Sponsorlu · {advertiser}",
+      "bookmark": "Haberi kaydet",
+      "unbookmark": "Retirer de vos histoires enregistrées",
+      "rank": "Numéro {n}",
+      "updated": "Güncellendi"
+    },
+    "headline": {
+      "toggleLabel": "Type de titre | Type de titre",
+      "aiNote": "Le titre neutre a été rédigé par l’IA | Le titre neutre a été rédigé par l’IA"
+    },
+    "ai": {
+      "explainerTitle": "Yapay zeka özeti nedir?",
+      "explainerOpen": "Ouvrir l’explication de l’IA | Ouvrir l’explication de l’IA"
+    },
+    "evidence": {
+      "show": "Preuve : {source}",
+      "hide": "Masquer la preuve",
+      "multiple": "Preuves : {count} sources",
+      "none": "Aucune preuve trouvée | Aucune preuve trouvée"
+    },
+    "coverage": {
+      "neutral": "Neutre | Neutre",
+      "publisher": "Titres des éditeurs | Titres des éditeurs",
+      "first": "İlk haber",
+      "showAll": "Tümünü göster",
+      "showLess": "Daha az göster"
+    },
+    "timeline": {
+      "more": "Daha fazla göster",
+      "less": "Daha az göster",
+      "updatedAt": "Mis à jour {time}"
+    },
+    "image": {
+      "credit": "Image: {source}",
+      "decorative": "Image non chargée"
+    },
+    "share": {
+      "title": "Partager",
+      "whatsapp": "WhatsApp",
+      "instagram": "Historique Instagram",
+      "facebook": "Facebook",
+      "copy": "Copier le lien",
+      "saveCard": "Enregistrer la carte",
+      "copied": "Lien copié",
+      "preview": "Aperçu de la carte de partage"
+    },
+    "widget": {
+      "lastChecked": "Dernière vérification : {time}",
+      "stale": "Données obsolètes",
+      "source": "Source: {source}",
+      "loading": "Chargement des données"
+    },
+    "toast": {
+      "dismiss": "Fermer la notification",
+      "undo": "Annuler"
+    },
+    "summarySheet": {
+      "title": "{count, plural, one {D’après # source} other {D’après # sources}}"
+    }
+  },
+  "Pages": {
+    "home": {
+      "breaking": "Dernière minute",
+      "topics": "Sujets d’actualité",
+      "aside": "Barre latérale",
+      "weather": "Météo",
+      "prayer": "Heures de prière",
+      "minMax": "Min. {min}°, max. {max}°",
+      "nextPrayer": "Prochaine : {name} à {time}"
+    },
+    "prayer": {
+      "imsak": "Imsak | Imsak",
+      "gunes": "Lever du soleil | Lever du soleil",
+      "ogle": "Dhuhr | Dhuhr",
+      "ikindi": "Asr | Asr",
+      "aksam": "Maghrib | Maghrib",
+      "yatsi": "Isha | Isha"
+    },
+    "hub": {
+      "pageOf": "Page {n}",
+      "emptyTitle": "Bu sayfada henüz haber yok",
+      "emptyText": "Les nouvelles histoires apparaîtront ici. En attendant, consultez la page d’accueil. | Les nouvelles histoires apparaîtront ici. En attendant, consultez la page d’accueil.",
+      "category": "Kategori",
+      "topic": "Konu",
+      "district": "District | District",
+      "source": "Kaynak",
+      "archive": "Archive des nouvelles",
+      "related": "Sujets et catégories liés",
+      "visitSite": "Sitesine git {domain}",
+      "days": "Gün gezinmesi",
+      "prevDay": "Önceki gün",
+      "nextDay": "Sonraki gün"
+    },
+    "article": {
+      "imageCredit": "Image: {credit}",
+      "thin": "Il n’y a pas assez d’informations pour cette histoire.",
+      "bodyLabel": "Texte de l’histoire",
+      "keyPoints": "Points clés",
+      "report": "Quelque chose ne va pas ? Signalez-le",
+      "rights": "Le résumé de cette page a été rédigé par l’IA, uniquement sur la titre et l’aperçu publiés par {source}. Tous les droits sur l’histoire appartiennent à son éditeur.",
+      "aside": "Barre latérale",
+      "explore": "Explorer davantage",
+      "related": "Histoires connexes",
+      "ctaLabel": "Continuer la lecture",
+      "ctaTitle": "Lire l’histoire complète sur {source}"
+    },
+    "story": {
+      "imageCredit": "Image: {credit}",
+      "thin": "Il n’y a pas assez d’informations pour cette histoire.",
+      "synthesis": "Détails de l’histoire",
+      "sourcesAndComparison": "Sources et comparaison",
+      "sourceLinks": "Liens vers les sources ({count})",
+      "adaPage": "Page de l’histoire",
+      "report": "Quelque chose ne va pas ? Signalez-le",
+      "rights": "Les textes de cette page ont été rédigés par l’IA sur la base des titres et des aperçus publiés par les sources ; chaque affirmation est attribuée. Tous les droits sur les histoires appartiennent à leurs éditeurs.",
+      "aside": "Barre latérale",
+      "explore": "Explorer davantage",
+      "related": "Histoires connexes",
+      "bar": {
+        "label": "Actions de l’article",
+        "listen": "Écouter",
+        "stop": "Arrêter",
+        "whatsapp": "WhatsApp",
+        "whatsappLong": "Envoyer sur WhatsApp",
+        "save": "Enregistrer",
+        "saved": "Enregistré",
+        "savedToast": "Enregistré",
+        "unsavedToast": "Retiré des enregistrés",
+        "textSize": "Texte",
+        "size": {
+          "m": "Taille du texte : normale",
+          "l": "Taille du texte : grande",
+          "xl": "Taille du texte : très grande"
+        }
+      }
+    },
+    "search": {
+      "title": "Rechercher dans les nouvelles",
+      "description": "Recherchez les nouvelles, les sources et les sujets de la Chypre du Nord.",
+      "resultsFor": "Results for “{q}”",
+      "clear": "Clear search",
+      "suggestions": "Search suggestions",
+      "kind": {
+        "query": "Rechercher",
+        "source": "Kaynak",
+        "topic": "Konu",
+        "district": "District | District",
+        "story": "Story",
+        "author": "Author"
+      },
+      "types": "Result type",
+      "filters": "Category filter",
+      "allCategories": "All categories",
+      "tab": {
+        "all": "All",
+        "stories": "Stories",
+        "sources": "Sources",
+        "topics": "Topics",
+        "authors": "Authors"
+      },
+      "articles": "Source articles",
+      "failedTitle": "La recherche n’est pas disponible pour le moment",
+      "failedText": "Réessayez dans quelques secondes.",
+      "noResultsHelp": "Vérifiez l’orthographe ou essayez une phrase plus courte et plus générale.",
+      "popularTopics": "Sujets populaires"
+    }
+  },
+  "Rest": {
+    "rehber": {
+      "title": "Guide",
+      "hubTitle": "Guide : services quotidiens en Chypre du Nord",
+      "lead": "Météo, taux de change et or, horaires des prières, pharmacies de garde, jours fériés et numéros d’urgence : tout en un, mis à jour chaque jour.",
+      "hubMeta": "Météo, taux de change et or, horaires des prières, pharmacies de garde, jours fériés et numéros d’urgence pour Chypre du Nord, avec sources et date et heure de la dernière mise à jour.",
+      "updated": "Mis à jour {time}",
+      "verified": "Validé à {time}",
+      "source": "Kaynak",
+      "today": "Aujourd’hui",
+      "districtPick": "Choisissez un district",
+      "districts": "Districts",
+      "otherDistricts": "Autres districts",
+      "relatedTitle": "Plus de guides",
+      "faq": "FAQ",
+      "openGuide": "Ouvrir le guide",
+      "staleNote": "La source ne répond pas ; affichage des données connues précédemment.",
+      "noData": "Cette information n’est pas disponible pour le moment. Veuillez réessayer plus tard.",
+      "externalLink": "Lien externe : s’ouvre dans une nouvelle onglet",
+      "askTitle": "Poser une question aux nouvelles",
+      "askText": "Posez des questions sur les nouvelles d’aujourd’hui ; les réponses sont construites uniquement à partir d’histoires sources.",
+      "digestTitle": "Briefing du jour",
+      "digestText": "Lisez ou écoutez le briefing du matin et de la soirée.",
+      "cards": {
+        "weather": "Météo",
+        "fx": "Taux de change et or",
+        "prayer": "Heures de prière",
+        "pharmacies": "Pharmacie de garde",
+        "holidays": "Jours fériés",
+        "emergency": "Numéros d’urgence",
+        "outages": "Coupures, vols, ferry"
+      },
+      "weather": {
+        "title": "{district} météo",
+        "h1": "{district} météo",
+        "metaTitle": "{district} météo aujourd’hui",
+        "metaDesc": "Météo de {district} aujourd’hui : température actuelle, prévision horaire et aperçu 10 jours. {summary}",
+        "summary": "Le {date} à {district}, il fait {condition}, {temp}°C. La température minimale aujourd’hui est {min}°C, maximale {max}°C.",
+        "feels": "Sentiment",
+        "humidity": "Humidité",
+        "wind": "Vent",
+        "hourly": "Prévision horaire",
+        "daily": "Prévision 10 jours",
+        "min": "Minimum",
+        "max": "Maximum",
+        "precip": "Probabilité de pluie",
+        "kph": "km/h",
+        "now": "Maintenant",
+        "intro": "Conditions actuelles et aperçu des jours à venir. Les données proviennent d’un service météorologique international et sont approximatives ; suivez le Département de la Météorologie pour les alertes officielles."
+      },
+      "fx": {
+        "h1": "Taux de change et prix de l’or",
+        "metaTitle": "Taux de change et prix de l’or aujourd’hui : dollar, euro, livre sterling, gramme d’or",
+        "metaDesc": "Taux de change et prix de l’or du {date}. {summary}",
+        "summary": "USD {usd}, EUR {eur}, GBP {gbp}; or {gold} grammes d’or.",
+        "currency": "Döviz | Currency",
+        "buy": "Acheter",
+        "sell": "Vendre",
+        "mid": "Orta kur | Mid rate",
+        "change": "Changer",
+        "gold": "Or",
+        "goldGram": "Gram or /no_think",
+        "goldCeyrek": "Pièce de quart",
+        "goldYarim": "Moitié de pièce",
+        "goldTam": "Monnaie complète",
+        "goldOns": "Once d’or (USD)",
+        "indicative": "Les prix de l’or sont indicatifs ; les prix des bijoutiers peuvent varier.",
+        "intro": "Les taux d’aujourd’hui en livres turques. Cette page ne constitue pas un conseil d’investissement."
+      },
+      "prayer": {
+        "metaDesc": "{date} heures de prière pour {district}: fajr {imsak}, dhuhr {ogle}, maghrib {aksam}. Avec l’heure de la prochaine prière et la méthode.",
+        "summary": "Le {date} au {district} : imsak {imsak}, lever du soleil {gunes}, dhour {ogle}, asr {ikindi}, maghrib {aksam}, isha {yatsi}.",
+        "next": "Prochaine prière : {name}, {time}",
+        "method": "Méthode de calcul : {method}",
+        "intro": "Les horaires sont affichés en heure locale et peuvent différer de quelques minutes par rapport au tableau officiel.",
+        "faq1q": "L’imsak est-il le même que l’appel de l’aube ?",
+        "faq1a": "L’imsak marque le début de l’heure de la prière de l’aube, lorsque l’appel de l’aube est lancé.",
+        "faq2q": "Les horaires diffèrent-ils entre les districts ?",
+        "faq2a": "Oui, ils peuvent varier de quelques minutes à travers l’île, donc choisissez votre district."
+      },
+      "pharmacies": {
+        "h1": "{district} nöbetçi eczaneler",
+        "metaTitle": "{district} nöbetçi eczane aujourd’hui ({date})",
+        "metaDesc": "Nöbetçi eczaneler {date} {district}: adresse, téléphone et heures de nöbet. {summary}",
+        "summary": "Aujourd’hui {count} nöbetçi eczaneler sont listés pour {district}.",
+        "summaryNone": "Aucune liste de nöbetçi eczaneler n’a pu être récupérée pour {district} aujourd’hui.",
+        "hours": "Heures de nöbet",
+        "call": "Appeler",
+        "map": "Ouvrir sur la carte",
+        "intro": "La liste suit l’horaires de service publié par l’Association des pharmaciens turcs de Chypre. Veuillez confirmer par téléphone avant de vous rendre sur place.",
+        "faq1q": "Quelles sont les heures d’ouverture des nöbetçi eczaneler ?",
+        "faq1a": "Les heures de nöbet varient selon l’eczane ; les heures de début et de fin sont indiquées dans chaque ligne. En cas d’urgence, appelez 112.",
+        "faq2q": "La liste est-elle mise à jour avec une fréquence régulière ?",
+        "faq2a": "L’horaires est mis à jour quotidiennement ; consultez l’heure de vérification en haut de la page.",
+        "empty": "Aucune nöbetçi eczane ne figure pour ce district aujourd’hui. Vérifiez les districts voisins."
+      },
+      "holidays": {
+        "h1": "Vacances officielles de Chypre du Nord {year}",
+        "metaTitle": "{year} Chypre du Nord jours fériés publics",
+        "metaDesc": "{year} calendrier des jours fériés publics de Chypre du Nord : jours religieux, jours nationaux et demi-jours. {summary}",
+        "summary": "Prochain jour férié : {name}, {date}.",
+        "summaryNone": "Aucun jour férié public ne reste cette année.",
+        "next": "Prochain jour férié",
+        "daysLeft": "{count, plural, =0 {aujourd’hui} =1 {demain} other {dans # jours}}",
+        "kind": {
+          "official": "Jour férié public",
+          "religious": "Jour religieux",
+          "national": "Jour national",
+          "half-day": "Demi-jour"
+        },
+        "intro": "Jours fériés publics et festivals religieux. Les dates des jours religieux changent chaque année selon le calendrier lunaire.",
+        "passed": "Passé",
+        "upcoming": "À venir",
+        "faq1q": "Pourquoi les dates des jours religieux changent-elles chaque année ?",
+        "faq1a": "Ils suivent le calendrier lunaire, donc ils avancent d’environ onze jours chaque année sur le calendrier grégorien."
+      },
+      "emergency": {
+        "h1": "Numéros d’urgence de Chypre du Nord",
+        "metaTitle": "Numéros d’urgence de Chypre du Nord : ambulance, police, pompiers",
+        "metaDesc": "Numéros de téléphone d’urgence de Chypre du Nord : ambulance, police, pompiers et plus, avec la date de vérification la plus récente.",
+        "summary": "En cas d’urgence, appelez d’abord le 112.",
+        "call": "Appeler",
+        "intro": "Les numéros sont vérifiés sur les pages officielles. Sauvegardez cette page pour la consulter hors ligne.",
+        "faq1q": "Quel numéro dois-je appeler en premier en cas d’urgence ?",
+        "faq1a": "En grave situation, appelez 112 pour une ambulance ; consultez la liste ci-dessous pour la police et les pompiers."
+      },
+      "outages": {
+        "h1": "Interruptions, vols et ferry",
+        "metaTitle": "Interruptions d’électricité et d’eau en Chypre du Nord, liens vers les vols et les ferries",
+        "metaDesc": "Interruptions planifiées d’électricité et d’eau, ainsi que des liens rapides vers les pages officielles pour les vols d’Ercan et les horaires des ferries.",
+        "intro": "Les interruptions sont listées jusqu’à leur publication ; une liste vide signifie qu’aucune interruption n’est publiée. Pour les vols et les ferries, nous mettons en lien avec les pages des opérateurs.",
+        "none": "Aucune interruption planifiée n’est actuellement publiée.",
+        "power": "Électricité",
+        "water": "Eau",
+        "other": "Autres",
+        "from": "Début",
+        "to": "Fin",
+        "links": "Liens officiels",
+        "linkKibtek": "Kıb-Tek : annonces d’électricité",
+        "linkKibtekText": "Interruptions planifiées d’électricité et annonces de pannes.",
+        "linkFlights": "Informations sur les vols d’Ercan",
+        "linkFlightsText": "Page aéroport pour les départs et les arrivées.",
+        "linkFerry": "Horaires des ferries",
+        "linkFerryText": "Horaires des traversées maritimes Girne–Taşucu.",
+        "linkNote": "Les liens sont choisis par les rédacteurs ; nous ne sommes pas responsables du contenu."
+      },
+      "hub": {
+        "pharmacyTitle": "Pharmacie en service aujourd’hui : {district}",
+        "call": "Appeler",
+        "directions": "Itinéraire | Yol tarifi",
+        "weatherNow": "{district} à ce moment",
+        "nextPrayer": "Prochaine heure de prière",
+        "usd": "Dollar américain | Dolar",
+        "eur": "Euro",
+        "gold": "Or (gramme)"
+      }
+    },
+    "ozet": {
+      "title": "Briefing du jour",
+      "morning": "Bref quotidien | Sabah bülteni",
+      "evening": "Briefing du soir",
+      "metaDesc": "{date} {edition}: un briefing du jour oral et écrit sur la Chypre du Nord, avec des liens vers les sources pour chaque histoire.",
+      "notFound": "Aucun briefing du jour trouvé pour cette date.",
+      "notFoundText": "Il apparaîtra ici lors de la publication. En attendant, consultez les dernières nouvelles.",
+      "latest": "Dernières nouvelles | Son haberler",
+      "script": "Texte du bref | Bülten metni",
+      "stories": "Histoires de ce bref | Bültendeki haberler",
+      "sources": "{count, plural, one {# source} other {# sources}}",
+      "listen": "Écouter",
+      "play": "Lire | Dinle",
+      "pause": "Pause | Duraklat",
+      "resume": "Reprendre | Devam et",
+      "stop": "Arrêter",
+      "speed": "Vitesse",
+      "voice": "Voix | Ses",
+      "noVoice": "Votre navigateur ne prend pas en charge la lecture vocale. Vous pouvez lire le texte.",
+      "duration": "Environ {min} min",
+      "share": "Partager le bülten",
+      "whatsapp": "Partager sur WhatsApp",
+      "copy": "Copier le lien",
+      "other": "Autre bülten",
+      "prev": "Önceki gün",
+      "today": "L’essentiel d’aujourd’hui",
+      "aiNote": "Ce bülten a été généré par l’IA à partir de résumés d’actualité et peut contenir des erreurs."
+    },
+    "me": {
+      "savedTitle": "Enregistré",
+      "savedMeta": "Les histoires que vous enregistrez sont conservées sur cet appareil.",
+      "savedEmpty": "Aucune histoire enregistrée pour le moment",
+      "savedEmptyText": "Tapez sur Enregistrer à côté d’une histoire et elle apparaîtra ici.",
+      "remove": "Retirer",
+      "savedAt": "Enregistré {time}",
+      "followTitle": "En cours de suivi",
+      "followMeta": "Les sources, les sujets et les districts que vous suivez.",
+      "followEmpty": "Vous ne suivez encore rien",
+      "followEmptyText": "Utilisez le bouton Suivre sur les pages de source, de sujet ou de district, ou sélectionnez ci-dessous.",
+      "followSuggest": "Suggestions de suivi",
+      "kind": {
+        "source": "Sources",
+        "topic": "Topics",
+        "district": "Districts",
+        "category": "Rubriques",
+        "author": "Authors"
+      },
+      "unfollow": "Ne plus suivre",
+      "follow": "Suivre",
+      "following": "En cours de suivi",
+      "settingsTitle": "Paramètres",
+      "settingsMeta": "Apparence, langue, district et préférences de confidentialité.",
+      "appearance": "Apparence",
+      "language": "Langue",
+      "district": "Mon district",
+      "districtNone": "Non défini",
+      "districtHint": "Les nouvelles de votre district sont mises en avant sur l’écran d’accueil.",
+      "headline": "Style de titre",
+      "headlineNeutral": "Titre neutre",
+      "headlineOriginal": "Titre d’origine",
+      "notifications": "Notifications",
+      "notificationsText": "Activez les alertes pour les nouvelles en direct et le briefing du jour ci-dessous ; l’application mobile dispose de contrôles plus précis.",
+      "privacy": "Confidentialité",
+      "privacyText": "Aucun compte n’existe ; la personnalisation utilise uniquement un profil de dispositif anonyme, créé uniquement lorsque vous suivez pour la première fois une source ou enregistrez une histoire.",
+      "analytics": "Mesure d’usage anonyme",
+      "analyticsText": "Nous mesurons les pages utilisées de manière anonyme et agrégée. Vous pouvez l’arrêter.",
+      "rotateId": "Renouveler l’ID de mesure",
+      "rotated": "ID de mesure renouvelé",
+      "export": "Télécharger mes données",
+      "exportText": "Téléchargez les suivis, les enregistrements et les préférences de votre profil de dispositif au format JSON.",
+      "exportNone": "Aucune donnée à télécharger : aucun profil n’a été créé sur ce dispositif.",
+      "delete": "Supprimer mes données",
+      "deleteText": "Supprime définitivement le profil du dispositif et toutes les données liées.",
+      "deleteConfirmTitle": "Voulez-vous supprimer vos données ?",
+      "deleteConfirmText": "Vos suivis, vos histoires enregistrées et vos préférences seront définitivement supprimés. Cette action ne peut pas être annulée.",
+      "deleteDone": "Vos données ont été supprimées",
+      "deleteNone": "Aucun profil n’est présent sur ce dispositif pour être supprimé.",
+      "hasProfile": "Ce dispositif possède un profil",
+      "noProfile": "Aucun profil n’a été créé sur ce dispositif pour l’instant",
+      "on": "On",
+      "off": "Off",
+      "legalLinks": "Privacy policy",
+      "install": "Install the app",
+      "installText": "Ajoutez {brand} à votre écran d’accueil ; il s’ouvre également hors ligne.",
+      "installCta": "Install",
+      "installed": "Installed",
+      "installIos": "Dans Safari, touchez Partager, puis Ajoutez à l’écran d’accueil."
+    },
+    "ask": {
+      "title": "Poser une question aux nouvelles",
+      "meta": "Posez des questions sur les nouvelles d’aujourd’hui ; les réponses sont construites uniquement à partir d’histoires sources.",
+      "lead": "Posez une question ; la réponse est construite uniquement à partir des titres et des résumés des nouvelles, avec leurs sources.",
+      "label": "Your question",
+      "submit": "Ask",
+      "asking": "Preparing the answer…",
+      "citations": "Sources used",
+      "consentTitle": "Votre question sera envoyée à un fournisseur d’IA",
+      "consentBody": "La question que vous tapez est transmise à un service d’intelligence artificielle pour produire une réponse ; elle n’est pas liée à votre identifiant de dispositif et est conservée pendant 30 jours.",
+      "consentAccept": "I agree",
+      "consentDecline": "Cancel",
+      "consentMore": "Read the privacy policy",
+      "refused": "We can’t answer this question",
+      "refusal": {
+        "thin_evidence": "Pas assez d’informations sur ce sujet.",
+        "election": "Période électorale : pour ce sujet, veuillez lire les histoires sources.",
+        "advice": "Nous ne pouvons pas donner de conseils médicaux, juridiques ou financiers.",
+        "off_topic": "La question ne semble pas porter sur les nouvelles.",
+        "personal_data": "Nous ne répondons pas aux questions contenant des données personnelles.",
+        "unavailable": "Le service n’est pas disponible pour le moment."
+      },
+      "error": "Un problème est survenu. Veuillez réessayer.",
+      "rate": "Trop de questions ; veuillez patienter un instant.",
+      "examples": "Exemples de questions",
+      "ex1": "Que s’est-il passé à Kyrenia aujourd’hui ?",
+      "ex2": "Y a-t-il un avis sur la coupure d’électricité ?",
+      "ex3": "Quels sont les points forts de l’économie aujourd’hui ?"
+    },
+    "legal": {
+      "draft": "TASLAK",
+      "draftNote": "Ce texte est un brouillon et ne constitue pas un avis juridique ; un avocat doit le réviser avant de le publier. Les champs marqués seront remplis.",
+      "onlyTr": "Ce document n’est disponible qu’en turc.",
+      "toc": "Sommaire"
+    },
+    "publisher": {
+      "title": "Demande de publication",
+      "meta": "Pour les éditeurs : gérer l’affichage de vos histoires, ou envoyer une demande de suppression ou de partenariat.",
+      "form": "Formulaire de demande",
+      "name": "Votre nom complet",
+      "email": "E-mail (préféré professionnel)",
+      "org": "Publication / organisation",
+      "role": "Votre fonction",
+      "url": "Lien vers l’histoire (si applicable)",
+      "scope": "Votre demande | Talebiniz",
+      "scopes": {
+        "remove_source": "Retirez complètement ma source",
+        "headline_link_only": "Affichez uniquement le titre et le lien",
+        "no_images": "Ne pas afficher mes images | Görsellerim gösterilmesin",
+        "no_social": "Ne pas utiliser sur les réseaux sociaux",
+        "remove_item": "Retirez un élément spécifique"
+      },
+      "message": "Détails",
+      "affirm": "Je déclare que mes informations sont correctes et que je suis autorisé.",
+      "privacy": "Ma demande est traitée pour être répondue (avis de confidentialité).",
+      "submit": "Envoyer | Gönder",
+      "sending": "Envoi… | Gönderiliyor…",
+      "ok": "Demande reçue",
+      "okText": "Référence : {id}. Nous répondrons d’ici {time}.",
+      "error": "Impossible d’envoyer. Veuillez vérifier les champs et réessayer.",
+      "required": "Ce champ est requis | Bu alan zorunlu"
+    },
+    "corrections": {
+      "title": "Corrections",
+      "meta": "Un registre ouvert des corrections apportées aux résumés et aux brefs que nous publions.",
+      "lead": "Lorsque nous trouvons une erreur, nous la publions ici de manière ouverte.",
+      "empty": "Aucune correction n’a encore été apportée",
+      "emptyText": "Lorsqu’une correction est faite, elle apparaît ici avec sa date.",
+      "kind": {
+        "article": "Article",
+        "story": "Story",
+        "ai_text": "Texte généré par l’IA",
+        "digest": "Briefing du jour",
+        "ask": "Poser une question aux nouvelles"
+      },
+      "view": "Page liée"
+    },
+    "bot": {
+      "title": "AdaBot",
+      "meta": "AdaBot est le lecteur qui collecte les titres et les résumés des actualités de {brand}. Comment il fonctionne, comment le bloquer et le contacter.",
+      "lead": "AdaBot est le lecteur qui lit les flux d’actualités et les pages publiques de {brand}.",
+      "h1": "Que fait AdaBot ?",
+      "p1": "Il ne lit que les flux RSS/Atom et les pages d’actualités publics et ne pénètre jamais dans les zones nécessitant une connexion.",
+      "p2": "Pour éviter de surcharger les éditeurs, il fait des requêtes lentes avec des limites par source et obéit aux directives robots.txt.",
+      "p3": "Il affiche le titre, un court résumé et une petite image, avec un lien vers l’article original sur chaque page. Les adresses IP des lecteurs ne sont jamais transmises aux éditeurs.",
+      "h2": "Comment bloquer ou ralentir AdaBot",
+      "block": "Ajoutez ceci à votre robots.txt :",
+      "blockAlt": "Nous vérifions également automatiquement les signaux nosnippet, noai et max-snippet au niveau des pages.",
+      "h3": "Contact",
+      "contact": "Utilisez le formulaire d’inscription de l’éditeur : les demandes de suppression sont traitées dans un délai de 24 heures avec une mesure provisoire.",
+      "ua": "Agent utilisateur"
+    }
+  },
+  "Company": {
+    "about": {
+      "title": "À propos de nous",
+      "emailMissing": "L’opérateur ajoutera l’adresse e-mail avant le lancement. En attendant, utilisez le formulaire lié ci-dessous.",
+      "metaDesc": "Qu’est-ce que {brand}, comment il recueille les informations et comment il utilise l’IA : nos principes et notre mode de fonctionnement.",
+      "lead": "{brand} rassemble les informations sur le Nord de Chypre à partir de sources locales, turques et mondiales dans un seul flux, regroupe les rapports sur le même événement et les présente avec des résumés courts et source.",
+      "s1": {
+        "h": "Ce que nous faisons",
+        "p": "Nous prenons les titres, les résumés courts et les images des flux publics des éditeurs et regroupons chaque événement sur une seule page d’histoire. Pour l’article complet, nous vous renvoyons toujours vers la page de l’éditeur ; orienter les lecteurs vers la source est partie de notre métier."
+      },
+      "s2": {
+        "h": "Comment nous utilisons l’IA",
+        "p": "Les résumés, les notes « pourquoi cela compte », les suggestions de titres neutres et les traductions sont produits par l’IA et portent chacun l’étiquette « IA ». Le titre original et le texte original sont toujours à une simple touche. Si vous voyez quelque chose d’incorrect ou trompeur, signalez-le ; les signalements sont examinés."
+      },
+      "s3": {
+        "h": "Principes éditoriaux",
+        "p": "Nous n’écrivons pas de nouvelles ; nous soutenons les éditeurs en leur envoyant des lecteurs. Nous n’interprétons pas le contenu politique pendant les élections. Les corrections sont conservées dans un registre public."
+      },
+      "s4": {
+        "h": "Confidentialité",
+        "p": "Vous n’avez pas besoin de compte. La personnalisation utilise un profil anonyme lié à votre appareil et vous pouvez supprimer tout cela à tout moment."
+      },
+      "contact": "Prenez contact",
+      "corrections": "Journal des corrections",
+      "imprint": "Avis juridique"
+    },
+    "contact": {
+      "title": "Contact",
+      "metaDesc": "Contact {brand} : questions générales, demandes de partenariat, demandes de correction et de suppression, demandes de données personnelles.",
+      "lead": "Choisissez le canal qui correspond à votre sujet afin que nous puissions répondre plus rapidement.",
+      "general": "Questions générales et retours",
+      "ads": "Publicité et partenariats",
+      "privacy": "Données personnelles (KVKK)",
+      "emailMissing": "L’opérateur ajoutera l’adresse e-mail avant le lancement.",
+      "topics": "Le bon canal",
+      "t1": {
+        "h": "Demande de publication",
+        "p": "Pour ajouter votre source ou mettre à jour vos préférences de contenu.",
+        "a": "Demande de publication"
+      },
+      "t2": {
+        "h": "Demande de suppression et droits d’auteur",
+        "p": "Pour les avis sur les droits d’auteur ou les droits de la personnalité.",
+        "a": "Demande de suppression"
+      },
+      "t3": {
+        "h": "Corrections et réponses",
+        "p": "Pour une erreur ou une tête de ligne trompeuse.",
+        "a": "Corrections"
+      },
+      "t4": {
+        "h": "Demandes de données personnelles",
+        "p": "Vous pouvez supprimer ou exporter vos données vous-même dans les paramètres.",
+        "a": "Paramètres"
+      },
+      "social": "Suivez-nous"
+    },
+    "advertise": {
+      "title": "Publicité et éditeurs",
+      "emailMissing": "L’opérateur ajoutera l’adresse e-mail avant le lancement. En attendant, utilisez le formulaire lié ci-dessous.",
+      "metaDesc": "Comment publiciser sur {brand} ou participer en tant que diffuseur.",
+      "lead": "{brand} a été conçu pour les marques qui veulent atteindre les lecteurs locaux et les diffuseurs qui veulent atteindre davantage d’entre eux.",
+      "brands": {
+        "h": "Pour les marques",
+        "p": "Les publicités sont toujours étiquetées « Reklam » et affichées dans des zones séparées du contenu, en utilisant des espaces fixes qui ne déplacent pas le layout. Les espaces publicitaires ne sont pas encore en ligne ; écrivez à l’adresse ci-dessous pour exprimer votre intérêt."
+      },
+      "publishers": {
+        "h": "Pour les diffuseurs",
+        "p": "La participation est gratuite. Nous affichons le titre, un résumé court et une petite image, avec un lien clair vers votre page sur chaque histoire. Les liens contiennent des paramètres de suivi pour que vous puissiez mesurer les lecteurs que nous vous envoyons. Vous pouvez demander la suppression à tout moment."
+      },
+      "readers": {
+        "h": "Nos lecteurs",
+        "p": "Un public mobile-first axé sur le Nord de Chypre qui suit les nouvelles toute la journée. Nos mesures ne collectent pas de données personnelles."
+      },
+      "apply": "Demande de publication",
+      "contact": "Écrivez-nous"
+    }
+  },
+  "Engage": {
+    "like": "J’aime",
+    "liked": "J’aime",
+    "likeCount": "{count, plural, one {# j’aime} other {# j’aime}}",
+    "likeError": "Votre j’aime ne peut pas être enregistré pour l’instant",
+    "author": "Author",
+    "byAuthor": "Par {name}",
+    "authorPage": "Articles de {name}",
+    "authorKicker": "Author",
+    "authorEmpty": "Aucun article trouvé pour cet auteur.",
+    "authors": "Authors",
+    "followAuthor": "Suivre l’auteur",
+    "translated": "Traduit par l’IA",
+    "seeOriginal": "Voir l’original",
+    "seeTranslation": "Afficher la traduction",
+    "translating": "Traduction en cours…",
+    "translateNote": "Le titre et le résumé court sont traduits par l’IA et peuvent contenir des erreurs.",
+    "originalLang": "Langue originale",
+    "readerTitle": "Mode lecture",
+    "readerLead": "Lisez dans une vue calme, sans distractions : la taille du texte, l’espacement et le thème s’adaptent à vous.",
+    "mute": "Mettre en sourdine",
+    "unmute": "Retirer la sourdine",
+    "carouselPrev": "Précédent en vedette",
+    "carouselNext": "Suivant en vedette",
+    "filter": "Filtrer",
+    "filterTitle": "Filtrer les nouvelles",
+    "filterCategory": "Kategori",
+    "filterAll": "All",
+    "filterSort": "Trier par",
+    "sortLatest": "Les plus récents",
+    "sortPopular": "Populaires",
+    "filterRegion": "Région",
+    "filterRegionHeader": "Sélection en haut",
+    "filterApply": "Appliquer",
+    "filterReset": "Réinitialiser",
+    "filterEmpty": "Aucun article ne correspond à ce filtre",
+    "filterEmptyText": "Essayez de détendre ou de réinitialiser le filtre.",
+    "density": {
+      "label": "Vue",
+      "card": "Cartes",
+      "list": "Liste"
+    }
+  },
+  "PushHelp": {
+    "ios": {
+      "title": "Sur iPhone, ajoutez Ada à votre écran d’accueil d’abord",
+      "s1": "Tapez sur le bouton Partager",
+      "s1h": "Dans Safari, c’est le carré avec une flèche, en bas.",
+      "s2": "Choisissez « Ajouter à l’écran d’accueil »",
+      "s2h": "Faites défiler la liste, puis tapez sur « Ajouter » en haut à droite.",
+      "s3": "Ouvrez Ada depuis votre écran d’accueil",
+      "s3h": "Tapez sur « Activer les notifications » là et autorisez."
+    },
+    "denied": {
+      "title": "Les notifications sont désactivées. Voici comment les activer",
+      "a1": "Tapez sur le verrou ou l’icône des paramètres à gauche de la barre d’adresse.",
+      "a2": "Recherchez « Notifications ».",
+      "a3": "Choisissez « Autoriser ».",
+      "i1": "Ouvrez l’application Paramètres d’iPhone.",
+      "i2": "Tapez sur Notifications, puis sur Ada.",
+      "i3": "Activez « Autoriser les notifications ».",
+      "after": "Puis revenez ici et rafraîchissez cette page."
+    },
+    "prefs": {
+      "breaking": "Actualités en direct",
+      "breakingHint": "Vous informe quand quelque chose d’important arrive.",
+      "digest": "Briefing du jour",
+      "digestHint": "Un court résumé le matin et le soir.",
+      "district": "Habitudes de mon district",
+      "districtHint": "Seulement ce qui concerne le district que vous avez choisi.",
+      "perDay": "Au maximum par jour",
+      "quiet": "Silence la nuit",
+      "quietHint": "Aucune notification entre {from} et {to}."
+    }
+  },
+  "Briefing": {
+    "title": "Briefing quotidien",
+    "metaTitle": "Briefing quotidien : les nouvelles d’aujourd’hui, écoutez-les",
+    "metaDesc": "Les nouvelles de Chypre du Nord d’aujourd’hui en un seul endroit : un court résumé par histoire, noms des sources et audio.",
+    "edition": {
+      "morning": "Matin",
+      "evening": "Soir"
+    },
+    "scopeLabel": "Zone",
+    "scopeAll": "Tout le KKTC",
+    "count": "{count} histoires, environ {minutes} min",
+    "cardSub": "{count} histoires, {minutes} min",
+    "cardCta": "Ouvrir le briefing",
+    "listen": "Écouter",
+    "playerLabel": "Jouer le briefing audio",
+    "play": "Lire | Dinle",
+    "pause": "Pause | Duraklat",
+    "replay": "Rejouer",
+    "prev": "Histoire précédente",
+    "next": "Histoire suivante",
+    "speed": "Vitesse {value}x. Choisissez pour changer",
+    "speedChange": "Vitesse",
+    "voice": "Voix | Ses",
+    "goTo": "Aller à l’histoire {n}",
+    "storyOf": "Histoire {current} de {total}",
+    "intro": "Introduction",
+    "outro": "Conclusion",
+    "time": "{elapsed} / {total}",
+    "progress": "Progrès de l’histoire",
+    "noSpeech": "Ce navigateur ne prend pas en charge la lecture vocale. Vous pouvez lire le briefing ci-dessous.",
+    "noVoice": "Aucune voix turque n’a été trouvée sur cet appareil. La voix par défaut sera utilisée et la prononciation peut être incorrecte.",
+    "stories": "Histoires d’aujourd’hui",
+    "openStory": "Ouvrir l’histoire",
+    "sourceNote": "Note courte de la source",
+    "sourcesMore": "+{count} sources",
+    "nowReading": "Lecture en cours",
+    "aiNote": "Les résumés sont rédigés par l’IA et se basent uniquement sur les titres et descriptions des sources. Consultez la source pour les détails.",
+    "unavailable": "Le briefing d’aujourd’hui n’est pas encore prêt",
+    "unavailableText": "Il se remplit à mesure que les histoires arrivent. Vérifiez à nouveau un peu plus tard.",
+    "latest": "Dernières nouvelles | Son haberler",
+    "homeEyebrow": "Aujourd’hui"
+  },
+  "Growth": {
+    "common": {
+      "later": "Pas maintenant",
+      "never": "Ne plus afficher",
+      "close": "Fermer",
+      "free": "Gratuit",
+      "findLater": "Vous le retrouverez toujours dans les Réglages."
+    },
+    "widget": {
+      "title": "Conservez les nouvelles sur votre écran d’accueil",
+      "body": "Le widget Ada affiche les titres les plus récents sans ouvrir l’application.",
+      "cta": "Comment l’ajouter"
+    },
+    "storyWidget": {
+      "title": "Suivez cette histoire dans un widget",
+      "body": "Si un nouveau développement survient, vous le verrez sur votre écran d’accueil.",
+      "cta": "Ajouter un widget"
+    },
+    "install": {
+      "title": "Ajoutez Ada à votre écran d’accueil",
+      "body": "S’ouvre d’un geste, en plein écran, sans barre d’adresse.",
+      "cta": "Ajouter à l’écran d’accueil",
+      "guide": "Comment faire",
+      "iosTitle": "Ajoutez Ada à votre écran d’accueil",
+      "iosStep1": "Dans Safari, touchez le bouton Partager en bas.",
+      "iosStep2": "Repérez « Sur l’écran d’accueil » dans la liste.",
+      "iosStep3": "Touchez « Ajouter » en haut à droite. Ada sera sur votre écran d’accueil.",
+      "chromeStep": "Touchez l’icône d’installation à côté de la barre d’adresse ou choisissez « Installer l’appli » dans le menu.",
+      "done": "Compris"
+    },
+    "app": {
+      "title": "L’application Ada, dans votre poche",
+      "body": "Elle s’ouvre plus rapidement, et les alertes d’informations brèves et les widgets viennent avec elle.",
+      "cta": "Obtenir l’appli"
+    },
+    "account": {
+      "title": "Vos histoires enregistrées, sur chaque appareil",
+      "body": "Un compte gratuit conserve vos histoires enregistrées et suit les mêmes sur votre téléphone et votre ordinateur. Aucun mot de passe.",
+      "cta": "Créez un compte",
+      "save": {
+        "title": "Ne perdez pas cette histoire",
+        "body": "Avec un compte, ce que vous sauvegardez est disponible sur vos autres appareils. Aucun mot de passe."
+      },
+      "follow": {
+        "title": "Ce que vous suivez, toujours avec vous",
+        "body": "Avec un compte, les sujets et sources que vous suivez sont les mêmes sur chaque appareil. Aucun mot de passe."
+      },
+      "syncSaved": {
+        "title": "Avec vos histoires sauvegardées sur d’autres appareils",
+        "body": "Avec un compte gratuit, vos histoires sauvegardées restent ensemble sur votre téléphone et votre ordinateur."
+      },
+      "districtAlerts": {
+        "title": "Conservez vos paramètres d’alerte pour votre district",
+        "body": "Avec un compte, vos paramètres de district et d’actualités en direct passent sur un nouveau dispositif."
+      },
+      "push": {
+        "title": "Conservez vos paramètres d’alerte en sécurité",
+        "body": "Avec un compte, vos paramètres vous suivent quand vous changez de téléphone."
+      }
+    },
+    "note": {
+      "openGuide": "Comment faire",
+      "openAccount": "Créez un compte"
+    },
+    "widgetsPage": {
+      "title": "Widgets et écran d’accueil",
+      "meta": "Ajoutez des widgets Ada à votre écran d’accueil et écran verrouillé, et installez l’application sur votre écran d’accueil.",
+      "intro": "Maintenez les nouvelles fraîches sur votre écran d’accueil et écran verrouillé. Tout est gratuit.",
+      "previewsTitle": "Aperçu",
+      "previewsNote": "Avec des données en temps réel. Le widget dans l’application montre la même chose.",
+      "previewEmpty": "Il n’y a rien à afficher pour le moment.",
+      "kind": {
+        "top": "Histoires en vedette",
+        "trending": "Tendances",
+        "markets": "Marchés",
+        "briefing": "Briefing quotidien"
+      },
+      "iosTitle": "iPhone et iPad",
+      "iosStep1": "Ana ekranda vide bir yere uzun bas.",
+      "iosStep2": "Tapez sur le bouton + en haut à gauche.",
+      "iosStep3": "Trouvez Ada dans la liste et sélectionnez une taille.",
+      "iosStep4": "«Widget Ekle»ye dokun.",
+      "iosLock": "Pour l’écran verrouillé : touchez et maintenez l’écran, cliquez sur « Personnaliser », puis « Ajouter un widget ».",
+      "androidTitle": "Android",
+      "androidStep1": "Ana ekranda vide bir yere uzun bas.",
+      "androidStep2": "«Widget’lar»a dokun.",
+      "androidStep3": "Trouvez Ada et faites glisser le widget que vous souhaitez vers l’écran d’accueil.",
+      "androidHub": "Astuce : placez le widget « Centre d’information » sur l’écran d’accueil le plus à gauche, et un balayage vers la gauche depuis l’écran d’accueil ouvre les nouvelles.",
+      "webTitle": "Dans le navigateur",
+      "webStep": "Ajoutez Ada à votre écran d’accueil et ouvrez-la en un seul clic.",
+      "webInstalled": "Ada bu cihazda yüklü.",
+      "appTitle": "Obtenir l’appli",
+      "appBody": "Widget’lar ve bildirimler uygulamayla gelir.",
+      "stepLabel": "Étape {n}",
+      "animLabel": "Animation courte montrant les étapes"
+    },
+    "accountPage": {
+      "title": "Hesap",
+      "meta": "Compte Ada : synchronisez vos articles enregistrés et vos sujets suivis entre les appareils.",
+      "intro": "Un compte est facultatif. Avec un compte, vos articles enregistrés et vos sujets suivis synchronisent entre les appareils. Aucun mot de passe.",
+      "b1": "Articles enregistrés sur chaque appareil",
+      "b2": "Sujets suivis et paramètres des districts",
+      "b3": "Gratuit, sans mot de passe",
+      "emailLabel": "Votre adresse e-mail",
+      "emailPlaceholder": "name@example.com",
+      "sendCode": "Envoyer le code",
+      "sending": "Envoi",
+      "codeSent": "Nous avons envoyé un code à 6 chiffres à {hint}. Il est valide pendant 10 minutes.",
+      "codeLabel": "Code à 6 chiffres",
+      "verify": "Se connecter",
+      "verifying": "Contrôle",
+      "resend": "Renvoyer le code",
+      "changeEmail": "Changer d’e-mail",
+      "wrongCode": "Le code est incorrect ou a expiré. Vous pouvez demander un nouveau.",
+      "tooMany": "Trop de tentatives. Veuillez réessayer dans quelques minutes.",
+      "failed": "Un problème est survenu. Veuillez réessayer plus tard.",
+      "emailOff": "La connexion par e-mail est désactivée pour le moment.",
+      "devMail": "Mode développement : le code est affiché dans la console du serveur, aucun e-mail n’est envoyé.",
+      "or": "ou",
+      "passkey": "Continuer avec une clé d’accès",
+      "passkeyCreate": "Créer une nouvelle clé d’accès",
+      "passkeyHelp": "Avec la reconnaissance de l’empreinte digitale, le visage ou le verrouillage de l’écran. Aucun mot de passe requis.",
+      "passkeyUnsupported": "Ce navigateur ne prend pas en charge les clés d’accès.",
+      "passkeyFailed": "La clé d’accès n’a pas pu être utilisée. Vous pouvez continuer avec un code e-mail.",
+      "google": "Continuer avec Google",
+      "apple": "Continuer avec Apple",
+      "privacy": "Votre adresse e-mail n’est pas stockée en texte brut sur le serveur. Vous pouvez supprimer le compte à tout moment.",
+      "welcome": "Compte créé. Bienvenue !",
+      "signedIn": "Connecté",
+      "merged": "{bookmarks} articles enregistrés et {follows} suivis ont été ajoutés à votre compte.",
+      "account": "Votre compte",
+      "createdAt": "Créé le : {date}",
+      "methods": "Méthodes de connexion",
+      "method_email": "Code e-mail",
+      "method_passkey": "Clé d’accès ({count})",
+      "method_google": "Google",
+      "method_apple": "Apple",
+      "addPasskey": "Ajouter une clé d’accès sur cet appareil",
+      "passkeyAdded": "Clé d’accès ajoutée.",
+      "devices": "Appareils connectés",
+      "thisDevice": "Cet appareil",
+      "lastUsed": "Dernière utilisation : {time}",
+      "signOutDevice": "Se déconnecter",
+      "signOut": "Se déconnecter de cet appareil",
+      "signOutAll": "Se déconnecter partout",
+      "signOutNote": "Même si vous vous déconnectez, vos histoires enregistrées restent dans votre compte.",
+      "dataTitle": "Vos données",
+      "export": "Télécharger mes données",
+      "exportNote": "Une copie de votre compte et des histoires enregistrées synchronisées (JSON).",
+      "deleteTitle": "Supprimer votre compte ?",
+      "deleteBody": "Votre compte, vos sessions, vos clés d’accès et les histoires enregistrées synchronisées ainsi que vos abonnements sont supprimés. Cela ne peut pas être annulé. Le profil anonyme sur cet appareil reste.",
+      "delete": "Supprimer le compte",
+      "deleteConfirm": "Oui, supprimer le compte",
+      "keep": "Maintenir",
+      "deleted": "Votre compte a été supprimé.",
+      "loading": "Chargement"
+    }
+  },
+  "Parity": {
+    "kisa": {
+      "title": "En bref",
+      "metaTitle": "En bref : 60 mots de résumé des nouvelles",
+      "metaDescription": "Les nouvelles d’aujourd’hui sous forme de cartes de résumé glissables.",
+      "close": "Fermer",
+      "prev": "Histoire précédente",
+      "next": "Histoire suivante",
+      "position": "{n} / {total}",
+      "hint": "Glissez vers le haut ou utilisez les touches de flèche pour le prochain article",
+      "openStory": "L’article complet",
+      "reader": "Lecteur",
+      "loadingMore": "Chargement de nouvelles histoires",
+      "end": "C’est tout pour maintenant. Nouvelles histoires apparaîtront ici.",
+      "empty": "Il n’y a pas d’histoires à afficher pour l’instant.",
+      "sources": "{count, plural, one {# source} other {# sources}}",
+      "summaryPending": "Résumé en préparation…",
+      "region": "Cartes de nouvelles courtes",
+      "keys": "Clavier : flèches haut/bas, J/K, espace, Esc"
+    },
+    "reader": {
+      "title": "Mode lecture",
+      "metaDescription": "Vue de lecture propre.",
+      "back": "Retour à l’article",
+      "controls": "Paramètres de lecture",
+      "fontSize": "Taille du texte",
+      "smaller": "Plus petit",
+      "larger": "Plus grand",
+      "face": "Police",
+      "serif": "Serif",
+      "sans": "Sans",
+      "width": "Largeur de ligne",
+      "narrow": "Étroit",
+      "normal": "Normal",
+      "wide": "Large",
+      "theme": "Arrière-plan",
+      "themeAuto": "Automatique",
+      "themePaper": "Papier",
+      "themeDark": "Sombre",
+      "note": "Cette vue est {brand} propre résumé et synthèse. Le texte complet des éditeurs n’est jamais affiché ici ; les liens vers les sources figurent ci-dessous.",
+      "keyPoints": "Points clés",
+      "sourcesHeading": "Sources",
+      "readOriginal": "Lire l’original",
+      "reset": "Réinitialiser"
+    },
+    "mark": {
+      "aiEdited": "Le titre a été édité par l’IA",
+      "aiEditedHint": "Le titre a été neutralisé par l’IA. Tapez pour voir l’original.",
+      "showingOriginal": "Affichage du titre original",
+      "showNeutral": "Retour au titre neutre",
+      "showOriginal": "Titre d’origine",
+      "publisherHeadline": "Titre de l’éditeur",
+      "misleading": "Le titre est-il trompeur ?",
+      "reportTitle": "Le titre est-il trompeur ?",
+      "reportIntro": "Dites-nous si le titre généré par l’IA ou le titre original mal représente ou exagère l’histoire. Trois rapports indépendants rétablissent automatiquement le titre à l’original.",
+      "reasonWrongFact": "Contient une information erronée",
+      "reasonBiased": "Biaisé ou exagéré",
+      "reasonOther": "Autre problème",
+      "note": "Note (facultatif)",
+      "send": "Envoyer | Gönder",
+      "cancel": "Cancel",
+      "sent": "Merci, votre rapport a été reçu.",
+      "failed": "Impossible d’envoyer. Veuillez réessayer."
+    },
+    "summary": {
+      "pill": "Résumé",
+      "pillLabel": "Résumé : {title}",
+      "sheetTitle": "Résumé de l’article",
+      "loading": "Chargement du résumé…",
+      "error": "Le résumé ne peut pas être chargé.",
+      "retry": "Réessayer",
+      "extractive": "Résumé court extrait du texte source (aucun IA utilisé)",
+      "why": "Pourquoi est-ce important ?",
+      "whyNone": "Aucune note d’importance n’a été générée pour cet article.",
+      "openStory": "L’article complet",
+      "reader": "Ouvrir en mode lecteur"
+    },
+    "push": {
+      "title": "Restez informé des informations importantes",
+      "text": "Recevez les nouvelles en direct et le Briefing du jour sous forme de notifications. Maximum 3 par jour, les heures de silence sont respectées.",
+      "breaking": "Actualités en direct",
+      "digest": "Briefing du jour",
+      "enable": "Activer les notifications",
+      "enabled": "Les notifications sont activées",
+      "disable": "Désactiver",
+      "working": "Activation…",
+      "denied": "Les notifications sont bloquées. Vous pouvez les autoriser dans les paramètres du site en haut de la barre d’adresse.",
+      "unsupported": "Ce navigateur ne prend pas en charge les notifications web.",
+      "iosHint": "Sur iPhone, ajoutez d’abord le site à l’écran d’accueil pour recevoir des notifications.",
+      "unavailable": "Les notifications ne sont pas configurées en ce moment.",
+      "error": "Impossible d’activer les notifications. Veuillez réessayer.",
+      "later": "Pas maintenant",
+      "done": "Tout est prêt. Vous serez notifié des nouvelles importantes."
+    },
+    "offline": {
+      "banner": "Vous êtes hors ligne. Les histoires récemment chargées et enregistrées sont disponibles.",
+      "stale": "Hors ligne : affichage des histoires chargées dernièrement.",
+      "available": "Disponible hors ligne",
+      "updated": "Les histoires ont été rafraîchies en arrière-plan."
+    },
+    "digest": {
+      "queue": "À suivre",
+      "upNext": "À suivre",
+      "transcript": "Transcription (la phrase parlée est mise en surbrillance)",
+      "autoplay": "Lecture automatique",
+      "skipNext": "Suivant",
+      "skipPrev": "Précédent"
+    }
+  }
+}

@@ -1,0 +1,2858 @@
+[
+  {
+    "id": "aa",
+    "name": "Anadolu Ajansı",
+    "shortName": "AA",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "agency",
+    "homepage": "https://www.aa.com.tr/tr",
+    "enabled": true,
+    "weight": 0.9,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Güncel",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Bilim-Teknoloji",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T19:38:41.000Z",
+      "notes": "Güncel: 30 items, newest 0.4h old, 30 with image; Ekonomi: 30 items, newest 1.8h old, 30 with image; Spor: 30 items, newest 0.4h old, 30 with image; Dünya: 30 items, newest 1.6h old, 30 with image; Bilim-Teknoloji: 30 items, newest 0.6h old, 30 with image. UTF-8 decoded cleanly (no mojibake). State news agency. Fixed category feeds. [check 2026-12-05] 5/5 feeds ok; ~210.9 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "trt-haber",
+    "name": "TRT Haber",
+    "shortName": "TRT Haber",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.trthaber.com/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.trthaber.com/manset.rss",
+        "type": "rss",
+        "category": null,
+        "label": "Manşet",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/sondakika.rss",
+        "type": "rss",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/ekonomi_articles.rss",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/spor_articles.rss",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/dunya_articles.rss",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Bilim-Teknoloji",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/yasam_articles.rss",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Yaşam",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/saglik_articles.rss",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.trthaber.com/kultur_sanat_articles.rss",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Kültür-Sanat",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 60,
+      "newestItemAt": "2026-12-05T19:20:00.000Z",
+      "notes": "Manşet: 50 items, newest 2.6h old, 50 with image; Son dakika: 50 items, newest 0.7h old, 0 with image; Ekonomi: 60 items, newest 0.8h old, 60 with image; Spor: 60 items, newest 6.6h old, 60 with image; Dünya: 60 items, newest 2h old, 60 with image; Bilim-Teknoloji: 60 items, newest 46.2h old, 60 with image; Yaşam: 60 items, newest 26.9h old, 60 with image; Sağlık: 60 items, newest 25.8h old, 60 with image; Kültür-Sanat: 60 items, newest 50.2h old, 60 with image. UTF-8 decoded cleanly (no mojibake). Public broadcaster (state-funded). Last-minute feed carries no images. [check 2026-12-05] 9/9 feeds ok; ~170.7 items/day (sum over feeds, overlap possible); images 89%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "hurriyet",
+    "name": "Hürriyet",
+    "shortName": "Hürriyet",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.hurriyet.com.tr/",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.hurriyet.com.tr/rss/anasayfa",
+        "type": "rss",
+        "category": null,
+        "label": "Ana sayfa",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://www.hurriyet.com.tr/rss/gundem",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Gündem",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.hurriyet.com.tr/rss/ekonomi",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.hurriyet.com.tr/rss/spor",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.hurriyet.com.tr/rss/dunya",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:42:27.000Z",
+      "notes": "Ana sayfa: 66 items, newest 0.8h old, 66 with image; Gündem: 100 items, newest 0.5h old, 100 with image; Ekonomi: 100 items, newest 45.5h old, 100 with image; Spor: 83 items, newest 0.6h old, 83 with image; Dünya: 99 items, newest 0.4h old, 99 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 5/5 feeds ok; ~30.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 98%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "milliyet",
+    "name": "Milliyet",
+    "shortName": "Milliyet",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.milliyet.com.tr/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.milliyet.com.tr/rss/rssnew/sondakikarss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.milliyet.com.tr/rss/rssnew/dunyarss.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:50:59.000Z",
+      "notes": "Son dakika: 20 items, newest 0h old, 20 with image; Dünya: 50 items, newest 0h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 2/2 feeds ok; ~35.7 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "sabah",
+    "name": "Sabah",
+    "shortName": "Sabah",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.sabah.com.tr/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana sayfa",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/gundem.xml",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Gündem",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/ekonomi.xml",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/spor.xml",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/dunya.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/magazin.xml",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Magazin",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sabah.com.tr/rss/saglik.xml",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T19:41:24.000Z",
+      "notes": "Ana sayfa: 10 items, newest 0.7h old, 10 with image; Gündem: 10 items, newest 4.4h old, 10 with image; Ekonomi: 10 items, newest 1.5h old, 10 with image; Spor: 10 items, newest 0.2h old, 10 with image; Dünya: 10 items, newest 0.7h old, 10 with image; Magazin: 10 items, newest 20.6h old, 10 with image; Sağlık: 10 items, newest 21.5h old, 10 with image. UTF-8 decoded cleanly (no mojibake). Feeds carry only 10 items each. [check 2026-12-05] 7/7 feeds ok; ~493.8 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "haberturk",
+    "name": "Habertürk",
+    "shortName": "Habertürk",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.haberturk.com/",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.haberturk.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 60,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/gundem.xml",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Gündem",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/ekonomi.xml",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/spor.xml",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/teknoloji.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Teknoloji",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/dunya.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/magazin.xml",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Magazin",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.haberturk.com/rss/saglik.xml",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:45:24.000Z",
+      "notes": "Ana akış: 100 items, newest 0.2h old, 100 with image; Gündem: 30 items, newest 0.2h old, 30 with image; Ekonomi: 30 items, newest 0.7h old, 30 with image; Spor: 30 items, newest 0.6h old, 30 with image; Teknoloji: 30 items, newest 5.3h old, 30 with image; Dünya: 30 items, newest 1h old, 30 with image; Magazin: 30 items, newest 0.7h old, 30 with image; Sağlık: 30 items, newest 0.3h old, 30 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 8/8 feeds ok; ~259.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "sozcu",
+    "name": "Sözcü",
+    "shortName": "Sözcü",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.sozcu.com.tr/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.sozcu.com.tr/feeds-son-dakika",
+        "type": "rss",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-gundem",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Gündem",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-ekonomi",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-spor",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-dunya",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-magazin",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Magazin",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:51:08.000Z",
+      "notes": "Son dakika: 17 items, newest 6.8h old, 17 with image; Gündem: 50 items, newest 0.2h old, 50 with image; Ekonomi: 50 items, newest 1.2h old, 50 with image; Spor: 50 items, newest 0.2h old, 50 with image; Dünya: 50 items, newest 0h old, 50 with image; Magazin: 50 items, newest 0.6h old, 50 with image. UTF-8 decoded cleanly (no mojibake). Opposition-leaning daily. Technology feed returned HTTP 503 during verification. [check 2026-12-05] 6/6 feeds ok; ~225 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cumhuriyet",
+    "name": "Cumhuriyet",
+    "shortName": "Cumhuriyet",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.cumhuriyet.com.tr/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.cumhuriyet.com.tr/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 60,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:39:00.000Z",
+      "notes": "Ana akış: 100 items, newest 0.1h old, 100 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~277.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "bianet",
+    "name": "bianet",
+    "shortName": "bianet",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://bianet.org/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://bianet.org/rss/bianet",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://bianet.org/rss/biamag",
+        "type": "rss",
+        "category": "yasam",
+        "label": "BİA Mag",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T15:05:00.000Z",
+      "notes": "Ana akış: 50 items, newest 0.7h old, 50 with image; BİA Mag: 50 items, newest 16h old, 50 with image. UTF-8 decoded cleanly (no mojibake). Independent media-monitoring/human-rights news portal. [check 2026-12-05] 2/2 feeds ok; ~23.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "birgun",
+    "name": "BirGün",
+    "shortName": "BirGün",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.birgun.net/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.birgun.net/rss/home",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 60,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 185,
+      "newestItemAt": "2026-12-05T19:33:00.000Z",
+      "notes": "Ana akış: 171 items, newest 0.5h old, 167 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~172.4 items/day (sum over feeds, overlap possible); images 99%; excerpts 97%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "ntv",
+    "name": "NTV",
+    "shortName": "NTV",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.ntv.com.tr/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.ntv.com.tr/turkiye.rss",
+        "type": "atom",
+        "category": "gundem",
+        "label": "Türkiye",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.ntv.com.tr/son-dakika.rss",
+        "type": "atom",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.ntv.com.tr/dunya.rss",
+        "type": "atom",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.ntv.com.tr/teknoloji.rss",
+        "type": "atom",
+        "category": "teknoloji",
+        "label": "Teknoloji",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.ntv.com.tr/saglik.rss",
+        "type": "atom",
+        "category": "yasam",
+        "label": "Sağlık",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:49:53.000Z",
+      "notes": "Türkiye: 20 items, newest 0.5h old, 20 with image; Son dakika: 20 items, newest 0.5h old, 20 with image; Dünya: 20 items, newest 0.5h old, 20 with image; Teknoloji: 20 items, newest 3.1h old, 20 with image; Sağlık: 20 items, newest 52.7h old, 19 with image. UTF-8 decoded cleanly (no mojibake). Atom feeds. Ekonomi feed is stale (newest 741 h) and therefore not enabled. [check 2026-12-05] 5/5 feeds ok; ~46 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cnn-turk",
+    "name": "CNN Türk",
+    "shortName": "CNN Türk",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.cnnturk.com/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.cnnturk.com/feed/rss/all/news",
+        "type": "rss",
+        "category": null,
+        "label": "Tüm haberler",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 35,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.cnnturk.com/feed/rss/dunya/news",
+        "type": "rss",
+        "category": "dunya",
+        "label": "Dünya",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 35,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.cnnturk.com/feed/rss/ekonomi/news",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Ekonomi",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 35,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.cnnturk.com/feed/rss/spor/news",
+        "type": "rss",
+        "category": "spor",
+        "label": "Spor",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 35,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.cnnturk.com/feed/rss/magazin/news",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Magazin",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 35,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 35,
+      "newestItemAt": "2026-12-05T20:39:48.000Z",
+      "notes": "Tüm haberler: 35 items, newest -2.7h old, 35 with image; Dünya: 35 items, newest -2.3h old, 35 with image; Ekonomi: 35 items, newest -1.8h old, 35 with image; Spor: 35 items, newest -2.5h old, 35 with image; Magazin: 35 items, newest 1.9h old, 35 with image. UTF-8 decoded cleanly (no mojibake). TIMESTAMP QUIRK: pubDate is Istanbul local time mislabelled GMT (3 h in the future). The normalizer clamps future dates to fetch time; see docs/REQUESTS.md (dateOffsetMin). Bilim-Teknoloji feed is empty. [check 2026-12-05] 5/5 feeds ok; ~274.4 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "star",
+    "name": "Star",
+    "shortName": "Star",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.star.com.tr/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.star.com.tr/rss/rss.asp",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T19:55:00.000Z",
+      "notes": "Ana akış: 10 items, newest 0h old, 10 with image. UTF-8 decoded cleanly (no mojibake). Feed carries only 10 items. [check 2026-12-05] 1/1 feeds ok; ~196.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "vatan",
+    "name": "Vatan",
+    "shortName": "Vatan",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.gazetevatan.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.gazetevatan.com/rss/gundem.xml",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Gündem",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T18:55:12.000Z",
+      "notes": "Gündem: 50 items, newest 0.3h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~44.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 96%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "evrensel",
+    "name": "Evrensel",
+    "shortName": "Evrensel",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.evrensel.net/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.evrensel.net/rss/haber.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 60,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": 5,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": false,
+        "aiInput": true,
+        "search": true
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:33:00.000Z",
+      "notes": "Ana akış: 100 items, newest 0.3h old, 100 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~155.8 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "independent-turkce",
+    "name": "Independent Türkçe",
+    "shortName": "Independent Türkçe",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.indyturk.com/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.indyturk.com/rss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": 10,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T19:31:38.000Z",
+      "notes": "Ana akış: 10 items, newest 0.1h old, 10 with image. UTF-8 decoded cleanly (no mojibake). Turkish edition of The Independent (Saudi-owned licensee). Feed holds 10 items. [check 2026-12-05] 1/1 feeds ok; ~47.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "halk-tv",
+    "name": "Halk TV",
+    "shortName": "Halk TV",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://halktv.com.tr/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://halktv.com.tr/export/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": false,
+        "aiInput": null,
+        "search": true
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:28:43.000Z",
+      "notes": "Ana akış: 50 items, newest 4.7h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~143.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "haberler-com",
+    "name": "Haberler.com",
+    "shortName": "Haberler.com",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.haberler.com/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://rss.haberler.com/rssnew.aspx",
+        "type": "rss",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 60,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 250,
+      "newestItemAt": "2026-12-05T19:52:38.000Z",
+      "notes": "Son dakika: 250 items, newest 0.1h old, 207 with image. UTF-8 decoded cleanly (no mojibake). News aggregator/portal (republishes agency copy). Large feed (250 items); capped. [check 2026-12-05] 1/1 feeds ok; ~1206.7 items/day (sum over feeds, overlap possible); images 75%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "mynet",
+    "name": "Mynet Haber",
+    "shortName": "Mynet",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.mynet.com/haber",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.mynet.com/rss/haber/sondakika.rss",
+        "type": "rss",
+        "category": null,
+        "label": "Son dakika",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:37:12.000Z",
+      "notes": "Son dakika: 50 items, newest 0.8h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~21.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "ensonhaber",
+    "name": "Ensonhaber",
+    "shortName": "Ensonhaber",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.ensonhaber.com/",
+    "enabled": true,
+    "weight": 0.45,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.ensonhaber.com/rss/ensonhaber.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:52:51.000Z",
+      "notes": "Ana akış: 50 items, newest 0h old, 50 with image. UTF-8 decoded cleanly (no mojibake). Tabloid-leaning headline style; weight reduced. [check 2026-12-05] 1/1 feeds ok; ~220.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "diken",
+    "name": "Diken",
+    "shortName": "Diken",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.diken.com.tr/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.diken.com.tr/feed/",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T19:26:35.000Z",
+      "notes": "Ana akış: 30 items, newest 0.2h old, 0 with image. UTF-8 decoded cleanly (no mojibake). Feed carries no images (inFeed=false). [check 2026-12-05] 1/1 feeds ok; ~60 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "karar",
+    "name": "Karar",
+    "shortName": "Karar",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.karar.com/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.karar.com/service/rss.php",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 40,
+      "newestItemAt": "2026-12-05T19:43:00.000Z",
+      "notes": "Ana akış: 40 items, newest 0.2h old, 40 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~164.8 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "aksam",
+    "name": "Akşam",
+    "shortName": "Akşam",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.aksam.com.tr/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.aksam.com.tr/rss/rss.asp",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:54:00.000Z",
+      "notes": "Ana akış: 20 items, newest 0h old, 20 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~240 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "takvim",
+    "name": "Takvim",
+    "shortName": "Takvim",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "newspaper",
+    "homepage": "https://www.takvim.com.tr/",
+    "enabled": true,
+    "weight": 0.45,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.takvim.com.tr/rss/anasayfa.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 50,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:52:17.000Z",
+      "notes": "Ana akış: 100 items, newest 0.2h old, 100 with image. UTF-8 decoded cleanly (no mojibake). Tabloid; weight reduced. [check 2026-12-05] 1/1 feeds ok; ~52.4 items/day (sum over feeds, overlap possible); images 99%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "internethaber",
+    "name": "İnternet Haber",
+    "shortName": "İnternet Haber",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.internethaber.com/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.internethaber.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): generic copyright notice (reproduction needs permission); no explicit ban on aggregation/automated access found. snippet+link, AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:25:00.000Z",
+      "notes": "Ana akış: 50 items, newest 0.3h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~91 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "a-haber",
+    "name": "A Haber",
+    "shortName": "A Haber",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "tv",
+    "homepage": "https://www.ahaber.com.tr/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.ahaber.com.tr/rss/anasayfa.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 50,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 100,
+      "newestItemAt": "2026-12-05T19:43:39.000Z",
+      "notes": "Ana akış: 100 items, newest 0.6h old, 100 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~67 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "gzt",
+    "name": "GZT",
+    "shortName": "GZT",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://www.gzt.com/",
+    "enabled": true,
+    "weight": 0.45,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.gzt.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): copyright notice forbids reproduction without permission even with attribution; no ban on linking or automated feed reading found. Kept at snippet+link (<=300 chars + link), AI off. Written permission recommended.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 60,
+      "newestItemAt": "2026-12-05T19:53:05.000Z",
+      "notes": "Ana akış: 60 items, newest 0h old, 60 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~260.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "aa-en",
+    "name": "Anadolu Agency (English)",
+    "shortName": "AA English",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "en",
+    "kind": "agency",
+    "homepage": "https://www.aa.com.tr/en",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.aa.com.tr/en/rss/default?cat=turkiye",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Türkiye",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.aa.com.tr/en/rss/default?cat=world",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T19:28:42.000Z",
+      "notes": "Türkiye: 30 items, newest 1.3h old, 30 with image; World: 30 items, newest 0.4h old, 30 with image. UTF-8 decoded cleanly (no mojibake). English edition of AA; region tr, lang en. [check 2026-12-05] 2/2 feeds ok; ~36 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "daily-sabah",
+    "name": "Daily Sabah",
+    "shortName": "Daily Sabah",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.dailysabah.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://www.dailysabah.com/rssfeed/turkey",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Türkiye",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.dailysabah.com/rssfeed/business",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Business",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 44,
+      "newestItemAt": "2026-12-05T15:43:00.000Z",
+      "notes": "Türkiye: 44 items, newest 0.6h old, 44 with image; Business: 35 items, newest 17.8h old, 35 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 2/2 feeds ok; ~46.6 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "bianet-en",
+    "name": "bianet English",
+    "shortName": "bianet EN",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "en",
+    "kind": "portal",
+    "homepage": "https://bianet.org/english",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://bianet.org/rss/english",
+        "type": "rss",
+        "category": null,
+        "label": "English",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-04T14:33:00.000Z",
+      "notes": "English: 50 items, newest 8h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~3.3 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "t24",
+    "name": "T24",
+    "shortName": "T24",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://t24.com.tr/",
+    "enabled": false,
+    "weight": 0.7,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://t24.com.tr/rss",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": false
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": false,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": true,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: NOT usable (Cloudflare bot challenge on robots.txt/feed host (HTTP DEPTH_ZERO cert + 'Just a moment'): not bypassed.); no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). DISABLED: Cloudflare bot challenge on robots.txt/feed host (HTTP DEPTH_ZERO cert + 'Just a moment'): not bypassed.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": null,
+      "items": 0,
+      "newestItemAt": null,
+      "notes": "Ana akış: 0 items, newest undefinedh old, 0 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 0/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 0%; excerpts 0%; errors: timeout: request timed out"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "medyascope",
+    "name": "Medyascope",
+    "shortName": "Medyascope",
+    "region": "tr",
+    "country": "Türkiye",
+    "lang": "tr",
+    "kind": "portal",
+    "homepage": "https://medyascope.tv/",
+    "enabled": false,
+    "weight": 0.65,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://medyascope.tv/feed/",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 12,
+        "maxAgeDays": 14,
+        "enabled": false
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": true,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: NOT usable (Cloudflare 'Just a moment' challenge on robots.txt; feed answers but robots cannot be reviewed. Not bypassed.); no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). DISABLED: Cloudflare 'Just a moment' challenge on robots.txt; feed answers but robots cannot be reviewed. Not bypassed.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 12,
+      "newestItemAt": "2026-12-05T17:04:15.000Z",
+      "notes": "Ana akış: 12 items, newest 1.4h old, 2 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~29.1 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

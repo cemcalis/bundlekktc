@@ -1,0 +1,53 @@
+/* Hero3D: a Blender still is the first (and, for many people, only) picture; the live canvas fades in over it.
+   Only the poster for the active theme is ever downloaded (CSS background-image), WebP with alpha, 1x and 2x via image-set. */
+.v3d {
+  --v3d-size: 22rem;
+  position: relative;
+  inline-size: var(--v3d-size);
+  max-inline-size: 100%;
+  aspect-ratio: 1;
+  contain: layout paint;
+  pointer-events: none;
+}
+.v3d-poster,
+.v3d-canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.v3d-poster {
+  background:
+    center / contain no-repeat image-set(url("/3d/hero-light-360.webp") 1x, url("/3d/hero-light-720.webp") 2x);
+  transition: opacity var(--ada-dur-slow, 360ms) var(--ada-ease-standard, ease);
+}
+.v3d-canvas {
+  opacity: 0;
+  transition: opacity var(--ada-dur-slow, 360ms) var(--ada-ease-standard, ease);
+}
+.v3d[data-live="1"] .v3d-canvas {
+  opacity: 1;
+}
+.v3d[data-live="1"] .v3d-poster {
+  opacity: 0;
+}
+
+:root[data-theme="dark"] .v3d-poster,
+:root.dark .v3d-poster {
+  background-image: image-set(url("/3d/hero-dark-360.webp") 1x, url("/3d/hero-dark-720.webp") 2x);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not(.light) .v3d-poster {
+    background-image: image-set(url("/3d/hero-dark-360.webp") 1x, url("/3d/hero-dark-720.webp") 2x);
+  }
+}
+
+/* Kolay mod and every "less" preference: the still only, no canvas, no fade. */
+:root[data-easy="1"] .v3d-canvas {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce), (prefers-contrast: more) {
+  .v3d-canvas {
+    display: none;
+  }
+}

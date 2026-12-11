@@ -1,0 +1,2414 @@
+[
+  {
+    "id": "bbc-news",
+    "name": "BBC News",
+    "shortName": "BBC News",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.bbc.com/news",
+    "enabled": true,
+    "weight": 0.9,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://feeds.bbci.co.uk/news/rss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Top stories",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Technology",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Business",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Health",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Entertainment",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Science & Environment",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 57,
+      "newestItemAt": "2026-12-05T19:42:19.000Z",
+      "notes": "Top stories: 28 items, newest 0.2h old, 28 with image; World: 24 items, newest 0.2h old, 24 with image; Technology: 21 items, newest 1.4h old, 21 with image; Business: 53 items, newest 0.9h old, 53 with image; Health: 57 items, newest 3.3h old, 57 with image; Entertainment: 22 items, newest 0.5h old, 22 with image; Science & Environment: 42 items, newest 5.1h old, 42 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 7/7 feeds ok; ~35.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "bbc-sport",
+    "name": "BBC Sport",
+    "shortName": "BBC Sport",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.bbc.com/sport",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "spor",
+    "feeds": [
+      {
+        "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+        "type": "rss",
+        "category": "spor",
+        "label": "Sport",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 51,
+      "newestItemAt": "2026-12-05T20:29:50.000Z",
+      "notes": "Sport: 61 items, newest 0.4h old, 61 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~6.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "guardian",
+    "name": "The Guardian",
+    "shortName": "Guardian",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.theguardian.com/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.theguardian.com/world/rss",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 15,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.theguardian.com/uk/technology/rss",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Technology",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.theguardian.com/uk/business/rss",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Business",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.theguardian.com/football/rss",
+        "type": "rss",
+        "category": "spor",
+        "label": "Football",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.theguardian.com/science/rss",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Science",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://www.theguardian.com/uk/culture/rss",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Culture",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 67,
+      "newestItemAt": "2026-12-05T19:36:38.000Z",
+      "notes": "World: 45 items, newest 0.1h old, 45 with image; Technology: 32 items, newest 2.2h old, 32 with image; Business: 40 items, newest 2h old, 40 with image; Football: 60 items, newest 0.4h old, 60 with image; Science: 28 items, newest 19.3h old, 28 with image; Culture: 64 items, newest 1h old, 64 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 6/6 feeds ok; ~40.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "npr",
+    "name": "NPR",
+    "shortName": "NPR",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "radio",
+    "homepage": "https://www.npr.org/",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://feeds.npr.org/1001/rss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "News",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.npr.org/1004/rss.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.npr.org/1006/rss.xml",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Business",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      },
+      {
+        "url": "https://feeds.npr.org/1019/rss.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Technology",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T19:27:13.000Z",
+      "notes": "News: 10 items, newest 0.1h old, 10 with image; World: 10 items, newest 1.5h old, 10 with image; Business: 10 items, newest 27h old, 10 with image; Technology: 10 items, newest 0.4h old, 10 with image. UTF-8 decoded cleanly (no mojibake). Feed host feeds.npr.org has no robots.txt (404 = no restrictions). Feeds hold 10 items each. [check 2026-12-05] 4/4 feeds ok; ~33 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "dw-en",
+    "name": "DW News",
+    "shortName": "DW News",
+    "region": "world",
+    "country": "Almanya",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.dw.com/en",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://rss.dw.com/rdf/rss-en-all",
+        "type": "rss",
+        "category": "dunya",
+        "label": "All",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 300,
+      "newestItemAt": "2026-12-05T19:26:00.000Z",
+      "notes": "All: 145 items, newest 0.2h old, 0 with image. UTF-8 decoded cleanly (no mojibake). RDF feed (145 items), no images in feed; capped at newest 40. [check 2026-12-05] 1/1 feeds ok; ~18.3 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "euronews-en",
+    "name": "Euronews",
+    "shortName": "Euronews",
+    "region": "world",
+    "country": "Fransa",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.euronews.com/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.euronews.com/rss",
+        "type": "rss",
+        "category": null,
+        "label": "All",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      },
+      {
+        "url": "https://www.euronews.com/rss?level=theme&name=business",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Business",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T19:50:40.000Z",
+      "notes": "All: 50 items, newest 0.4h old, 0 with image; Business: 50 items, newest 18.4h old, 0 with image. UTF-8 decoded cleanly (no mojibake). No images in feed. [check 2026-12-05] 2/2 feeds ok; ~42.5 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "al-jazeera-en",
+    "name": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "world",
+    "country": "Katar",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.aljazeera.com/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "All",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 25,
+      "newestItemAt": "2026-12-05T19:24:53.000Z",
+      "notes": "All: 25 items, newest 0.4h old, 0 with image. UTF-8 decoded cleanly (no mojibake). No images in feed. [check 2026-12-05] 1/1 feeds ok; ~76.8 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "france24-en",
+    "name": "France 24 English",
+    "shortName": "France 24",
+    "region": "world",
+    "country": "Fransa",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.france24.com/en/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.france24.com/en/rss",
+        "type": "rss",
+        "category": "dunya",
+        "label": "All",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 24,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": true,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 24,
+      "newestItemAt": "2026-12-05T19:40:17.000Z",
+      "notes": "All: 24 items, newest 0.4h old, 24 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~71.9 items/day (sum over feeds, overlap possible); images 96%; excerpts 96%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "independent",
+    "name": "The Independent",
+    "shortName": "Independent",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.independent.co.uk/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.independent.co.uk/news/world/rss",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 52,
+      "newestItemAt": "2026-12-05T19:27:40.000Z",
+      "notes": "World: 40 items, newest 0.3h old, 40 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~48.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "sky-news",
+    "name": "Sky News",
+    "shortName": "Sky News",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://news.sky.com/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 9,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T11:32:00.000Z",
+      "notes": "World: 9 items, newest 3h old, 9 with image. UTF-8 decoded cleanly (no mojibake). Feed holds ~9 items. [check 2026-12-05] 1/1 feeds ok; ~6.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "abc-news-au",
+    "name": "ABC News (Australia)",
+    "shortName": "ABC News AU",
+    "region": "world",
+    "country": "Avustralya",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.abc.net.au/news",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+        "type": "rss",
+        "category": null,
+        "label": "Top stories",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "media:content",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 25,
+      "newestItemAt": "2026-12-05T19:38:53.000Z",
+      "notes": "Top stories: 25 items, newest 0.1h old, 0 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~38.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cbs-news",
+    "name": "CBS News",
+    "shortName": "CBS News",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.cbsnews.com/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "dunya",
+    "feeds": [
+      {
+        "url": "https://www.cbsnews.com/latest/rss/world",
+        "type": "rss",
+        "category": "dunya",
+        "label": "World",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T19:49:19.000Z",
+      "notes": "World: 30 items, newest 0.6h old, 30 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~4 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "politico-europe",
+    "name": "Politico Europe",
+    "shortName": "Politico EU",
+    "region": "world",
+    "country": "Belçika",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.politico.eu/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "siyaset",
+    "feeds": [
+      {
+        "url": "https://www.politico.eu/feed/",
+        "type": "rss",
+        "category": "siyaset",
+        "label": "All",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T17:21:05.000Z",
+      "notes": "All: 10 items, newest 2.3h old, 2 with image. UTF-8 decoded cleanly (no mojibake). Feed holds 10 items. [check 2026-12-05] 1/1 feeds ok; ~8.8 items/day (sum over feeds, overlap possible); images 10%; excerpts 90%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "bloomberg",
+    "name": "Bloomberg Markets",
+    "shortName": "Bloomberg",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "newspaper",
+    "homepage": "https://www.bloomberg.com/markets",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "ekonomi",
+    "feeds": [
+      {
+        "url": "https://www.bloomberg.com/feeds/markets/news.rss",
+        "type": "rss",
+        "category": "ekonomi",
+        "label": "Markets",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T16:26:55.000Z",
+      "notes": "Markets: 20 items, newest 1.1h old, 0 with image. UTF-8 decoded cleanly (no mojibake). Headline+link only; many articles are paywalled at the publisher. [check 2026-12-05] 1/1 feeds ok; ~31.8 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "espn",
+    "name": "ESPN",
+    "shortName": "ESPN",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.espn.com/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "spor",
+    "feeds": [
+      {
+        "url": "https://www.espn.com/espn/rss/news",
+        "type": "rss",
+        "category": "spor",
+        "label": "Top news",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 33,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 33,
+      "newestItemAt": "2026-12-05T19:40:38.000Z",
+      "notes": "Top news: 33 items, newest 0.1h old, 0 with image. UTF-8 decoded cleanly (no mojibake). No images in feed. [check 2026-12-05] 1/1 feeds ok; ~8.5 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "sky-sports",
+    "name": "Sky Sports",
+    "shortName": "Sky Sports",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "tv",
+    "homepage": "https://www.skysports.com/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "spor",
+    "feeds": [
+      {
+        "url": "https://www.skysports.com/rss/12040",
+        "type": "rss",
+        "category": "spor",
+        "label": "News",
+        "intervalMin": 20,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). The publisher's RSS terms are understood to limit feeds to personal/non-commercial use (not re-read on 2026-11-28): kept at headline+link only; owner should request written syndication permission before enabling excerpts or AI. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:30:00.000Z",
+      "notes": "News: 20 items, newest 0.8h old, 20 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~72 items/day (sum over feeds, overlap possible); images 100%; excerpts 85%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "the-verge",
+    "name": "The Verge",
+    "shortName": "The Verge",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.theverge.com/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.theverge.com/rss/index.xml",
+        "type": "atom",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T16:00:00.000Z",
+      "notes": "All: 10 items, newest 0h old, 10 with image. UTF-8 decoded cleanly (no mojibake). Atom feed with 10 entries. [check 2026-12-05] 1/1 feeds ok; ~10.5 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "techcrunch",
+    "name": "TechCrunch",
+    "shortName": "TechCrunch",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://techcrunch.com/",
+    "enabled": true,
+    "weight": 0.65,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://techcrunch.com/feed/",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T18:51:03.000Z",
+      "notes": "All: 20 items, newest 41h old, 0 with image. UTF-8 decoded cleanly (no mojibake). No images in feed. [check 2026-12-05] 1/1 feeds ok; ~10.6 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "wired",
+    "name": "WIRED",
+    "shortName": "WIRED",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.wired.com/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.wired.com/feed/rss",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 50,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T13:00:00.000Z",
+      "notes": "All: 50 items, newest 0.2h old, 49 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~19.3 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "engadget",
+    "name": "Engadget",
+    "shortName": "Engadget",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.engadget.com/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.engadget.com/rss.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:45:00.000Z",
+      "notes": "All: 20 items, newest 14.2h old, 20 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~114 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "cnet",
+    "name": "CNET",
+    "shortName": "CNET",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.cnet.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.cnet.com/rss/news/",
+        "type": "atom",
+        "category": "teknoloji",
+        "label": "News",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 25,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 25,
+      "newestItemAt": "2026-12-05T17:31:32.000Z",
+      "notes": "News: 25 items, newest 13.9h old, 25 with image. UTF-8 decoded cleanly (no mojibake). Atom feed. [check 2026-12-05] 1/1 feeds ok; ~2.7 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "techradar",
+    "name": "TechRadar",
+    "shortName": "TechRadar",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.techradar.com/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.techradar.com/feeds.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T17:05:00.000Z",
+      "notes": "All: 50 items, newest 0.1h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~45.1 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "gizmodo",
+    "name": "Gizmodo",
+    "shortName": "Gizmodo",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://gizmodo.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://gizmodo.com/feed",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": true,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T19:50:09.000Z",
+      "notes": "All: 20 items, newest 16.9h old, 20 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~19.6 items/day (sum over feeds, overlap possible); images 100%; excerpts 95%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "mit-technology-review",
+    "name": "MIT Technology Review",
+    "shortName": "MIT Tech Review",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.technologyreview.com/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.technologyreview.com/feed/",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-04T13:10:00.000Z",
+      "notes": "All: 10 items, newest 24h old, 5 with image. UTF-8 decoded cleanly (no mojibake). Feed holds 10 items. [check 2026-12-05] 1/1 feeds ok; ~3.1 items/day (sum over feeds, overlap possible); images 70%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "nature",
+    "name": "Nature",
+    "shortName": "Nature",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.nature.com/",
+    "enabled": true,
+    "weight": 0.8,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.nature.com/nature.rss",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Latest",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": true,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 150,
+      "newestItemAt": "2026-12-04T22:00:00.000Z",
+      "notes": "Latest: 75 items, newest 37h old, 0 with image. UTF-8 decoded cleanly (no mojibake). RDF feed; no images. [check 2026-12-05] 1/1 feeds ok; ~37.3 items/day (sum over feeds, overlap possible); images 0%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "nasa",
+    "name": "NASA",
+    "shortName": "NASA",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "official",
+    "homepage": "https://www.nasa.gov/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.nasa.gov/feed/",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "News",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-05T05:05:00.000Z",
+      "notes": "News: 10 items, newest 7.9h old, 10 with image. UTF-8 decoded cleanly (no mojibake). US government feed; public domain content. 10 items. [check 2026-12-05] 1/1 feeds ok; ~6.2 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "sciencedaily",
+    "name": "ScienceDaily",
+    "shortName": "ScienceDaily",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "portal",
+    "homepage": "https://www.sciencedaily.com/",
+    "enabled": true,
+    "weight": 0.55,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.sciencedaily.com/rss/all.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 30,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image",
+      "proxy": false,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 60,
+      "newestItemAt": "2026-12-05T17:50:11.000Z",
+      "notes": "All: 60 items, newest 27h old, 0 with image. UTF-8 decoded cleanly (no mojibake). Press-release digest; no images. [check 2026-12-05] 1/1 feeds ok; ~9 items/day (sum over feeds, overlap possible); images 0%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "phys-org",
+    "name": "Phys.org",
+    "shortName": "Phys.org",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "portal",
+    "homepage": "https://phys.org/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://phys.org/rss-feed/",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 30,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] Automated keyword scan of 2 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 30,
+      "newestItemAt": "2026-12-05T19:00:04.000Z",
+      "notes": "All: 30 items, newest 0.4h old, 30 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~31.6 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "space-com",
+    "name": "Space.com",
+    "shortName": "Space.com",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.space.com/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.space.com/feeds.xml",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 40,
+        "maxAgeDays": 14,
+        "enabled": true
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "enclosure",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: feed paths not disallowed for * or AdaBot; no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 50,
+      "newestItemAt": "2026-12-05T15:50:33.000Z",
+      "notes": "All: 50 items, newest 0.6h old, 50 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~9.9 items/day (sum over feeds, overlap possible); images 100%; excerpts 98%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "ars-technica",
+    "name": "Ars Technica",
+    "shortName": "Ars Technica",
+    "region": "world",
+    "country": "ABD",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://arstechnica.com/",
+    "enabled": false,
+    "weight": 0.75,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "All",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 20,
+        "maxAgeDays": 14,
+        "enabled": false
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:content",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": true,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": false,
+      "tosReviewedAt": null,
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": true,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: NOT usable (Bot-challenge ('Human Verification', HTTP 405) on robots.txt: cannot be reviewed; not bypassed.); no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). DISABLED: Bot-challenge ('Human Verification', HTTP 405) on robots.txt: cannot be reviewed; not bypassed.",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-05T12:00:40.000Z",
+      "notes": "All: 20 items, newest 1h old, 20 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~11.4 items/day (sum over feeds, overlap possible); images 100%; excerpts 95%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "new-scientist",
+    "name": "New Scientist",
+    "shortName": "New Scientist",
+    "region": "world",
+    "country": "Birleşik Krallık",
+    "lang": "en",
+    "kind": "magazine",
+    "homepage": "https://www.newscientist.com/",
+    "enabled": false,
+    "weight": 0.7,
+    "defaultCategory": "teknoloji",
+    "feeds": [
+      {
+        "url": "https://www.newscientist.com/feed/home/",
+        "type": "rss",
+        "category": "teknoloji",
+        "label": "Home",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null,
+        "maxItems": 10,
+        "maxAgeDays": 14,
+        "enabled": false
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "media:thumbnail",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "reuse": "link-only",
+      "aiProcessing": "none",
+      "socialImages": false,
+      "robotsAllowsFeeds": false,
+      "robotsCheckedAt": "2026-12-05",
+      "tosReviewed": true,
+      "tosReviewedAt": "2026-12-05",
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "botChallenged": false,
+      "fullTextLicenseRef": null,
+      "notes": "robots.txt checked 2026-11-28 with the AdaBot UA: NOT usable (robots.txt Disallow: /feed/ : feed forbidden to automated clients. Kept disabled.); no noai/noimageai/tdm-reservation meta on the homepage; terms of use NOT reviewed (tosReviewed=false). DISABLED: robots.txt Disallow: /feed/ : feed forbidden to automated clients. Kept disabled. [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): terms explicitly restrict automated collection / AI use of content -> link-only (headline + link, no excerpt, AI off) until written permission; only the publisher's public feed is read (docs/SOURCES.md owner decisions).",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      }
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-04T16:24:31.000Z",
+      "notes": "Home: 10 items, newest 4h old, 10 with image. UTF-8 decoded cleanly (no mojibake). [check 2026-12-05] 1/1 feeds ok; ~33.7 items/day (sum over feeds, overlap possible); images 100%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

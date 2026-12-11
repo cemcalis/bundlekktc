@@ -1,0 +1,12 @@
+# releases progress (three-releases-engineer)
+- [x] app.config.ts: per-store ids/version/buildNumber/versionCode, `.preview`/`.dev` suffix, android permission allow-list + blocked; fixed `extra.apiUrl: null` -> `{}` launch crash
+- [x] eas.json: android-/ios- preview+production + submit profiles
+- [x] scripts/release-{lib,android,ios,web}.mjs; root scripts release:web|android|ios|check
+- [x] .github/workflows/release-{android,ios,web}.yml (YAML parsed, never run on GitHub)
+- [x] store/privacy-ios.json, data-safety-android.json
+- [x] docs/RELEASE-{WEB,ANDROID,IOS}.md
+- [x] Android: local gradle APK+AAB built (debug-signed), installed + launched on ada_pixel, onboarding + feed screenshots, emulator killed (shots: scratchpad/releases/launch{2,3}.png)
+- [x] ios: config checks + expo export ios (hbc) pass; Xcode absent so no ipa
+- [x] expo export web ok; typecheck mobile ok; biome ok; deploy lint 37 ok
+- [ ] release:web end-to-end: blocked by missing apps/api/data/games/{answers,valid}.json (games owner), see REQUESTS.md
+- [ ] expo-doctor not run (not installed, no dependency; REQUESTS.md)

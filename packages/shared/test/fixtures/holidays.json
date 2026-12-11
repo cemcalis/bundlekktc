@@ -1,0 +1,16 @@
+{
+  "year": 2026,
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "items": [
+    {
+      "date": "2026-04-23",
+      "endDate": null,
+      "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+      "nameEn": "National Sovereignty and Children's Day",
+      "kind": "national"
+    }
+  ]
+}

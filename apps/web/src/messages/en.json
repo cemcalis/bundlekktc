@@ -1,0 +1,875 @@
+{
+  "Home": {
+    "title": "North Cyprus news, in one place",
+    "lead": "A news feed gathered from local sources, with AI-assisted summaries.",
+    "switchLanguage": "Türkçe",
+    "district": {
+      "title": "Which district are you in?",
+      "text": "Used for the weather and the pharmacy on duty. You can change it any time.",
+      "skip": "Not now"
+    }
+  },
+  "Meta": {
+    "description": "An AI-assisted news app that gathers North Cyprus news from local sources."
+  },
+  "Shell": {
+    "skip": "Skip to content",
+    "homeLink": "{brand} home",
+    "header": {
+      "label": "Site header"
+    },
+    "search": {
+      "label": "Search",
+      "placeholder": "Search the news",
+      "submit": "Run search"
+    },
+    "nav": {
+      "label": "Categories",
+      "guide": "Guide",
+      "kisa": "Brief",
+      "digest": "Digest",
+      "store": "Store",
+      "games": "Games",
+      "more": "Explore",
+      "home": "Home",
+      "myAda": "My Ada"
+    },
+    "region": {
+      "label": "Region",
+      "kktc": "Cyprus",
+      "tr": "Türkiye",
+      "world": "World",
+      "global": "Global edition"
+    },
+    "theme": {
+      "label": "Appearance",
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark",
+      "auto": "Auto",
+      "current": "Appearance: {mode}"
+    },
+    "language": {
+      "label": "Language",
+      "partial": "AI-translated",
+      "current": "Language: {language}"
+    },
+    "footer": {
+      "label": "Site footer",
+      "categories": "Categories",
+      "legal": "Legal",
+      "follow": "Follow us",
+      "aiNote": "Summaries are prepared with AI. News content belongs to its publishers; every page links to the original story.",
+      "copyright": "© {year} {brand}. All rights reserved.",
+      "links": {
+        "privacy": "Privacy",
+        "terms": "Terms of use",
+        "imprint": "Imprint",
+        "cookies": "Cookie policy",
+        "kvkk": "KVKK notice",
+        "takedown": "Content removal and copyright",
+        "publisher": "Publisher request",
+        "corrections": "Corrections",
+        "bot": "AdaBot",
+        "about": "About us",
+        "contact": "Contact",
+        "advertise": "Advertise and publishers"
+      },
+      "me": "For you",
+      "meLinks": {
+        "guide": "Guide",
+        "digest": "Daily Digest",
+        "kisa": "Short",
+        "store": "Content store",
+        "games": "Games",
+        "myAda": "My Ada",
+        "ask": "Ask the news",
+        "saved": "Saved",
+        "following": "Following",
+        "settings": "Settings",
+        "interests": "My interests",
+        "reader": "Reader mode"
+      }
+    },
+    "election": {
+      "label": "Election period"
+    },
+    "appBanner": {
+      "title": "{brand} in your pocket",
+      "text": "Faster reading, notifications and offline mode.",
+      "cta": "Get the app",
+      "dismiss": "Dismiss",
+      "scan": "Scan with your phone to get the app."
+    },
+    "widgets": {
+      "label": "Live indicators",
+      "more": "Guide",
+      "city": "City"
+    },
+    "tabbar": {
+      "label": "Main navigation",
+      "news": "News",
+      "guide": "Guide",
+      "listen": "Listen",
+      "search": "Search",
+      "me": "Me"
+    }
+  },
+  "Ui": {
+    "close": "Close",
+    "back": "Back",
+    "loading": "Loading",
+    "more": "More",
+    "less": "Less",
+    "empty": {
+      "title": "Nothing here yet",
+      "text": "Check back in a moment; new stories will appear here."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "text": "The page could not be loaded. Try again in a few seconds."
+    },
+    "apiDown": {
+      "title": "The news is unreachable right now",
+      "text": "We could not reach the server. This may be temporary; try again."
+    },
+    "offline": {
+      "title": "You are offline",
+      "text": "The page refreshes by itself when the connection returns."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "text": "The story you are looking for may have moved or been removed.",
+      "home": "Back to the homepage"
+    },
+    "gone": {
+      "title": "This content was removed",
+      "text": "This page was taken down at the request of the publisher or rights holder."
+    },
+    "pagination": {
+      "label": "Pagination",
+      "prev": "Previous page",
+      "next": "Next page",
+      "page": "Page {n}",
+      "current": "Page {n}, current page",
+      "more": "More stories",
+      "endOfFeed": "That's all for today",
+      "older": "Older stories"
+    },
+    "breadcrumbs": {
+      "label": "Breadcrumb"
+    },
+    "card": {
+      "aria": "{title}. {source}, {time}. {sources}",
+      "breaking": "Breaking",
+      "sponsored": "Sponsored",
+      "sponsoredBy": "Sponsored · {advertiser}",
+      "bookmark": "Save story",
+      "unbookmark": "Remove from saved",
+      "rank": "Number {n}",
+      "updated": "Updated"
+    },
+    "headline": {
+      "toggleLabel": "Headline type",
+      "aiNote": "The neutral headline was written by AI"
+    },
+    "ai": {
+      "explainerTitle": "What is an AI summary?",
+      "explainerOpen": "Open the AI explanation"
+    },
+    "evidence": {
+      "show": "Evidence: {source}",
+      "hide": "Hide evidence",
+      "multiple": "Evidence: {count} sources",
+      "none": "No evidence found"
+    },
+    "coverage": {
+      "neutral": "Neutral",
+      "publisher": "Publisher headlines",
+      "first": "First report",
+      "showAll": "Show all",
+      "showLess": "Show less"
+    },
+    "timeline": {
+      "more": "Show more",
+      "less": "Show less",
+      "updatedAt": "Updated {time}"
+    },
+    "image": {
+      "credit": "Image: {source}",
+      "decorative": "Image failed to load"
+    },
+    "share": {
+      "title": "Share",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram Story",
+      "facebook": "Facebook",
+      "copy": "Copy link",
+      "saveCard": "Save card",
+      "copied": "Link copied",
+      "preview": "Share card preview"
+    },
+    "widget": {
+      "lastChecked": "Last checked {time}",
+      "stale": "Outdated data",
+      "source": "Source: {source}",
+      "loading": "Loading data"
+    },
+    "toast": {
+      "dismiss": "Dismiss notification",
+      "undo": "Undo"
+    },
+    "summarySheet": {
+      "title": "{count, plural, one {Based on # source} other {Based on # sources}}"
+    }
+  },
+  "Pages": {
+    "home": {
+      "breaking": "Breaking story",
+      "topics": "Topics in the news",
+      "aside": "Sidebar",
+      "weather": "Weather",
+      "prayer": "Prayer times",
+      "minMax": "Low {min}°, high {max}°",
+      "nextPrayer": "Next: {name} at {time}"
+    },
+    "prayer": {
+      "imsak": "Imsak",
+      "gunes": "Sunrise",
+      "ogle": "Dhuhr",
+      "ikindi": "Asr",
+      "aksam": "Maghrib",
+      "yatsi": "Isha"
+    },
+    "hub": {
+      "pageOf": "Page {n}",
+      "emptyTitle": "No stories here yet",
+      "emptyText": "New stories will show up here. Meanwhile, have a look at the home page.",
+      "category": "Category",
+      "topic": "Topic",
+      "district": "District",
+      "source": "Source",
+      "archive": "News archive",
+      "related": "Related topics and categories",
+      "visitSite": "Visit {domain}",
+      "days": "Day navigation",
+      "prevDay": "Previous day",
+      "nextDay": "Next day"
+    },
+    "article": {
+      "imageCredit": "Image: {credit}",
+      "thin": "There is not enough information for this story.",
+      "bodyLabel": "Story text",
+      "keyPoints": "Key points",
+      "report": "Something wrong? Report it",
+      "rights": "The summary on this page was written by AI, based only on the headline and excerpt published by {source}. All rights to the story belong to its publisher.",
+      "aside": "Sidebar",
+      "explore": "Explore more",
+      "related": "Related stories",
+      "ctaLabel": "Continue reading",
+      "ctaTitle": "Read the full story on {source}"
+    },
+    "story": {
+      "imageCredit": "Image: {credit}",
+      "thin": "There is not enough information for this story.",
+      "synthesis": "The story in detail",
+      "sourcesAndComparison": "Sources and comparison",
+      "sourceLinks": "Source links ({count})",
+      "adaPage": "Story page",
+      "report": "Something wrong? Report it",
+      "rights": "Texts on this page were written by AI based on headlines and excerpts published by the sources; every claim is attributed. All rights to the stories belong to their publishers.",
+      "aside": "Sidebar",
+      "explore": "Explore more",
+      "related": "Related stories",
+      "bar": {
+        "label": "Story actions",
+        "listen": "Listen",
+        "stop": "Stop",
+        "whatsapp": "WhatsApp",
+        "whatsappLong": "Send on WhatsApp",
+        "save": "Save",
+        "saved": "Saved",
+        "savedToast": "Saved",
+        "unsavedToast": "Removed from saved",
+        "textSize": "Text",
+        "size": {
+          "m": "Text size: normal",
+          "l": "Text size: large",
+          "xl": "Text size: extra large"
+        }
+      },
+      "contentTag": "Turkish",
+      "contentNote": "Story text is in Turkish. An AI translation is not available in this language yet, summaries are based on the publishers' Turkish reports."
+    },
+    "search": {
+      "title": "Search the news",
+      "description": "Search North Cyprus news, sources and topics.",
+      "resultsFor": "Results for “{q}”",
+      "clear": "Clear search",
+      "suggestions": "Search suggestions",
+      "kind": {
+        "query": "Search",
+        "source": "Source",
+        "topic": "Topic",
+        "district": "District",
+        "story": "Story",
+        "author": "Author"
+      },
+      "types": "Result type",
+      "filters": "Category filter",
+      "allCategories": "All categories",
+      "tab": {
+        "all": "All",
+        "stories": "Stories",
+        "sources": "Sources",
+        "topics": "Topics",
+        "authors": "Authors"
+      },
+      "articles": "Source articles",
+      "failedTitle": "Search is unavailable right now",
+      "failedText": "Try again in a few seconds.",
+      "noResultsHelp": "Check the spelling or try a shorter, more general phrase.",
+      "popularTopics": "Popular topics"
+    }
+  },
+  "Rest": {
+    "rehber": {
+      "title": "Guide",
+      "hubTitle": "Guide: everyday services in Northern Cyprus",
+      "lead": "Weather, exchange rates and gold, prayer times, duty pharmacies, public holidays and emergency numbers: in one place, updated every day.",
+      "hubMeta": "Today's weather, exchange and gold rates, prayer times, duty pharmacies, public holidays and emergency numbers for Northern Cyprus, with sources and last update time.",
+      "updated": "Updated {time}",
+      "verified": "Verified {time}",
+      "source": "Source",
+      "today": "Today",
+      "districtPick": "Choose a district",
+      "districts": "Districts",
+      "otherDistricts": "Other districts",
+      "relatedTitle": "More guides",
+      "faq": "FAQ",
+      "openGuide": "Open guide",
+      "staleNote": "The source is not responding; showing the last known data.",
+      "noData": "This information is unavailable right now. Please try again shortly.",
+      "externalLink": "External link: opens in a new tab",
+      "askTitle": "Ask the news",
+      "askText": "Ask about today's news; answers are built only from sourced stories.",
+      "digestTitle": "Daily Digest",
+      "digestText": "Read or listen to the morning and evening briefing.",
+      "cards": {
+        "weather": "Weather",
+        "fx": "Exchange and gold",
+        "prayer": "Prayer times",
+        "pharmacies": "Duty pharmacy",
+        "holidays": "Public holidays",
+        "emergency": "Emergency numbers",
+        "outages": "Outages, flights, ferries"
+      },
+      "weather": {
+        "title": "{district} weather",
+        "h1": "{district} weather",
+        "metaTitle": "{district} weather today",
+        "metaDesc": "Today's weather for {district}: current temperature, hourly forecast and 10-day outlook. {summary}",
+        "summary": "On {date} in {district} it is {condition}, {temp}°C. Today's low is {min}°C, high {max}°C.",
+        "feels": "Feels like",
+        "humidity": "Humidity",
+        "wind": "Wind",
+        "hourly": "Hourly forecast",
+        "daily": "10-day forecast",
+        "min": "Low",
+        "max": "High",
+        "precip": "Chance of rain",
+        "kph": "km/h",
+        "now": "Now",
+        "intro": "Current conditions and the outlook for the coming days. Data comes from an international weather service and is approximate; follow the Meteorology Department for official warnings."
+      },
+      "fx": {
+        "h1": "Exchange and gold rates",
+        "metaTitle": "Exchange and gold rates today: USD, EUR, GBP, gram gold",
+        "metaDesc": "Exchange rates and gold prices for {date}. {summary}",
+        "summary": "USD {usd}, EUR {eur}, GBP {gbp}; gram gold {gold}.",
+        "currency": "Currency",
+        "buy": "Buy",
+        "sell": "Sell",
+        "mid": "Mid rate",
+        "change": "Change",
+        "gold": "Gold",
+        "goldGram": "Gram gold",
+        "goldCeyrek": "Quarter coin",
+        "goldYarim": "Half coin",
+        "goldTam": "Full coin",
+        "goldOns": "Gold ounce (USD)",
+        "indicative": "Gold prices are indicative; jeweller prices may differ.",
+        "intro": "Today's rates in Turkish lira. This page is not investment advice."
+      },
+      "prayer": {
+        "h1": "{district} prayer times",
+        "metaTitle": "{district} prayer times today",
+        "metaDesc": "{date} prayer times for {district}: fajr {imsak}, dhuhr {ogle}, maghrib {aksam}. With next prayer and method.",
+        "summary": "On {date} in {district}: imsak {imsak}, sunrise {gunes}, dhuhr {ogle}, asr {ikindi}, maghrib {aksam}, isha {yatsi}.",
+        "next": "Next prayer: {name}, {time}",
+        "method": "Calculation method: {method}",
+        "intro": "Times are shown in local time and can differ by a few minutes from the official table.",
+        "faq1q": "Is imsak the same as the dawn call?",
+        "faq1a": "Imsak marks the start of the dawn prayer time, when the morning call is made.",
+        "faq2q": "Do times differ between districts?",
+        "faq2a": "Yes, they can differ by a few minutes across the island, so choose your district."
+      },
+      "pharmacies": {
+        "h1": "{district} duty pharmacies",
+        "metaTitle": "{district} duty pharmacy today ({date})",
+        "metaDesc": "Duty pharmacies in {district} for {date}: address, phone and duty hours. {summary}",
+        "summary": "Today {count} duty pharmacies are listed for {district}.",
+        "summaryNone": "No duty pharmacy list could be retrieved for {district} today.",
+        "hours": "Duty hours",
+        "call": "Call",
+        "map": "Open in maps",
+        "intro": "The list follows the duty schedule published by the Cyprus Turkish Pharmacists' Association. Please confirm by phone before you go.",
+        "faq1q": "What hours are duty pharmacies open?",
+        "faq1a": "Duty hours differ per pharmacy; start and end times are shown in each row. In an emergency call 112.",
+        "faq2q": "How often is the list updated?",
+        "faq2a": "The schedule is refreshed daily; see the verification time at the top of the page.",
+        "empty": "No duty pharmacy appears for this district today. Check neighbouring districts."
+      },
+      "holidays": {
+        "h1": "Northern Cyprus public holidays {year}",
+        "metaTitle": "{year} Northern Cyprus public holidays",
+        "metaDesc": "The {year} public holiday calendar for Northern Cyprus: religious holidays, national days and half days. {summary}",
+        "summary": "Next holiday: {name}, {date}.",
+        "summaryNone": "No public holidays remain this year.",
+        "next": "Next holiday",
+        "daysLeft": "{count, plural, =0 {today} =1 {tomorrow} other {in # days}}",
+        "kind": {
+          "official": "Public holiday",
+          "religious": "Religious holiday",
+          "national": "National day",
+          "half-day": "Half day"
+        },
+        "intro": "Public holidays and religious festivals. Religious dates shift each year with the lunar calendar.",
+        "passed": "Past",
+        "upcoming": "Upcoming",
+        "faq1q": "Why do religious holiday dates change every year?",
+        "faq1a": "They follow the lunar calendar, so they move about eleven days earlier each year on the Gregorian calendar."
+      },
+      "emergency": {
+        "h1": "Northern Cyprus emergency numbers",
+        "metaTitle": "Northern Cyprus emergency numbers: ambulance, police, fire",
+        "metaDesc": "Emergency phone numbers in Northern Cyprus: ambulance, police, fire and more, with the last verification date.",
+        "summary": "In an emergency call 112 first.",
+        "call": "Call",
+        "intro": "Numbers are checked against official pages. Save this page to see it offline.",
+        "faq1q": "Which number should I call first in an emergency?",
+        "faq1a": "For a life-threatening situation call 112 for an ambulance; see the list below for police and fire."
+      },
+      "outages": {
+        "h1": "Outages, flights and ferries",
+        "metaTitle": "Northern Cyprus power and water outages, flight and ferry links",
+        "metaDesc": "Planned power and water outages, plus quick links to official pages for Ercan flights and ferry timetables.",
+        "intro": "Outages are listed as far as they are published; an empty list means none is published. For flights and ferries we link to the operators' own pages.",
+        "none": "No planned outage is published right now.",
+        "power": "Power",
+        "water": "Water",
+        "other": "Other",
+        "from": "From",
+        "to": "Until",
+        "links": "Official links",
+        "linkKibtek": "Kıb-Tek: power notices",
+        "linkKibtekText": "Planned power cuts and fault notices.",
+        "linkFlights": "Ercan flight information",
+        "linkFlightsText": "Airport page for departures and arrivals.",
+        "linkFerry": "Ferry timetables",
+        "linkFerryText": "Kyrenia–Taşucu sea crossing schedules.",
+        "linkNote": "Links are chosen by editors; we are not responsible for their content."
+      },
+      "hub": {
+        "pharmacyTitle": "Pharmacy on duty today: {district}",
+        "allPharmacies": "See all ({count})",
+        "call": "Call",
+        "directions": "Directions",
+        "weatherNow": "{district} right now",
+        "nextPrayer": "Next prayer time",
+        "usd": "US dollar",
+        "eur": "Euro",
+        "gold": "Gold (gram)",
+        "mine": "Pharmacies on duty in {district}"
+      }
+    },
+    "ozet": {
+      "title": "Daily Digest",
+      "morning": "Morning briefing",
+      "evening": "Evening briefing",
+      "metaDesc": "{date} {edition}: a spoken and written briefing of the day in Northern Cyprus, with links to sources for every story.",
+      "notFound": "No digest found for this date.",
+      "notFoundText": "It will appear here when published. Meanwhile browse the latest news.",
+      "latest": "Latest news",
+      "script": "Briefing text",
+      "stories": "Stories in this briefing",
+      "sources": "{count, plural, one {# source} other {# sources}}",
+      "listen": "Listen",
+      "play": "Play",
+      "pause": "Pause",
+      "resume": "Resume",
+      "stop": "Stop",
+      "speed": "Speed",
+      "voice": "Voice",
+      "noVoice": "Your browser does not support speech playback. You can read the text.",
+      "duration": "About {min} min",
+      "share": "Share briefing",
+      "whatsapp": "Share on WhatsApp",
+      "copy": "Copy link",
+      "other": "Other briefing",
+      "prev": "Previous day",
+      "today": "Today's digest",
+      "aiNote": "This briefing is AI-generated from news summaries and may contain errors."
+    },
+    "me": {
+      "savedTitle": "Saved",
+      "savedMeta": "Stories you save are kept on this device.",
+      "savedEmpty": "No saved stories yet",
+      "savedEmptyText": "Tap Save next to a story and it will show up here.",
+      "remove": "Remove",
+      "savedAt": "Saved {time}",
+      "followTitle": "Following",
+      "followMeta": "Sources, topics and districts you follow.",
+      "followEmpty": "You are not following anything yet",
+      "followEmptyText": "Use the Follow button on source, topic or district pages, or pick below.",
+      "followSuggest": "Suggested follows",
+      "kind": {
+        "source": "Sources",
+        "topic": "Topics",
+        "district": "Districts",
+        "category": "Categories",
+        "author": "Authors"
+      },
+      "unfollow": "Unfollow",
+      "follow": "Follow",
+      "following": "Following",
+      "settingsTitle": "Settings",
+      "settingsMeta": "Appearance, language, district and privacy preferences.",
+      "appearance": "Appearance",
+      "language": "Language",
+      "languageHint": "Language of the interface. Other languages are AI-translated and gaps show in English. Story text stays in the publisher’s language (Turkish).",
+      "district": "My district",
+      "districtNone": "Not set",
+      "districtHint": "Your district's news is highlighted on the home page.",
+      "headline": "Headline style",
+      "headlineNeutral": "Neutral headline",
+      "headlineOriginal": "Original headline",
+      "notifications": "Notifications",
+      "notificationsText": "Turn on breaking-news and daily-digest alerts for this browser below; the mobile app has finer controls.",
+      "privacy": "Privacy",
+      "privacyText": "There are no accounts; personalisation uses only an anonymous device profile, created only when you first follow a source or save a story.",
+      "analytics": "Anonymous usage measurement",
+      "analyticsText": "We measure which pages are used in an anonymous, aggregate way. You can turn it off.",
+      "rotateId": "Rotate measurement id",
+      "rotated": "Measurement id rotated",
+      "export": "Download my data",
+      "exportText": "Download the follows, saves and preferences of your device profile as JSON.",
+      "exportNone": "Nothing to download: no profile was created on this device.",
+      "delete": "Delete my data",
+      "deleteText": "Permanently deletes the device profile and everything linked to it.",
+      "deleteConfirmTitle": "Delete your data?",
+      "deleteConfirmText": "Your follows, saved stories and preferences will be permanently deleted. This cannot be undone.",
+      "deleteDone": "Your data was deleted",
+      "deleteNone": "There is no profile on this device to delete.",
+      "hasProfile": "This device has a profile",
+      "noProfile": "No profile has been created on this device yet",
+      "on": "On",
+      "off": "Off",
+      "legalLinks": "Privacy policy",
+      "install": "Install the app",
+      "installText": "Add {brand} to your home screen; it also opens offline.",
+      "installCta": "Install",
+      "installed": "Installed",
+      "installIos": "In Safari tap Share, then Add to Home Screen."
+    },
+    "ask": {
+      "title": "Ask the news",
+      "meta": "Ask about today's news; answers are built only from sourced stories.",
+      "lead": "Ask a question; the answer is built only from news headlines and summaries, with sources.",
+      "label": "Your question",
+      "submit": "Ask",
+      "asking": "Preparing the answer…",
+      "citations": "Sources used",
+      "consentTitle": "Your question will be sent to an AI provider",
+      "consentBody": "The question you type is passed to an AI service to produce an answer; it is not linked to your device id and is kept for 30 days.",
+      "consentAccept": "I agree",
+      "consentDecline": "Cancel",
+      "consentMore": "Read the privacy policy",
+      "refused": "We can't answer this question",
+      "refusal": {
+        "thin_evidence": "Not enough news was found on this.",
+        "election": "Election period: for this topic please read the source stories.",
+        "advice": "We can't give medical, legal or financial advice.",
+        "off_topic": "The question does not seem to be about news.",
+        "personal_data": "We don't answer questions containing personal data.",
+        "unavailable": "The service is unavailable right now."
+      },
+      "error": "Something went wrong. Please try again.",
+      "rate": "Too many questions; please wait a moment.",
+      "examples": "Example questions",
+      "ex1": "What happened in Kyrenia today?",
+      "ex2": "Is there a power cut notice?",
+      "ex3": "What are today's economy highlights?"
+    },
+    "legal": {
+      "draft": "DRAFT",
+      "draftNote": "This text is a draft and not legal advice; a lawyer must review it before publishing. Marked fields will be filled in.",
+      "onlyTr": "This document is only available in Turkish.",
+      "toc": "Contents"
+    },
+    "publisher": {
+      "title": "Publisher application",
+      "meta": "For publishers: manage how your stories appear, or send a removal or partnership request.",
+      "form": "Application form",
+      "name": "Your full name",
+      "email": "Email (corporate preferred)",
+      "org": "Publication / organisation",
+      "role": "Your role",
+      "url": "Story link (if any)",
+      "scope": "Your request",
+      "scopes": {
+        "remove_source": "Remove my source entirely",
+        "headline_link_only": "Show headline and link only",
+        "no_ai": "No AI summaries",
+        "no_images": "Do not show my images",
+        "no_social": "Do not use on social media",
+        "snippet_length": "Shorten excerpts",
+        "remove_item": "Remove a specific item"
+      },
+      "message": "Details",
+      "affirm": "I declare that my information is correct and that I am authorised.",
+      "privacy": "My application is processed to be answered (privacy notice).",
+      "submit": "Send",
+      "sending": "Sending…",
+      "ok": "Application received",
+      "okText": "Reference: {id}. We will respond by {time}.",
+      "error": "Could not send. Please check the fields and try again.",
+      "required": "This field is required"
+    },
+    "corrections": {
+      "title": "Corrections",
+      "meta": "An open record of corrections to the AI summaries and digests we publish.",
+      "lead": "When we find a mistake we publish it here openly.",
+      "empty": "No corrections yet",
+      "emptyText": "When a correction is made it appears here with its date.",
+      "kind": {
+        "article": "Article",
+        "story": "Story",
+        "ai_text": "AI text",
+        "digest": "Digest",
+        "ask": "Ask the news"
+      },
+      "view": "Related page"
+    },
+    "bot": {
+      "title": "AdaBot",
+      "meta": "AdaBot is the crawler that collects {brand}'s news headlines and summaries. How it works, how to block it and contact.",
+      "lead": "AdaBot is the crawler that reads {brand}'s public news feeds and pages.",
+      "h1": "What does AdaBot do?",
+      "p1": "It only reads public RSS/Atom feeds and news pages and never enters areas that require login.",
+      "p2": "To avoid burdening publishers it requests slowly with per-source limits and obeys robots.txt.",
+      "p3": "It shows the headline, a short summary and a small image, with a link to the original on every page. Readers' IP addresses are never passed to publishers.",
+      "h2": "How to block or slow it",
+      "block": "Add this to your robots.txt:",
+      "blockAlt": "We also re-check page-level nosnippet, noai and max-snippet signals automatically.",
+      "h3": "Contact",
+      "contact": "Use the publisher application form: removal requests get an interim measure within 24 hours.",
+      "ua": "User agent"
+    }
+  },
+  "Company": {
+    "about": {
+      "title": "About us",
+      "emailMissing": "The operator will add the e-mail address before launch. Meanwhile, use the form linked below.",
+      "metaDesc": "What {brand} is, how it gathers news and how it uses AI: our principles and way of working.",
+      "lead": "{brand} gathers North Cyprus news from local, Turkish and world sources in one feed, brings together the reports of the same event and presents them with short, sourced summaries.",
+      "s1": {
+        "h": "What we do",
+        "p": "We take headlines, short summaries and images from publishers' public feeds and group every event on one story page. For the full article we always link to the publisher's page; sending readers to the source is part of our job."
+      },
+      "s2": {
+        "h": "How we use AI",
+        "p": "Summaries, “why it matters” notes, neutral headline suggestions and translations are produced by AI and each carries an “AI” label. The original headline and original text are always one tap away. If you see something wrong or misleading, report it; reports are reviewed."
+      },
+      "s3": {
+        "h": "Editorial principles",
+        "p": "We do not write news; we support publishers by sending them readers. We do not interpret political content during elections. Corrections are kept in a public log."
+      },
+      "s4": {
+        "h": "Privacy",
+        "p": "You do not need an account. Personalisation uses an anonymous profile tied to your device and you can delete all of it at any time."
+      },
+      "contact": "Get in touch",
+      "corrections": "Corrections log",
+      "imprint": "Legal notice"
+    },
+    "contact": {
+      "title": "Contact",
+      "metaDesc": "Contact {brand}: general questions, publisher applications, corrections and takedowns, personal data requests.",
+      "lead": "Pick the channel that fits your topic so we can reply faster.",
+      "general": "General questions and feedback",
+      "ads": "Advertising and partnerships",
+      "privacy": "Personal data (KVKK)",
+      "emailMissing": "The operator will add the e-mail address before launch.",
+      "topics": "The right channel",
+      "t1": {
+        "h": "Publisher application",
+        "p": "To add your source or update your content preferences.",
+        "a": "Publisher application"
+      },
+      "t2": {
+        "h": "Takedown and copyright",
+        "p": "For copyright or personality-rights notices.",
+        "a": "Takedown request"
+      },
+      "t3": {
+        "h": "Corrections and replies",
+        "p": "For a wrong fact or a misleading headline.",
+        "a": "Corrections"
+      },
+      "t4": {
+        "h": "Personal data requests",
+        "p": "You can delete or export your data yourself in settings.",
+        "a": "Settings"
+      },
+      "social": "Follow us"
+    },
+    "advertise": {
+      "title": "Advertise and publishers",
+      "emailMissing": "The operator will add the e-mail address before launch. Meanwhile, use the form linked below.",
+      "metaDesc": "How to advertise on {brand} or take part as a publisher.",
+      "lead": "{brand} is built for brands that want to reach local readers and publishers that want to reach more of theirs.",
+      "brands": {
+        "h": "For brands",
+        "p": "Ads are always labelled “Ad” and shown in areas separate from content, using fixed-size slots that never shift the layout. Ad slots are not live yet; write to the address below to register interest."
+      },
+      "publishers": {
+        "h": "For publishers",
+        "p": "Taking part is free. We show the headline, a short summary and a small image, with a clear link to your page on every story. Links carry tracking parameters so you can measure the readers we send. You can ask for removal at any time."
+      },
+      "readers": {
+        "h": "Our readers",
+        "p": "A mobile-first audience focused on North Cyprus who follow news all day. Our measurement collects no personal data."
+      },
+      "apply": "Publisher application",
+      "contact": "Write to us"
+    }
+  },
+  "Engage": {
+    "like": "Like",
+    "liked": "Liked",
+    "likeCount": "{count, plural, one {# like} other {# likes}}",
+    "likeError": "Could not save your like right now",
+    "author": "Author",
+    "byAuthor": "By {name}",
+    "authorPage": "Articles by {name}",
+    "authorKicker": "Author",
+    "authorEmpty": "No articles found for this author.",
+    "authors": "Authors",
+    "followAuthor": "Follow author",
+    "translated": "Translated by AI",
+    "seeOriginal": "See original",
+    "seeTranslation": "Show translation",
+    "translating": "Translating…",
+    "translateNote": "The headline and short summary are translated by AI and may contain errors.",
+    "originalLang": "Original language",
+    "readerTitle": "Reader mode",
+    "readerLead": "Read in a calm, distraction-free view: text size, spacing and theme adapt to you.",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "carouselPrev": "Previous highlight",
+    "carouselNext": "Next highlight",
+    "filter": "Filter",
+    "filterTitle": "Filter the news",
+    "filterCategory": "Category",
+    "filterAll": "All",
+    "filterSort": "Sort by",
+    "sortLatest": "Latest",
+    "sortPopular": "Popular",
+    "filterRegion": "Region",
+    "filterRegionHeader": "Header selection",
+    "filterApply": "Apply",
+    "filterReset": "Reset",
+    "filterEmpty": "No stories match this filter",
+    "filterEmptyText": "Try loosening or resetting the filter.",
+    "density": {
+      "label": "View",
+      "card": "Cards",
+      "list": "List"
+    }
+  },
+  "PushHelp": {
+    "ios": {
+      "title": "On iPhone, add Ada to your Home Screen first",
+      "s1": "Tap the Share button",
+      "s1h": "In Safari it is the square with an arrow, at the bottom.",
+      "s2": "Choose “Add to Home Screen”",
+      "s2h": "Scroll the list, then tap “Add” at the top right.",
+      "s3": "Open Ada from your Home Screen",
+      "s3h": "Tap “Turn on notifications” there and allow."
+    },
+    "denied": {
+      "title": "Notifications are off. Here is how to turn them on",
+      "a1": "Tap the lock or settings icon left of the address bar.",
+      "a2": "Find “Notifications”.",
+      "a3": "Choose “Allow”.",
+      "i1": "Open the iPhone Settings app.",
+      "i2": "Tap Notifications, then Ada.",
+      "i3": "Turn on “Allow Notifications”.",
+      "after": "Then come back and refresh this page."
+    },
+    "prefs": {
+      "breaking": "Breaking news",
+      "breakingHint": "Tells you when something important happens.",
+      "digest": "Daily digest",
+      "digestHint": "A short summary morning and evening.",
+      "district": "News in my district",
+      "districtHint": "Only what concerns the district you chose.",
+      "perDay": "At most per day",
+      "quiet": "Quiet at night",
+      "quietHint": "No notifications between {from} and {to}."
+    }
+  },
+  "Briefing": {
+    "title": "Daily briefing",
+    "metaTitle": "Daily briefing: today’s news, listen to it",
+    "metaDesc": "Today’s news from Northern Cyprus in one place: a short summary per story, source names and audio.",
+    "edition": {
+      "morning": "Morning",
+      "evening": "Evening"
+    },
+    "scopeLabel": "Area",
+    "scopeAll": "All of KKTC",
+    "count": "{count} stories, about {minutes} min",
+    "cardSub": "{count} stories, {minutes} min",
+    "cardCta": "Open briefing",
+    "listen": "Listen",
+    "playerLabel": "Audio briefing player",
+    "play": "Play",
+    "pause": "Pause",
+    "replay": "Play again",
+    "prev": "Previous story",
+    "next": "Next story",
+    "speed": "Speed {value}x. Choose to change",
+    "speedChange": "Speed",
+    "voice": "Voice",
+    "goTo": "Go to story {n}",
+    "storyOf": "Story {current} of {total}",
+    "intro": "Intro",
+    "outro": "Outro",
+    "time": "{elapsed} / {total}",
+    "progress": "Story progress",
+    "noSpeech": "This browser does not support spoken reading. You can read the briefing below.",
+    "noVoice": "No Turkish voice was found on this device. The default voice will be used and pronunciation may be off.",
+    "stories": "Today’s stories",
+    "openStory": "Open story",
+    "sourceNote": "Short note from the source",
+    "sourcesMore": "+{count} sources",
+    "nowReading": "Now reading",
+    "aiNote": "Summaries are written by AI and based only on source headlines and descriptions. Go to the source for details.",
+    "unavailable": "Today’s briefing is not ready yet",
+    "unavailableText": "It fills up as stories arrive. Check again in a little while.",
+    "latest": "Latest news",
+    "homeEyebrow": "Today"
+  }
+}

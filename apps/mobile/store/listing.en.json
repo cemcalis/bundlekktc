@@ -1,0 +1,21 @@
+{
+  "locale": "en-GB",
+  "_note": "Updated automatically by rename-brand. Character limits are checked by scripts/store-listings.test.ts. Keep the AI paragraph only if AI is switched on for sources (docs/OWNER-GUIDE.tr.md).",
+  "title": "Ada: Cyprus North News",
+  "subtitle": "The island's pulse",
+  "promotionalText": "Every Northern Cyprus news source in one feed: one event, one story, always linked to the source. Duty pharmacies, weather, currency and prayer times in the Guide.",
+  "shortDescription": "Northern Cyprus news in one feed: stories, pharmacies, currency, weather.",
+  "fullDescription": "Ada brings the pulse of Northern Cyprus together in one app.\n\nONE EVENT, ONE STORY\nCoverage of the same event from newspapers and portals is grouped automatically into a single story. Who reported first, how headlines differ, how the story developed: all on one screen.\n\nLINKED TO THE SOURCE\nEvery item shows the publisher, the time and a link to the original article. Ada does not republish articles: it shows headlines, short excerpts and small thumbnails and sends readers to the publisher.\n\nGUIDE\nWeather, currency and gold rates, prayer times, duty pharmacies, public holidays, emergency numbers and power or water outages. Pick your district and keep the daily essentials at hand.\n\nBRIEF\nThe day's important stories in a short morning and evening briefing.\n\nMADE FOR YOU\nChoose your district and the sources and topics you follow; quiet hours and breaking-news alerts are yours to set. No account needed.\n\nTRANSPARENT AI\nAI-written summaries and translations are clearly labelled, are generated only from headlines and short excerpts, and always link to the source. With \"Ask the news\" you can ask about today's stories; your question is sent only after you agree.\n\nEASY ON THE EYES\nLight, dark and system themes, adjustable text size, screen reader and reduced-motion support. Turkish and English interface.\n\nPRIVACY\nNo advertising tracking and no third-party analytics. Delete or download all your data in Settings > Privacy with one tap.\n\nAda is an independent news aggregator; the articles belong to their publishers. Spotted a mistake? Use the \"Is this wrong?\" button.",
+  "keywords": "cyprus,northern cyprus,kktc,news,nicosia,kyrenia,famagusta,breaking news,pharmacy,weather,prayer",
+  "whatsNew": "First release: Northern Cyprus news in one feed, Guide, Brief, dark theme and notifications.",
+  "category": {
+    "ios": "News",
+    "iosSecondary": "Lifestyle",
+    "android": "News & Magazines"
+  },
+  "supportUrl": "https://adahaber.example/kunye",
+  "privacyUrl": "https://adahaber.example/en/gizlilik",
+  "marketingUrl": "https://adahaber.example/en",
+  "copyright": "© {{COMPANY_NAME}}",
+  "reviewNotes": "There are no accounts or logins. The app shows a public news feed; no special credentials are needed to review it. News is aggregated from publishers' RSS/Atom feeds and every card links to the original article. AI content is labelled 'AI'. Notifications are optional; the permission is requested only when the user follows something or enables alerts."
+}

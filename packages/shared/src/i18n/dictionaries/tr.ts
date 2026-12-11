@@ -1,0 +1,122 @@
+/**
+ * Common strings shared by web, mobile and API-generated labels. `{brand}` is always provided by
+ * the translator. Screens keep their own app-local dictionaries; only cross-platform copy lives here.
+ */
+export const tr = {
+  "tab.akis": "Akış",
+  "tab.rehber": "Rehber",
+  "tab.kesfet": "Keşfet",
+  "tab.kisa": "Kısa",
+  "tab.ara": "Ara",
+  "tab.ben": "Ben",
+
+  "action.readOriginal": "Haberin orijinalini oku",
+  "action.goToSite": "Siteye git",
+  "action.readMoreAt": "Devamını oku: {domain}",
+  "action.share": "Paylaş",
+  "action.save": "Kaydet",
+  "action.saved": "Kaydedildi",
+  "action.follow": "Takip et",
+  "action.following": "Takip ediliyor",
+  "action.mute": "Sessize al",
+  "action.report": "Bildir",
+  "action.wrong": "Hatalı mı?",
+  "action.retry": "Tekrar dene",
+  "action.cancel": "Vazgeç",
+  "action.done": "Tamam",
+  "action.seeAll": "Tümünü gör",
+  "action.originalHeadline": "Orijinal başlık",
+  "action.neutralHeadline": "Tarafsız başlık",
+
+  "state.loading": "Yükleniyor…",
+  "state.empty": "Burada henüz bir şey yok.",
+  "state.error": "Bir şeyler ters gitti.",
+  "state.offline": "Çevrimdışısınız. Son güncelleme: {time}",
+  "state.stale": "Son güncelleme: {time}",
+  "state.noResults": "“{query}” için sonuç bulunamadı.",
+
+  "ai.summaryLabel": "AI özeti",
+  "ai.headlineLabel": "AI başlık",
+  "ai.translationLabel": "AI çevirisi",
+  "ai.answerLabel": "AI yanıtı",
+  "ai.explainer":
+    "Bu metin yalnızca haber başlıkları ve özetlerinden yapay zekâ ile üretildi ve hata içerebilir. Kaynaklara her zaman göz atın.",
+  "ai.thinEvidence": "Bu haber için yeterli bilgi yok.",
+  "ai.electionNotice": "Seçim dönemi: bu haberler yalnızca kaynaklarından özetlenir.",
+  "ai.whyItMatters": "Bu haber neden önemli?",
+
+  "story.sourceCount": "{count, plural, one {# kaynak} other {# kaynak}}",
+  "story.firstReporter": "İlk haber veren: {source}",
+  "story.timeline": "Gelişmeler",
+  "story.sources": "Kaynaklar",
+  "story.headlineComparison": "Başlıklar karşılaştırması",
+  "story.partOf": "Bu haber şu gelişmenin parçası",
+  "story.summaryHeading": "Haberin Özeti",
+  "story.keyPoints": "Öne çıkanlar",
+  "story.updated": "Güncellendi",
+  "story.breaking": "Son dakika",
+
+  "feed.highlights": "Öne Çıkanlar",
+  "feed.popular": "Popüler",
+  "feed.latest": "En yeni",
+  "feed.breaking": "Son dakika",
+  "feed.digest": "Günün Özeti",
+  "feed.reason.followSource": "Takip ettiğiniz kaynak: {name}",
+  "feed.reason.followTopic": "Takip ettiğiniz konu: {name}",
+  "feed.reason.followDistrict": "İlçeniz: {name}",
+  "feed.reason.followCategory": "Takip ettiğiniz kategori: {name}",
+  "feed.reason.affinity": "Sık okuduğunuz kategori: {name}",
+  "feed.reason.popular": "Şu an popüler",
+  "feed.reason.latest": "En yeni haberler",
+
+  "sensitive.label": "Hassas içerik",
+  "sensitive.tapToShow": "Görmek için dokunun",
+
+  "rehber.weather": "Hava durumu",
+  "rehber.fx": "Döviz",
+  "rehber.gold": "Altın",
+  "rehber.prayer": "Namaz vakitleri",
+  "rehber.pharmacies": "Nöbetçi eczaneler",
+  "rehber.holidays": "Resmî tatiller",
+  "rehber.emergency": "Acil numaralar",
+  "rehber.outages": "Kesintiler",
+  "rehber.verifiedAt": "Son doğrulama: {time}",
+
+  "district.select": "İlçe seç",
+  "region.kktc": "KKTC",
+  "region.tr": "Türkiye",
+  "region.world": "Dünya",
+
+  "settings.language": "Dil",
+  "settings.theme": "Görünüm",
+  "settings.theme.system": "Sistem",
+  "settings.theme.light": "Açık",
+  "settings.theme.dark": "Koyu",
+  "settings.textSize": "Yazı boyutu",
+  "settings.notifications": "Bildirimler",
+  "settings.quietHours": "Sessiz saatler",
+  "settings.privacy": "Gizlilik",
+  "settings.deleteData": "Verilerimi sil",
+  "settings.exportData": "Verilerimi indir",
+  "settings.analytics": "Anonim kullanım ölçümü",
+
+  "ask.title": "Haberlere Sor",
+  "ask.placeholder": "Bugün Girne’de neler oldu?",
+  "ask.consentTitle": "Sorunuz yapay zekâ sağlayıcısına gönderilecek",
+  "ask.consentBody":
+    "Yazdığınız soru yanıt üretmek için bir yapay zekâ hizmetine iletilir; cihaz kimliğinizle ilişkilendirilmez ve 30 gün saklanır.",
+
+  "legal.privacy": "Gizlilik",
+  "legal.terms": "Kullanım Koşulları",
+  "legal.imprint": "Künye",
+  "legal.publisherRequest": "Yayıncı başvurusu",
+  "legal.corrections": "Düzeltmeler",
+
+  "brand.tagline": "Adanın nabzı, cebinde.",
+  "brand.about": "{brand}, KKTC haberlerini kaynaklarına bağlı kalarak bir araya getirir.",
+
+  "time.justNow": "az önce",
+  "time.yesterday": "dün",
+} as const;
+
+export type MessageKey = keyof typeof tr;

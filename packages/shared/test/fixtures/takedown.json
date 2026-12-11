@@ -1,0 +1,13 @@
+{
+  "requesterName": "Ayşe Yılmaz",
+  "requesterEmail": "editor@demo-gazete.example",
+  "organization": "Örnek Gazete",
+  "role": "Yayın yönetmeni",
+  "sourceId": "demo-gazete",
+  "scope": [
+    "no_ai",
+    "no_images"
+  ],
+  "message": "Lütfen yapay zekâ özetini ve görselleri kaldırın.",
+  "affirmAuthority": true
+}

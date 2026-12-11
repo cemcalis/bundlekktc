@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+	<title type="text">News – CNET</title>
+	<subtitle type="text">Product reviews, advice, how-tos and the latest news</subtitle>
+
+	<updated>2026-11-27T23:07:02Z</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.cnet.com" />
+	<id>https://www.cnet.com/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="https://www.cnet.com/rss/news/" />
+
+	<generator uri="https://wordpress.org/" version="6.9.12">WordPress</generator>
+<icon>https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32</icon>
+	<entry>
+		<author>
+			<name>Omar Gallaga</name>
+					</author>
+
+		<title type="html"><![CDATA[Apple Stays Winning as Smartphone Sales Continue to Slump]]></title>
+		<link rel="alternate" type="text/html" href="https://www.cnet.com/tech/mobile/apple-wins-smartphone-sales-slump/" />
+
+		<id>5248756</id>
+		<updated>2026-11-27T23:07:02Z</updated>
+		<published>2026-11-27T23:07:02Z</published>
+		<category scheme="https://www.cnet.com" term="Mobile" />
+		<summary type="html"><![CDATA[Memory prices continue to be a problem, especially for cheaper phone sales.]]></summary>
+
+		
+		<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/iPhone-Air-with-Samsung-Galaxy-Z-Fold-8-and-Pixel-11-Pro-Fold.jpeg" medium="image" width="6150" height="3456" />
+<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/iPhone-Air-with-Samsung-Galaxy-Z-Fold-8-and-Pixel-11-Pro-Fold.jpeg?w=300&#038;h=300&#038;crop=1" medium="image" width="300" height="300" />
+	</entry>
+<entry>
+		<author>
+			<name>Ajay Kumar</name>
+							<uri>https://ajhkumar.com</uri>
+						</author>
+
+		<title type="html"><![CDATA[This Portable Spot Cleaner From Bissell Is an Affordable Alternative to the Shark StainForce on Black Friday]]></title>
+		<link rel="alternate" type="text/html" href="https://www.cnet.com/home/kitchen-and-household/shark-stainforce-bissell-little-green-black-friday-deals/" />
+
+		<id>5246319</id>
+		<updated>2026-11-27T16:25:15Z</updated>
+		<published>2026-11-27T16:25:15Z</published>
+		<category scheme="https://www.cnet.com" term="Kitchen &amp; Household" />
+		<summary type="html"><![CDATA[You don’t need to buy a full-sized carpet cleaner for your pet’s messes.]]></summary>
+
+		
+		<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/DSC0852-3.jpg" medium="image" width="2048" height="1536" />
+<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/DSC0852-3.jpg?w=300&#038;h=300&#038;crop=1" medium="image" width="300" height="300" />
+	</entry>
+<entry>
+		<author>
+			<name>Jeff Carlson</name>
+					</author>
+
+		<title type="html"><![CDATA[Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix]]></title>
+		<link rel="alternate" type="text/html" href="https://www.cnet.com/tech/apple-iphone-broadcasting-f1-las-vegas/" />
+
+		<id>5238911</id>
+		<updated>2026-11-27T16:00:06Z</updated>
+		<published>2026-11-27T16:00:00Z</published>
+		<category scheme="https://www.cnet.com" term="Tech" />
+		<summary type="html"><![CDATA[Apple, the F1 broadcast provider in the US, is supplementing coverage with its own iPhone cameras.]]></summary>
+
+		
+		<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-f1-vegas-2305576491-16x9-1.jpg" medium="image" width="7340" height="4127" />
+<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-f1-vegas-2305576491-16x9-1.jpg?w=300&#038;h=300&#038;crop=1" medium="image" width="300" height="300" />
+	</entry>
+<entry>
+		<author>
+			<name>Russell Holly</name>
+					</author>
+
+		<title type="html"><![CDATA[After 24 Hours With Kodak’s SlideTag, Buying One for the Whole Family Is My Big Black Friday Splurge]]></title>
+		<link rel="alternate" type="text/html" href="https://www.cnet.com/tech/kodak-slidetag-is-my-black-friday-splurge/" />
+
+		<id>5234676</id>
+		<updated>2026-11-27T15:25:58Z</updated>
+		<published>2026-11-25T16:01:22Z</published>
+		<category scheme="https://www.cnet.com" term="Tech" />
+		<summary type="html"><![CDATA[This clever little keychain just became my go-to holiday gift, and it’s not even on sale.]]></summary>
+
+		
+		<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/kodak-slidetag-hero.jpg" medium="image" width="1912" height="1434" />
+<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/kodak-slidetag-hero.jpg?w=300&#038;h=300&#038;crop=1" medium="image" width="300" height="300" />
+	</entry>
+<entry>
+		<author>
+			<name>Joseph Kaminski</name>
+					</author>
+
+		<title type="html"><![CDATA[Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100]]></title>
+		<link rel="alternate" type="text/html" href="https://www.cnet.com/tech/best-black-friday-e-bike-and-electric-scooter-deals-save-up-to-1100/" />
+
+		<id>5229396</id>
+		<updated>2026-11-27T15:00:08Z</updated>
+		<published>2026-11-27T15:00:00Z</published>
+		<category scheme="https://www.cnet.com" term="Tech" />
+		<summary type="html"><![CDATA[From everyday commuter e-bikes to high-performance scooters and beginner-friendly electric unicycles, here are some of the best Black Friday deals on rides I’ve tested or currently have in-house for review.]]></summary>
+
+		
+		<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/839ebc0c-6018-4239-a6c9-c60525a76199.jpg" medium="image" width="1601" height="901" />
+<media:content url="https://www.cnet.com/wp-content/uploads/sites/2/839ebc0c-6018-4239-a6c9-c60525a76199.jpg?w=300&#038;h=300&#038;crop=1" medium="image" width="300" height="300" />
+	</entry>
+	</feed>

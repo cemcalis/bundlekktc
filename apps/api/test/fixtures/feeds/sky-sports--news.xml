@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet title="XSL_formatting" type="text/xsl" href="/rss/rssRender.xsl"?>
+    <rss version='2.0'>
+    <channel>
+       <title>SkySports | News</title>
+       <link>http://www.skysports.com</link>
+       <description>Sports News</description>
+       <language>en-gb</language>
+       <lastBuildDate>Sat, 28 Nov 2026 13:00:50 GMT</lastBuildDate>
+       <copyright>Copyright 2026, BSKYB. All Rights Reserved.</copyright>
+       <category></category>
+       <image>
+            <title>Sky Sports</title>
+            <url>https://www.skysports.com/images/site/ss-logo-07.gif</url>
+            <link>https://www.skysports.com</link>
+       </image>
+       <ttl>120</ttl>
+       	<item>
+           <title><![CDATA[Spurs make super comeback against Lakers to book NBA Cup knockout spot]]></title>
+           <description><![CDATA[Highlights of the NBA match between the San Antonio Spurs and Los Angeles Lakers.]]></description>
+           <link>https://www.skysports.com/watch/video/13617422/los-angeles-lakers-san-antonio-spurs-nba-highlights</link>
+           <pubDate>Sat, 28 Nov 2026 08:34:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/11/1920x1080/skysports-nba-basketball_7418395.jpg?20261128083908" length="123456" />
+      </item>
+<item>
+           <title><![CDATA[Northern Ireland’s McKibbin in contention at Australian PGA Championship]]></title>
+           <description><![CDATA[Highlights from the third round of the BMW Australian PGA Championship from The Lakes Golf Club in Sydney.]]></description>
+           <link>https://www.skysports.com/watch/video/13617454/australian-pga-championship-day-three-highlights</link>
+           <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/11/1920x1080/skysports-golf-pga-championship_7418468.jpg?20261128120122" length="123456" />
+      </item>
+<item>
+           <title><![CDATA[EFL LIVE! Norwich pushing for opener at Preston - plus six more games!]]></title>
+           <description><![CDATA[]]></description>
+           <link>https://www.skysports.com/football/preston-north-end-vs-norwich-city/live/560707</link>
+           <pubDate>Sat, 28 Nov 2026 10:54:00 GMT</pubDate>
+           <category>Liveblog</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7418496.jpg?20261128124943" length="123456" />
+      </item>
+<item>
+           <title><![CDATA[Wakefield to take on Sydney Roosters in World Club Challenge]]></title>
+           <description><![CDATA[Super League champions Wakefield Trinity will face Sydney Roosters in the World Club Challenge at Headingley on February 19.]]></description>
+           <link>https://www.skysports.com/rugby-league/news/12040/13617427/world-club-challenge-wakefield-to-take-on-sydney-roosters-at-headingley-on-february-19-in-england-vs-australia-clash</link>
+           <pubDate>Sat, 28 Nov 2026 09:44:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/10/1920x1080/skysports-wakefield-trinity_7370470.jpg?20261007123820" length="123456" />
+      </item>
+<item>
+           <title><![CDATA[UK Championship snooker draw and results]]></title>
+           <description><![CDATA[The first 'Triple Crown' event of the snooker season, the UK Championship, runs from November 28 to December 6 in York with Ronnie O'Sullivan among the star names.]]></description>
+           <link>https://www.skysports.com/snooker/news/12040/13617423/uk-championship-snooker-2026-draw-and-results-ronnie-osullivan-mark-allen-judd-trump-and-mark-williams-among-players-at-york-barbican</link>
+           <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/04/1920x1080/skysports-ronnie-o-sullivan_7227357.jpg?20260422152145" length="123456" />
+      </item>
+            </channel>
+      </rss>
+ 

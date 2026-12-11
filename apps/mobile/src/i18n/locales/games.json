@@ -1,0 +1,36 @@
+{
+ "de": {
+  "today": "Heute",
+  "play": "Abspielen | Dinle",
+  "resume": "Fortsetzen | Devam et",
+  "done": "Fertig",
+  "back": "Spiele",
+  "close": "Schließen",
+  "share": "Teilen",
+  "shareFailed": "Teilen konnte nicht erfolgen",
+  "retry": "Erneut versuchen",
+  "kelime.del": "Löschen"
+ },
+ "fr": {
+  "today": "Aujourd’hui",
+  "play": "Lire | Dinle",
+  "resume": "Reprendre | Devam et",
+  "done": "Terminé",
+  "back": "Jeux",
+  "close": "Fermer",
+  "share": "Partager",
+  "shareFailed": "Le partage n’a pas pu être effectué",
+  "retry": "Réessayer",
+  "kelime.del": "Supprimer"
+ },
+ "ru": {
+  "back": "Игры",
+  "close": "Закрыть",
+  "share": "Поделиться"
+ },
+ "ar": {
+  "back": "ألعاب",
+  "close": "إغلاق",
+  "share": "مشاركة"
+ }
+}

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+      xmlns:atom="http://www.w3.org/2005/Atom"
+      xmlns:media="http://search.yahoo.com/mrss/"
+      version="2.0" >
+<channel>
+        <atom:link href="https://www.dailysabah.com/rssfeed/turkey" rel="self" type="application/rss+xml"/>
+    <title>DAILYSABAH</title>
+    <link>https://www.dailysabah.com</link>
+    <description>Daily Sabah</description>
+    <language>en-US</language>
+    <lastBuildDate>Sat, 28 Nov 2026 16:02:01 +0300</lastBuildDate>
+    <generator>DAILYSABAH Software Team</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <copyright>Copyright © 2003-2026 TURKUVAZ HABERLEŞME VE YAYINCILIK A.Ş</copyright>
+                
+        <item>
+                <title><![CDATA[Minister Bak applauds Beşiktaş fans' solidarity with Palestine]]></title>
+                <link>https://www.dailysabah.com/sports/football/minister-bak-applauds-besiktas-fans-solidarity-with-palestine</link>
+                <description><![CDATA[Youth and Sports Minister Osman Aşkın Bak has praised Beşiktaş and its supporters for chanting in solidarity with Palestine during a match in Batumi, Georgia, saying they stood fir...]]></description>
+                <guid isPermaLink="true">https://www.dailysabah.com/sports/football/minister-bak-applauds-besiktas-fans-solidarity-with-palestine</guid>
+                <enclosure url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472401.jpg" length="50000" type="image/jpeg" />
+        <media:content url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472401.jpg" type="image/jpeg" />
+                                <pubDate>Sat, 28 Nov 2026 15:24:00 +0300</pubDate>
+            </item>
+<item>
+                <title><![CDATA[Yemen airstrikes wound 15 as power plant burns, cargo ship hijacked]]></title>
+                <link>https://www.dailysabah.com/world/mid-east/yemen-airstrikes-wound-15-as-power-plant-burns-cargo-ship-hijacked</link>
+                <description><![CDATA[Airstrikes in Yemen's Houthi-controlled capital, Sanaa, wounded at least 15 people early Saturday, while separate strikes set a power plant ablaze in the Red Sea port city of Mokha...]]></description>
+                <guid isPermaLink="true">https://www.dailysabah.com/world/mid-east/yemen-airstrikes-wound-15-as-power-plant-burns-cargo-ship-hijacked</guid>
+                <enclosure url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472400.JPG" length="50000" type="image/jpeg" />
+        <media:content url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472400.JPG" type="image/jpeg" />
+                                <pubDate>Sat, 28 Nov 2026 15:13:00 +0300</pubDate>
+            </item>
+<item>
+                <title><![CDATA[Galatasaray face hostile territory as Beşiktaş look to rock title race]]></title>
+                <link>https://www.dailysabah.com/sports/football/galatasaray-face-hostile-territory-as-besiktas-look-to-rock-title-race</link>
+                <description><![CDATA[Beşiktaş host Galatasaray on Monday in a crucial Istanbul derby that could reshape the Süper Lig title race, with the league leaders looking to extend their advantage and their cit...]]></description>
+                <guid isPermaLink="true">https://www.dailysabah.com/sports/football/galatasaray-face-hostile-territory-as-besiktas-look-to-rock-title-race</guid>
+                <enclosure url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472399.jpg" length="50000" type="image/jpeg" />
+        <media:content url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472399.jpg" type="image/jpeg" />
+                                <pubDate>Sat, 28 Nov 2026 13:51:00 +0300</pubDate>
+            </item>
+<item>
+                <title><![CDATA[Death toll hits 14 after migrant boat rescued off Canary Islands]]></title>
+                <link>https://www.dailysabah.com/world/europe/death-toll-hits-14-after-migrant-boat-rescued-off-canary-islands</link>
+                <description><![CDATA[The death toll from a migrant boat rescued near Spain's Canary Islands has risen to 14, a government minister said Saturday, as the region struggles to cope with a surge in arrival...]]></description>
+                <guid isPermaLink="true">https://www.dailysabah.com/world/europe/death-toll-hits-14-after-migrant-boat-rescued-off-canary-islands</guid>
+                <enclosure url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472398.JPG" length="50000" type="image/jpeg" />
+        <media:content url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472398.JPG" type="image/jpeg" />
+                                <pubDate>Sat, 28 Nov 2026 13:32:00 +0300</pubDate>
+            </item>
+<item>
+                <title><![CDATA[Bayern's injury woes deepen as Musiala joins Kane, Olise on sidelines]]></title>
+                <link>https://www.dailysabah.com/sports/football/bayerns-injury-woes-deepen-as-musiala-joins-kane-olise-on-sidelines</link>
+                <description><![CDATA[Jamal Musiala's latest muscle injury has further weakened Bayern Munich's attacking options ahead of Saturday's Bundesliga trip to Hamburger SV, with Michael Olise and Harry Kane a...]]></description>
+                <guid isPermaLink="true">https://www.dailysabah.com/sports/football/bayerns-injury-woes-deepen-as-musiala-joins-kane-olise-on-sidelines</guid>
+                <enclosure url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472397.jpg" length="50000" type="image/jpeg" />
+        <media:content url="https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/28/472397.jpg" type="image/jpeg" />
+                                <pubDate>Sat, 28 Nov 2026 13:04:00 +0300</pubDate>
+            </item>
+                                                    </channel>
+</rss>

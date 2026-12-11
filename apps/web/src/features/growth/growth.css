@@ -1,0 +1,82 @@
+/* Growth prompts: calm, token-only. The how-to animation is a slow crossfade; it is off for reduced motion and Kolay mod. */
+.ada-howto-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  block-size: 7.5rem;
+  border-radius: var(--ada-radius-lg);
+  background: var(--ada-bg-sunken);
+  color: var(--ada-brand);
+  overflow: hidden;
+}
+.ada-howto-stage > [data-step] {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  gap: 0.375rem;
+  opacity: 0;
+  animation: ada-howto-cycle calc(var(--steps, 4) * 2.6s) infinite both;
+  animation-delay: calc(var(--i, 0) * 2.6s);
+}
+.ada-howto-list > li[data-step] {
+  animation: ada-howto-mark calc(var(--steps, 4) * 2.6s) infinite both;
+  animation-delay: calc(var(--i, 0) * 2.6s);
+}
+@keyframes ada-howto-cycle {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  4%,
+  22% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  28%,
+  100% {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+}
+@keyframes ada-howto-mark {
+  0%,
+  25% {
+    background: var(--ada-brand-soft);
+  }
+  30%,
+  100% {
+    background: transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ada-howto-stage {
+    display: none;
+  }
+  .ada-howto-list > li[data-step] {
+    animation: none;
+  }
+}
+html[data-easy="1"] .ada-howto-stage {
+  display: none;
+}
+html[data-easy="1"] .ada-howto-list > li[data-step] {
+  animation: none;
+}
+@keyframes ada-growth-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ada-growth-card {
+  animation: ada-growth-in var(--ada-dur-base) var(--ada-ease-standard) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ada-growth-card {
+    animation: none;
+  }
+}

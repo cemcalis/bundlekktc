@@ -1,0 +1,17 @@
+# final-gate-6 progress
+- [ ] started 2026-12-05; starting from final-gate-5 notes (docs + lighthouse were left)
+- [x] typecheck, lint(0 err,14 warn), colors, logical web+native green
+- [x] tests 152/151/177/1101 + 30 scripts green
+- [x] contrast 220/0, pnpm build OK
+- [x] smoke 86/86
+- [x] expo export web/ios/android OK
+- [ ] native builds in bg: .tmp/final-gate-6/native.sh -> native.status (prebuild --clean dev variant, pod, xcodebuild Debug sim, gradle debug)
+- servers: api 5811 web 5812 via scratchpad/final-gate-6/up.sh; stop with down.sh
+- fix: SiteHeader search field xl-only (header overflowed 1024-1279, theme switch clipped)
+- [x] fresh prebuild(dev) + gradle assembleDebug BUILD SUCCESSFUL; pod needs LANG=en_US.UTF-8 (retrying iOS)
+- [x] screenshots reviewed (home web 390/1024/1280 light+dark, briefing, story reader, logo sheet, kolay): fixed header overflow 1024-1279; known: StoryNav pops in after hydration (CLS ~80px) -> log
+- [x] iOS xcodebuild Debug sim (Adadev, pods ok w/ LANG=en_US.UTF-8) BUILD SUCCEEDED; next lighthouse then Release sim build
+- [x] lighthouse home mobile (simulated default, prod build, seed has no photos): 0.90 cold, 0.99-1.00 warm x4; LCP 3.5s cold / 0.9s warm, CLS 0, TBT 10-40ms
+- [x] docs: PARITY, README, OWNER-GUIDE 13b, WIDGETS note done; NEXT: STATUS rewrite, DEVIATIONS, Release sim result, stop servers
+- fix: biome format sources-check.ts (ingest agent's new file)
+- [x] iOS Release sim BUILD SUCCEEDED; final rerun typecheck/tests(152/151/177/1101+30)/lint 0 err/colors/logical/smoke 86 green; STATUS/PARITY/README/OWNER-GUIDE/DEVIATIONS done; servers stopped. DONE.

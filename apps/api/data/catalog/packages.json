@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "note": "Editor-curated store content. Every source id must exist in data/sources/*.json, topics in TOPIC_SEEDS, districts in DISTRICTS (checked by test/catalog/data.test.ts).",
+  "featuredSources": [
+    "yeniduzen", "kibris-postasi", "kibrisin-sesi", "haberkibris", "kibris-gazetesi", "tak",
+    "cyprus-mail", "financial-mirror", "ktff", "kktc-enformasyon-dairesi"
+  ],
+  "interests": [
+    { "id": "gundem", "tr": "Gündem", "en": "Headlines", "icon": "newspaper", "follows": [{ "kind": "category", "ref": "gundem" }] },
+    { "id": "siyaset", "tr": "Siyaset", "en": "Politics", "icon": "landmark", "follows": [{ "kind": "category", "ref": "siyaset" }] },
+    { "id": "secim", "tr": "Seçim", "en": "Elections", "icon": "vote", "follows": [{ "kind": "topic", "ref": "secim" }] },
+    { "id": "ekonomi", "tr": "Ekonomi", "en": "Economy", "icon": "trending-up", "follows": [{ "kind": "category", "ref": "ekonomi" }] },
+    { "id": "doviz", "tr": "Döviz & altın", "en": "FX & gold", "icon": "trending-up", "follows": [{ "kind": "topic", "ref": "doviz" }, { "kind": "topic", "ref": "altin" }] },
+    { "id": "spor", "tr": "Spor", "en": "Sports", "icon": "trophy", "follows": [{ "kind": "category", "ref": "spor" }] },
+    { "id": "futbol", "tr": "Futbol", "en": "Football", "icon": "trophy", "follows": [{ "kind": "topic", "ref": "futbol" }] },
+    { "id": "teknoloji", "tr": "Teknoloji & AI", "en": "Tech & AI", "icon": "cpu", "follows": [{ "kind": "category", "ref": "teknoloji" }, { "kind": "topic", "ref": "yapay-zeka" }] },
+    { "id": "saglik", "tr": "Sağlık", "en": "Health", "icon": "heart-pulse", "follows": [{ "kind": "topic", "ref": "saglik" }] },
+    { "id": "egitim", "tr": "Eğitim", "en": "Education", "icon": "graduation-cap", "follows": [{ "kind": "topic", "ref": "egitim" }, { "kind": "topic", "ref": "universite" }] },
+    { "id": "turizm", "tr": "Turizm", "en": "Tourism", "icon": "palm-tree", "follows": [{ "kind": "topic", "ref": "turizm" }] },
+    { "id": "magazin", "tr": "Magazin", "en": "Entertainment", "icon": "sparkles", "follows": [{ "kind": "category", "ref": "magazin" }] },
+    { "id": "yasam", "tr": "Yaşam", "en": "Life", "icon": "heart-pulse", "follows": [{ "kind": "category", "ref": "yasam" }] },
+    { "id": "dunya", "tr": "Dünya", "en": "World", "icon": "globe", "follows": [{ "kind": "category", "ref": "dunya" }] },
+    { "id": "trafik", "tr": "Trafik & ulaşım", "en": "Traffic & transport", "icon": "map-pin", "follows": [{ "kind": "topic", "ref": "trafik" }, { "kind": "topic", "ref": "ulasim" }] },
+    { "id": "cevre", "tr": "Çevre & tarım", "en": "Environment & farming", "icon": "palm-tree", "follows": [{ "kind": "topic", "ref": "cevre" }, { "kind": "topic", "ref": "tarim" }] }
+  ],
+  "packages": [
+    {
+      "id": "kibris-gundemi", "tr": "Kıbrıs gündemi", "en": "Cyprus headlines", "icon": "newspaper", "category": "gundem", "featured": true,
+      "descriptionTr": "Günün öne çıkan haberleri: ada genelindeki başlıca gazete ve portallar, asayiş, belediye ve trafik gelişmeleri.",
+      "descriptionEn": "The day's top stories from the island's main papers and portals, plus public safety, municipal and traffic news.",
+      "sources": ["yeniduzen", "kibris-postasi", "kibrisin-sesi", "haberkibris", "kibris-gazetesi", "tak", "bugun-kibris", "halkin-sesi"],
+      "topics": ["asayis", "belediye", "trafik"], "categories": ["gundem"], "districts": []
+    },
+    {
+      "id": "ekonomi-tl-sterlin", "tr": "Ekonomi & TL/Sterlin", "en": "Economy, TL & sterling", "icon": "trending-up", "category": "ekonomi", "featured": true,
+      "descriptionTr": "TL, sterlin ve euro kurları, altın, borsa ve KKTC ekonomisi: tek paketle takip edin.",
+      "descriptionEn": "TL, sterling and euro rates, gold, markets and the KKTC economy in one package.",
+      "sources": ["ekonomim", "bloomberg-ht", "kibris-manset", "yeniduzen"],
+      "topics": ["doviz", "altin", "borsa"], "categories": ["ekonomi"], "districts": []
+    },
+    {
+      "id": "spor", "tr": "Spor", "en": "Sports", "icon": "trophy", "category": "spor", "featured": true,
+      "descriptionTr": "KTFF, Süper Lig ve basketbol: maç sonuçları, transfer ve federasyon haberleri.",
+      "descriptionEn": "Football federation news, results and basketball.",
+      "sources": ["ktff", "kibris-genc-tv", "kibris-gazetesi", "bugun-kibris"],
+      "topics": ["futbol", "basketbol"], "categories": ["spor"], "districts": []
+    },
+    {
+      "id": "teknoloji-ai", "tr": "Teknoloji & AI", "en": "Tech & AI", "icon": "cpu", "category": "teknoloji", "featured": false,
+      "descriptionTr": "Yapay zeka, bilim ve teknoloji haberleri; üniversite ve araştırma kaynaklarıyla.",
+      "descriptionEn": "AI, science and technology news with university and research sources.",
+      "sources": ["metu-ncc", "lefke-avrupa-universitesi", "kibtek"],
+      "topics": ["yapay-zeka"], "categories": ["teknoloji"], "districts": []
+    },
+    {
+      "id": "saglik", "tr": "Sağlık", "en": "Health", "icon": "heart-pulse", "category": "yasam", "featured": false,
+      "descriptionTr": "Sağlık haberleri, resmi duyurular ve nöbetçi eczane gelişmeleri.",
+      "descriptionEn": "Health news and official announcements.",
+      "sources": ["kktc-enformasyon-dairesi", "kibris-postasi", "yeniduzen"],
+      "topics": ["saglik"], "categories": [], "districts": []
+    },
+    {
+      "id": "egitim-universiteler", "tr": "Eğitim & Üniversiteler", "en": "Education & universities", "icon": "graduation-cap", "category": "yasam", "featured": true,
+      "descriptionTr": "Milli Eğitim duyuruları, üniversite haberleri ve sınav takvimi.",
+      "descriptionEn": "Ministry of education announcements and university news.",
+      "sources": ["kktc-milli-egitim-bakanligi", "akun", "metu-ncc", "lefke-avrupa-universitesi", "arucad"],
+      "topics": ["egitim", "universite"], "categories": [], "districts": []
+    },
+    {
+      "id": "turizm", "tr": "Turizm", "en": "Tourism", "icon": "palm-tree", "category": "yasam", "featured": false,
+      "descriptionTr": "Otel, havalimanı, feribot ve turizm sezonu haberleri; İngilizce kaynaklar dahil.",
+      "descriptionEn": "Hotels, airports, ferries and the tourism season, including English-language sources.",
+      "sources": ["cyprus-today", "cyprus-mail", "cyprus-scene", "girne-belediyesi"],
+      "topics": ["turizm", "ulasim"], "categories": [], "districts": []
+    },
+    {
+      "id": "magazin", "tr": "Magazin", "en": "Entertainment", "icon": "sparkles", "category": "magazin", "featured": false,
+      "descriptionTr": "Ünlüler, etkinlikler, konserler ve adanın sosyal hayatı.",
+      "descriptionEn": "Celebrities, events, concerts and island social life.",
+      "sources": ["kibris-genc-tv", "cyprus-scene", "arucad"],
+      "topics": [], "categories": ["magazin"], "districts": []
+    },
+    {
+      "id": "dunya", "tr": "Dünya", "en": "World", "icon": "globe", "category": "dunya", "featured": false,
+      "descriptionTr": "Dünyadan ve Kıbrıs'ı ilgilendiren uluslararası haberler.",
+      "descriptionEn": "International news with a Cyprus angle.",
+      "sources": ["cyprus-mail", "financial-mirror"],
+      "topics": [], "categories": ["dunya"], "districts": []
+    },
+    {
+      "id": "secim", "tr": "Seçim", "en": "Elections", "icon": "vote", "category": "siyaset", "featured": true,
+      "descriptionTr": "Seçim takvimi, adaylar ve resmi açıklamalar. Seçim döneminde haberler tarafsız başlıklarla sunulur.",
+      "descriptionEn": "Election calendar, candidates and official statements, shown with neutral headlines.",
+      "sources": ["kktc-cumhurbaskanligi", "pio-kktc-en", "yeniduzen", "kibrisin-sesi"],
+      "topics": ["secim"], "categories": ["siyaset"], "districts": []
+    },
+    {
+      "id": "yerel-yonetim", "tr": "Yerel yönetimler", "en": "Local government", "icon": "building", "category": "yasam", "featured": false,
+      "descriptionTr": "Belediyelerin duyuruları: su, elektrik, çöp, yol çalışmaları.",
+      "descriptionEn": "Municipal announcements: water, power, waste and roadworks.",
+      "sources": ["gazimagusa-belediyesi", "girne-belediyesi", "kibtek"],
+      "topics": ["belediye", "elektrik", "cevre"], "categories": [], "districts": []
+    },
+    {
+      "id": "cyprus-english", "tr": "İngilizce Kıbrıs", "en": "Cyprus in English", "icon": "languages", "category": "gundem", "featured": false,
+      "descriptionTr": "Adayı İngilizce izleyin: yerel ve uluslararası İngilizce kaynaklar.",
+      "descriptionEn": "Follow the island in English.",
+      "sources": ["cyprus-mail", "cyprus-today", "pio-kktc-en", "financial-mirror", "cyprus-scene"],
+      "topics": [], "categories": [], "districts": []
+    },
+    {
+      "id": "bolge-lefkosa", "tr": "Lefkoşa", "en": "Nicosia", "icon": "map-pin", "category": "gundem", "featured": false,
+      "descriptionTr": "Başkentten yerel haberler.", "descriptionEn": "Local news from the capital.",
+      "sources": ["lefkosa-haber"], "topics": ["lefkosa", "degirmenlik"], "categories": [], "districts": ["lefkosa"]
+    },
+    {
+      "id": "bolge-girne", "tr": "Girne & çevresi", "en": "Kyrenia & around", "icon": "map-pin", "category": "gundem", "featured": false,
+      "descriptionTr": "Girne, Lapta, Alsancak ve çevresinden haberler.", "descriptionEn": "News from Kyrenia, Lapta and Alsancak.",
+      "sources": ["girne-belediyesi"], "topics": ["girne", "lapta", "alsancak"], "categories": [], "districts": ["girne"]
+    },
+    {
+      "id": "bolge-gazimagusa", "tr": "Gazimağusa", "en": "Famagusta", "icon": "map-pin", "category": "gundem", "featured": false,
+      "descriptionTr": "Gazimağusa ve Geçitkale'den haberler.", "descriptionEn": "News from Famagusta and Lefkoniko.",
+      "sources": ["gazimagusa-belediyesi"], "topics": ["gazimagusa", "gecitkale"], "categories": [], "districts": ["gazimagusa"]
+    },
+    {
+      "id": "bolge-guzelyurt-lefke", "tr": "Güzelyurt & Lefke", "en": "Morphou & Lefke", "icon": "map-pin", "category": "gundem", "featured": false,
+      "descriptionTr": "Batı kıyısından haberler.", "descriptionEn": "News from the west coast.",
+      "sources": ["lefke-avrupa-universitesi"], "topics": ["guzelyurt", "lefke"], "categories": [], "districts": ["guzelyurt", "lefke"]
+    },
+    {
+      "id": "bolge-iskele-karpaz", "tr": "İskele & Karpaz", "en": "Iskele & Karpaz", "icon": "map-pin", "category": "gundem", "featured": false,
+      "descriptionTr": "İskele, Tatlısu ve Dipkarpaz'dan haberler.", "descriptionEn": "News from Iskele and the Karpaz.",
+      "sources": [], "topics": ["iskele", "tatlisu", "dipkarpaz"], "categories": [], "districts": ["iskele"]
+    }
+  ]
+}

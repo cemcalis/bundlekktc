@@ -1,0 +1,47 @@
+name: Release Web
+# MANUAL, independent of the mobile apps. Builds + smokes api and web, builds both Docker images, pushes them to GHCR,
+# and (optional) deploys over SSH with compose. Secrets for deploy only: DEPLOY_HOST, DEPLOY_USER, DEPLOY_SSH_KEY, DEPLOY_PATH.
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: Public domain, no scheme (release summary and compose hint; origin is runtime ADA_PUBLIC_URL)
+        required: true
+      tag:
+        description: Image tag (e.g. 1.0.0)
+        required: true
+      deploy:
+        description: Deploy to the VPS over SSH after pushing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Lint, build, smoke, docker build
+        run: node scripts/release-web.mjs --domain "${{ inputs.domain }}" --tag "${{ inputs.tag }}" --push-prefix ghcr.io/${{ github.repository_owner }}/ada
+      - name: Push images to GHCR
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          for s in api web; do docker push "ghcr.io/${{ github.repository_owner }}/ada-$s:${{ inputs.tag }}"; done
+      - name: Deploy over SSH
+        if: ${{ inputs.deploy }}
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          install -m 600 /dev/null key && echo "$KEY" > key
+          ssh -i key -o StrictHostKeyChecking=accept-new "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}" \
+            "cd ${{ secrets.DEPLOY_PATH }} && git pull --ff-only && docker compose -f deploy/docker-compose.yml --env-file deploy/.env.production up -d --build"

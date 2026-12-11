@@ -1,0 +1,33 @@
+# deps / build output
+node_modules/
+.pnpm-store/
+dist/
+build/
+.next/
+.next-*/
+.expo/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# local state (never commit)
+.env
+.env.*
+!.env.example
+.locks/
+.tmp/
+apps/api/data/*.db
+apps/api/data/*.db-wal
+apps/api/data/*.db-shm
+apps/api/data/cache/
+apps/mobile/ios/
+apps/mobile/android/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+dist-native/

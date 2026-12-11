@@ -1,0 +1,21 @@
+{
+  "district": "lefkosa",
+  "date": "2026-11-26",
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "method": "kktc-dib-official",
+  "times": {
+    "imsak": "05:21",
+    "gunes": "06:50",
+    "ogle": "11:42",
+    "ikindi": "14:27",
+    "aksam": "16:31",
+    "yatsi": "17:55"
+  },
+  "next": {
+    "name": "ikindi",
+    "at": "2026-11-26T12:27:00.000Z"
+  }
+}

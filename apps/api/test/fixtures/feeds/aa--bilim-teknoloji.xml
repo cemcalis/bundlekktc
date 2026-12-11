@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>tr</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4141384</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-bilisim-vadisi-ekol-42-yazilim-okulu-egitim-yolculugunu-sirkecide-surdurecek/4141384</link>
+      <title>Bakan Kacır:  Bilişim Vadisi Ekol 42 Yazılım Okulu eğitim yolculuğunu Sirkeci'de sürdürecek</title>
+      <description>Sanayi ve Teknoloji Bakanı Kacır, Bilişim Vadisi Ekol 42 Yazılım Okulunun eğitim yolculuğunu Sirkeci'de sürdüreceğini, teknoloji girişimlerine ev sahipliği yapacak GO Girişim Ofislerinden birinin de burada hayata geçtiğini belirtti.</description>
+      <pubDate>Sat, 28 Nov 2026 15:26:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_c31077c1385910788d2267a9f4c93fec.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141294</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-dunyanin-dort-bir-yanindan-380-bin-uluslararasi-ogrencimiz-turkiyede-yuksekogrenim-goruyor/4141294</link>
+      <title>Bakan Kacır: Dünyanın dört bir yanından 380 bin uluslararası öğrencimiz Türkiye'de yükseköğrenim görüyor</title>
+      <description>Sanayi ve Teknoloji Bakanı Kacır, "Orta Asya'dan Balkanlar'a, Kafkasya'dan Afrika'ya, Orta Doğu'dan Asya'ya dünyanın dört bir yanından 380 bin uluslararası öğrencimiz Türkiye'de yükseköğrenim görüyor." dedi.</description>
+      <pubDate>Sat, 28 Nov 2026 13:00:32 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_756f8b94e3ca9e947f5b2e4c841ffc37.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141266</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-antidot-elektronik-destek-podu-havada-10-bin-saati-asti/4141266</link>
+      <title>ASELSAN'ın ANTIDOT Elektronik Destek Podu havada 10 bin saati aştı</title>
+      <description>ASELSAN tarafından geliştirilen ANTIDOT 2ES Elektronik Destek Podu, 10 bin saati aşkın uçuş süresine ulaştı.</description>
+      <pubDate>Sat, 28 Nov 2026 12:14:14 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_c7ec1d3f615edca168e84eeca872d475.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141236</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/deprem-enkazindan-yayilan-tozlar-bilimsel-arastirmaya-konu-oldu/4141236</link>
+      <title>Deprem enkazından yayılan tozlar bilimsel araştırmaya konu oldu</title>
+      <description>Harran Üniversitesi öncülüğündeki bilimsel araştırmada, 6 Şubat 2023'teki Kahramanmaraş merkezli depremlerin ardından enkaz kaldırma çalışmaları sırasında havaya karışan solunabilir tozların içeriği incelendi.</description>
+      <pubDate>Sat, 28 Nov 2026 11:38:46 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_f5247b4e57ef69400ad6e898d34f9ce9.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141189</guid>
+      <link>https://www.aa.com.tr/tr/bilim-teknoloji/garsonlarin-yeni-mesai-arkadasi-yapay-zekali-yerli-robot-is-basinda/4141189</link>
+      <title>Garsonların yeni mesai arkadaşı yapay zekalı yerli robot iş başında</title>
+      <description>Erzurum Teknik Üniversitesi'nde (ETÜ) geliştirilen, restoranlarda servis yapıp bulaşıkları taşıyan, müşterilerin doğum günlerini kutlayıp evlilik tekliflerine eşlik eden yapay zeka destekli robot, seri üretim aşamasına geldi.</description>
+      <pubDate>Sat, 28 Nov 2026 11:06:53 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_83ff0d7f227b358f30c780f626e88cbc.jpg</image>
+    </item>
+  </channel>
+</rss>

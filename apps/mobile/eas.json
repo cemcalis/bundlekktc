@@ -1,0 +1,78 @@
+{
+  "cli": { "version": ">= 16.0.0", "appVersionSource": "remote", "requireCommit": false },
+  "build": {
+    "base": {
+      "node": "24.12.0",
+      "env": { "EXPO_NO_TELEMETRY": "1" }
+    },
+    "development": {
+      "extends": "base",
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development",
+      "env": { "APP_VARIANT": "development" },
+      "ios": { "simulator": true },
+      "android": { "buildType": "apk" }
+    },
+    "preview": {
+      "extends": "base",
+      "distribution": "internal",
+      "channel": "preview",
+      "env": {
+        "APP_VARIANT": "preview",
+        "EXPO_PUBLIC_API_URL": "https://api-staging.adahaber.example",
+        "EXPO_PUBLIC_SITE_URL": "https://staging.adahaber.example"
+      },
+      "android": { "buildType": "apk" }
+    },
+    "production": {
+      "extends": "base",
+      "autoIncrement": true,
+      "channel": "production",
+      "env": {
+        "APP_VARIANT": "production",
+        "EXPO_PUBLIC_API_URL": "https://api.adahaber.example",
+        "EXPO_PUBLIC_SITE_URL": "https://adahaber.example"
+      },
+      "android": { "buildType": "app-bundle" }
+    },
+    "android-preview": {
+      "extends": "preview",
+      "distribution": "internal",
+      "android": { "buildType": "apk", "image": "latest" }
+    },
+    "android-production": {
+      "extends": "production",
+      "android": { "buildType": "app-bundle", "image": "latest" }
+    },
+    "ios-preview": {
+      "extends": "preview",
+      "distribution": "internal",
+      "ios": { "simulator": false, "image": "latest" }
+    },
+    "ios-production": {
+      "extends": "production",
+      "ios": { "image": "latest" }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": { "ascAppId": "0000000000", "appleTeamId": "XXXXXXXXXX" },
+      "android": {
+        "serviceAccountKeyPath": "./secrets/play-service-account.json",
+        "track": "internal",
+        "releaseStatus": "draft"
+      }
+    },
+    "android-production": {
+      "android": {
+        "serviceAccountKeyPath": "./secrets/play-service-account.json",
+        "track": "internal",
+        "releaseStatus": "draft"
+      }
+    },
+    "ios-production": {
+      "ios": { "ascAppId": "0000000000", "appleTeamId": "XXXXXXXXXX" }
+    }
+  }
+}

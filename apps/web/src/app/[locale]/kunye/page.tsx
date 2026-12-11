@@ -1,0 +1,17 @@
+import { setRequestLocale } from "next-intl/server";
+import { asLocale } from "@/features/common/locale";
+import { LegalPage, legalMetadataInput } from "@/features/legal/LegalPage";
+import { buildMetadata } from "@/lib/seo/metadata";
+
+type Props = PageProps<"/[locale]/kunye">;
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  return buildMetadata({ ...legalMetadataInput("kunye", locale), path: "/kunye", locale, indexable: true });
+}
+
+export default async function Page({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(asLocale(locale));
+  return <LegalPage slug="kunye" locale={locale} />;
+}

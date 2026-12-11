@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["{{env "APPLE_TEAM_ID"}}.{{env "IOS_BUNDLE_ID"}}"],
+        "components": [
+          { "/": "/haber/*" },
+          { "/": "/gundem/*" },
+          { "/": "/siyaset/*" },
+          { "/": "/ekonomi/*" },
+          { "/": "/spor/*" },
+          { "/": "/teknoloji/*" },
+          { "/": "/yasam/*" },
+          { "/": "/magazin/*" },
+          { "/": "/dunya/*" },
+          { "/": "/rehber" },
+          { "/": "/rehber/*" }
+        ]
+      }
+    ]
+  }
+}

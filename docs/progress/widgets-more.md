@@ -1,0 +1,11 @@
+# widgets-more progress (resumable)
+- [x] API: /v1/widget/top and alias /v1/widget, ?kind=top|trending|popular|updates|markets, `briefing` ada://ozet, widget-markets.ts (reads rehber snapshots, never invents), +5 tests (feed 28 green, tsc ok, biome ok)
+- [ ] Android: 5 new widgets (Trending, Popular, Updates, Card, List) + Markets
+- [ ] iOS: Markets + briefing variants (lock screen / StandBy)
+- [ ] prebuild/gradle/xcodebuild/emulator screenshots, docs/WIDGETS.md
+- [x] Android code written (Widgets.kt, 6 receivers, layouts, strings); next: prebuild+gradle+emulator
+- [x] API kind=briefing (widget-briefing.ts, 29 feed tests). gradle assembleDebug OK with 6 new Android widgets. Next: emulator ada_pixel port 5560, screenshots; iOS markets/briefing widgets
+- [x] iOS Markets.swift (markets+briefing widgets, lock/standby, brief buttons in Views.swift) xcodebuild -target AdaWidget BUILD SUCCEEDED (pods not installed so scheme build fails on Podfile.lock, target build fine). Next: android emulator screenshots, iOS ImageRenderer harness, docs
+- [x] Android widgets verified on ada_pixel (Markets, Trending, Updates, Popular, Card, Headlines) w/ real local API fetch; remaining: light/dark samples, iOS harness, docs, tsc/vitest/biome
+- [x] Android screenshots light+dark in docs/design/samples/widget-android-{markets,trending,updates,popular,card,headlines}-*.png; emulator+api stopped. Resize drag NOT proven. Next: iOS harness render, docs/WIDGETS.md, tsc/vitest/biome/check:colors, DEVIATIONS
+- [x] iOS harness renders + xcodebuild widget target OK, docs/WIDGETS.md + DEVIATIONS updated. tsc (api, mobile) ok, vitest api 1101 / mobile 151, biome, check:colors OK. DONE except unproven items listed in docs/WIDGETS.md.

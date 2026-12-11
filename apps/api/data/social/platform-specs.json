@@ -1,0 +1,42 @@
+{
+  "fetchedAt": "2026-11-27",
+  "graphApiVersion": "v27.0",
+  "note": "Values copied from the official Meta developer pages on the fetch date. Re-check before changing limits in code.",
+  "instagram": {
+    "source": "https://developers.facebook.com/docs/instagram-platform/content-publishing (page updated 2026-10-20)",
+    "host": "graph.facebook.com (Facebook Login) / graph.instagram.com (Instagram Login)",
+    "endpoints": {
+      "container": "POST /{ig-user-id}/media (image_url, caption, media_type=STORIES|CAROUSEL|REELS|VIDEO, is_carousel_item, is_ai_generated)",
+      "publish": "POST /{ig-user-id}/media_publish (creation_id)",
+      "status": "GET /{container-id}?fields=status_code",
+      "limit": "GET /{ig-user-id}/content_publishing_limit"
+    },
+    "permissions": ["instagram_basic", "instagram_content_publish", "pages_read_engagement"],
+    "permissionsInstagramLogin": ["instagram_business_basic", "instagram_business_content_publish"],
+    "imageFormat": "JPEG only (no PNG, MPO, JPS); image_url must be publicly reachable (Meta cURLs it)",
+    "limits": { "postsPer24h": 100, "carouselCountsAsOne": true, "carouselMaxItems": 20, "carouselLegacyNote": "the same page also states 50 posts per 24 h in the carousel section; the code enforces the stricter 50", "captionMaxChars": 2200, "hashtagsMax": 30 },
+    "aiLabel": "is_ai_generated=true on the container (on the carousel container only, never on children)",
+    "tokens": "Business Integration System User token or Page/IG user token; Page tokens derived from a long-lived user token do not expire"
+  },
+  "facebook": {
+    "source": "https://developers.facebook.com/docs/pages-api/posts (page updated 2026-04-17)",
+    "endpoints": {
+      "feed": "POST /{page-id}/feed (message, link, published, scheduled_publish_time)",
+      "photo": "POST /{page-id}/photos (url, caption, published)"
+    },
+    "permissions": ["pages_manage_posts", "pages_read_engagement", "pages_manage_engagement", "pages_read_user_engagement"],
+    "scheduling": "scheduled_publish_time between 10 minutes and 30 days from the request",
+    "tokens": "https://developers.facebook.com/docs/facebook-login/guides/access-tokens/get-long-lived (updated 2026-06-30): short-lived tokens last hours, long-lived user tokens about 60 days, long-lived Page tokens have no expiration date",
+    "limits": { "linkPostMessageSoftChars": 600 }
+  },
+  "whatsapp": {
+    "source": "https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-messages (updated 2026-11-04); https://developers.facebook.com/docs/whatsapp/messaging-limits (updated 2026-05-21)",
+    "endpoint": "POST /{phone-number-id}/messages (messaging_product=whatsapp, to, type=text|image|template)",
+    "serviceWindow": "free-form (service) messages only inside a 24 h customer-service window that opens when the user writes; outside it only pre-approved template messages",
+    "optIn": "messages may only be sent to users who opted in",
+    "messagingLimit": "unique recipients outside service windows per moving 24 h: 250 for new portfolios, 2,000 after business verification or the scaling path, then 10,000 / 100,000 / unlimited by automatic scaling",
+    "permissions": ["whatsapp_business_messaging", "whatsapp_business_management"],
+    "webhook": "GET verify (hub.mode, hub.verify_token, hub.challenge) and POST notifications; inbound text STOP/DUR is handled by the engine",
+    "unverifiedByFetch": "image message payload and media upload endpoint follow the same Messages API; the dedicated image-message page was not fetched as text"
+  }
+}

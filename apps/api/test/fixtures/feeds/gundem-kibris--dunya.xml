@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</title>
+    <link>https://www.gundemkibris.com</link>
+    <description>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.gundemkibris.com/rss/dunya" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2025. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:20 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.gundemkibris.com/rss/dunya"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Prens William ve Kate’in kır evine hırsızlık girişimi: İki şüpheli gözaltında]]></title>
+      <link>https://www.gundemkibris.com/prens-william-ve-katein-kir-evine-hirsizlik-girisimi-iki-supheli-gozaltinda</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/prens-william-ve-katein-kir-evine-hirsizlik-girisimi-iki-supheli-gozaltinda" type="application/rss+xml"/>
+      <description><![CDATA[İngiltere polisi, Galler Prensi William ve eşi Kate Middleton’ın Sandringham malikanesindeki kır evine izinsiz girilmesi üzerine iki kişinin gözaltına alındığını açıkladı.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.gundemkibris.com/prens-william-ve-katein-kir-evine-hirsizlik-girisimi-iki-supheli-gozaltinda</guid>
+      <pubDate>Tue, 24 Nov 2026 20:30:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/1103364963-77-2049-1229-1920x0-80-a70a68d08964578d4f4ee7df28f12678jpg.webp" type="image/jpeg" length="37753"/>
+    </item>
+    <item>
+      <title><![CDATA[Nvidia, Jensen Huang'ı CEO'luk görevine yeniden getirdi]]></title>
+      <link>https://www.gundemkibris.com/nvidia-jensen-huangi-ceoluk-gorevine-yeniden-getirdi</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/nvidia-jensen-huangi-ceoluk-gorevine-yeniden-getirdi" type="application/rss+xml"/>
+      <description><![CDATA[ABD merkezli çip üreticisi Nvidia, yabancı bir istihbarat faaliyetinin hedefi olduğu iddialarına ilişkin başlatılan soruşturma devam ederken Jensen Huang'ı şirketin başkanlığına ve üst yöneticilik (CEO) görevine yeniden getirdi.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.gundemkibris.com/nvidia-jensen-huangi-ceoluk-gorevine-yeniden-getirdi</guid>
+      <pubDate>Mon, 23 Nov 2026 23:32:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/thumbs-b-c-c3948c190ae3af483a38e6ae0fe6752f.webp" type="image/jpeg" length="30502"/>
+    </item>
+    <item>
+      <title><![CDATA[ABD'de bir bebek partisinde silahlı saldırıya uğrayan 3 kişi hayatını kaybetti]]></title>
+      <link>https://www.gundemkibris.com/abdde-bir-bebek-partisinde-silahli-saldiriya-ugrayan-3-kisi-hayatini-kaybetti</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/abdde-bir-bebek-partisinde-silahli-saldiriya-ugrayan-3-kisi-hayatini-kaybetti" type="application/rss+xml"/>
+      <description><![CDATA[ABD'nin Ohio eyaletinde bir bebek partisinde (baby shower) silahlı saldırıya uğrayan 3 kişi hayatını kaybetti, 1 kişi yaralandı.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.gundemkibris.com/abdde-bir-bebek-partisinde-silahli-saldiriya-ugrayan-3-kisi-hayatini-kaybetti</guid>
+      <pubDate>Mon, 23 Nov 2026 00:08:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/thumbs-b-c-d82ee93ca58aaf00db58ffbd5853e47b.webp" type="image/jpeg" length="23069"/>
+    </item>
+    <item>
+      <title><![CDATA[Endonezya'da şekerleme fabrikasında çıkan yangın: 3 ölü, 36 kayıp]]></title>
+      <link>https://www.gundemkibris.com/endonezyada-sekerleme-fabrikasinda-cikan-yangin-3-olu-36-kayip</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/endonezyada-sekerleme-fabrikasinda-cikan-yangin-3-olu-36-kayip" type="application/rss+xml"/>
+      <description><![CDATA[Endonezya'nın Banten bölgesinde şekerleme üretim fabrikasında çıkan yangında 3 kişi hayatını kaybetti, 36 işçiye ise ulaşılamadığı duyuruldu.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.gundemkibris.com/endonezyada-sekerleme-fabrikasinda-cikan-yangin-3-olu-36-kayip</guid>
+      <pubDate>Sun, 22 Nov 2026 21:55:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/indonesia-fire-re-2505271.jpg" type="image/jpeg" length="87129"/>
+    </item>
+    <item>
+      <title><![CDATA[Japonya’da yoğun kar yağışı nedeniyle bin 400’den fazla kişi mahsur kaldı]]></title>
+      <link>https://www.gundemkibris.com/japonyada-yogun-kar-yagisi-nedeniyle-bin-400den-fazla-kisi-mahsur-kaldi</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/japonyada-yogun-kar-yagisi-nedeniyle-bin-400den-fazla-kisi-mahsur-kaldi" type="application/rss+xml"/>
+      <description><![CDATA[Japonya’nın Fukuşima eyaletinde yoğun kar yağışı ve devrilen ağaçlar yolları kapattı. Bir köyde 900’ü yerli halk, 500’ü turist olmak üzere bin 400’den fazla kişi mahsur kalırken, 700 hanede elektrik kesintisi yaşandı.]]></description>
+      <category>DÜNYA</category>
+      <guid>https://www.gundemkibris.com/japonyada-yogun-kar-yagisi-nedeniyle-bin-400den-fazla-kisi-mahsur-kaldi</guid>
+      <pubDate>Sat, 21 Nov 2026 23:22:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/v2normalhaberboyutuablonsuzkopyas-2026-11-21t201938029-1795285190.webp" type="image/jpeg" length="54367"/>
+    </item>
+</channel>
+</rss>

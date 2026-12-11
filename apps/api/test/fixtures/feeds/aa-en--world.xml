@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel xmlns:atom="http://www.w3.org/2005/Atom">
+    <title>Anadolu Ajansı Güncel Haberler</title>
+    <link>https://www.aa.com.tr/</link>
+    <description>Türkiye'den ve Dünya'dan Güncel Haberler</description>
+    <language>en</language>
+    <image>
+      <url>https://www.aa.com.tr/images/meta-photo.png</url>
+      <title>Anadolu Ajansı Güncel Haberler</title>
+      <link>https://www.aa.com.tr/</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">4141394</guid>
+      <link>https://www.aa.com.tr/en/africa/fighting-intensifies-between-ethiopian-federal-forces-tigrayan-troops-near-eritrean-border/4141394</link>
+      <title>Fighting intensifies between Ethiopian federal forces, Tigrayan troops near Eritrean border</title>
+      <description>Renewed clashes come amid growing military tensions between Ethiopia and Eritrea</description>
+      <pubDate>Sat, 28 Nov 2026 15:38:29 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_30bf417909fd0df5b3e26b65d12e64fe.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141372</guid>
+      <link>https://www.aa.com.tr/en/middle-east/armed-pirates-reportedly-board-merchant-vessel-in-gulf-of-aden-eu-maritime-security-center/4141372</link>
+      <title>Armed pirates reportedly board merchant vessel in Gulf of Aden: EU maritime security center</title>
+      <description>Crew sheltering in vessel’s secure compartment, no injuries reported; EU naval Operation Atalanta investigating incident</description>
+      <pubDate>Sat, 28 Nov 2026 15:10:57 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_a6f1f004d3b409aab07fd2c8406bee77.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141369</guid>
+      <link>https://www.aa.com.tr/en/middle-east/palestinian-killed-2-others-wounded-in-israel-s-ongoing-ceasefire-violations-in-gaza/4141369</link>
+      <title>Palestinian killed, 2 others wounded in Israel’s ongoing ceasefire violations in Gaza</title>
+      <description>Israeli drone struck courtyard of house near Palestine Stadium with at least one missile, local sources tell Anadolu</description>
+      <pubDate>Sat, 28 Nov 2026 15:07:00 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_e8e395e9d028ce9f0d750a02cb762d37.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141357</guid>
+      <link>https://www.aa.com.tr/en/turkiye/turkiye-s-foreign-minister-urges-muslim-world-to-help-shape-emerging-international-order/4141357</link>
+      <title>Türkiye’s foreign minister urges Muslim world to help shape emerging international order</title>
+      <description>‘If we hesitate and stand still, others will decide our future for us,’ Hakan Fidan says at Al Sharq Forum in Istanbul</description>
+      <pubDate>Sat, 28 Nov 2026 14:44:11 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_8ed2e43e94d0dfd94e33ba1357b6a833.jpg</image>
+    </item>
+<item>
+      <guid isPermaLink="false">4141328</guid>
+      <link>https://www.aa.com.tr/en/africa/central-african-states-bloc-endorses-rwanda-s-withdrawal/4141328</link>
+      <title>Central African States bloc endorses Rwanda’s withdrawal</title>
+      <description>Rwanda announced its exit from bloc last year, citing denial of its right to assume rotating presidency</description>
+      <pubDate>Sat, 28 Nov 2026 13:50:43 +0300</pubDate>
+      <image>https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/28/thumbs_b_c_12ad7f8afb9be7ea79d6a40837082b46.jpg</image>
+    </item>
+  </channel>
+</rss>

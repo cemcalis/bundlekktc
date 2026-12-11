@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Latest News From Euronews | Euronews RSS</title>
+  <link>https://tr.euronews.com</link>
+  <language>tr</language>
+  <description>Latest news from Euronews</description>
+  <copyright>Euronews 2026</copyright>
+  <lastBuildDate>Sat, 28 Nov 2026 13:46:32 +0100</lastBuildDate>
+  <pubDate>Sat, 28 Nov 2026 13:46:32 +0100</pubDate>
+  <ttl>30</ttl>
+  <atom:link href="https://tr.euronews.com/rss" rel="self" type="application/rss+xml"/>
+  <image>
+   <url>https://tr.euronews.com/images/logos/euronews_flatblue.png</url>
+   <title>Latest News From Euronews | Euronews RSS</title>
+   <link>https://tr.euronews.com</link>
+  </image>
+  <item>
+   <title>Antik Mısır'ın kedilerinin karanlık geçmişi: Aslında eziyet mi gördüler? </title>
+   <link>https://tr.euronews.com/2026/11/28/antik-misirin-kedilerinin-karanlik-gecmisi-aslinda-eziyet-mi-gorduler</link>
+   <guid>https://tr.euronews.com/2026/11/28/antik-misirin-kedilerinin-karanlik-gecmisi-aslinda-eziyet-mi-gorduler</guid>
+   <pubDate>Sat, 28 Nov 2026 13:46:32 +0100</pubDate>
+   <description>Antik Mısır'dan günümüze ulaşan 131 kedi kafatasını inceleyen bilim insanları, hayvanların yüzde 62'sinde hastalık veya yaralanma izleri tespit etti. Bulgular, dini ritüeller için mumyalanan kedilerin bazılarının sağlıksız koşullarda tutulmuş ve fiziksel şiddete maruz kalmış olabileceğini gösteriyor</description>
+  </item>
+<item>
+   <title>ABD ordusundan siber saldırı iddialarına yanıt: 'Sistemler güvenli'</title>
+   <link>https://tr.euronews.com/2026/11/28/abd-ordusundan-siber-saldiri-iddialarina-yanit-sistemler-guvenli</link>
+   <guid>https://tr.euronews.com/2026/11/28/abd-ordusundan-siber-saldiri-iddialarina-yanit-sistemler-guvenli</guid>
+   <pubDate>Sat, 28 Nov 2026 13:13:14 +0100</pubDate>
+   <description>ABD ordusu, Hava Kuvvetlerine ait Cloud One platformuna sızıldığı yönündeki haberlerin ardından sistemin güvenli olduğunu açıkladı. Ancak siber saldırı iddiasını reddetmedi.</description>
+  </item>
+<item>
+   <title>Avustralya'nın Victoria eyaletinde seçim: 12 yıllık İşçi Partisi iktidarı sona erebilir</title>
+   <link>https://tr.euronews.com/2026/11/28/avustralyanin-victoria-eyaletinde-secim-12-yillik-isci-partisi-iktidari-sona-erebilir</link>
+   <guid>https://tr.euronews.com/2026/11/28/avustralyanin-victoria-eyaletinde-secim-12-yillik-isci-partisi-iktidari-sona-erebilir</guid>
+   <pubDate>Sat, 28 Nov 2026 13:03:50 +0100</pubDate>
+   <description>Victoria eyaletindeki seçimlerin, 12 yıldır bölgeyi yöneten Başbakan Anthony Albanese'in İşçi Partisi'ne (Labor) darbe vurması ve muhafazakârların iktidara gelmesinin önünü açması bekleniyor.</description>
+  </item>
+<item>
+   <title>‘Ailem Güvende’ soruşturması: 70 kişi gözaltına alındı</title>
+   <link>https://tr.euronews.com/2026/11/28/ailem-guvende-sorusturmasi-70-kisi-gozaltina-alindi</link>
+   <guid>https://tr.euronews.com/2026/11/28/ailem-guvende-sorusturmasi-70-kisi-gozaltina-alindi</guid>
+   <pubDate>Sat, 28 Nov 2026 11:46:53 +0100</pubDate>
+   <description>‘Ailem Güvende' soruşturma kapsamında sosyal medya paylaşımları gerekçe gösterilerek 77 kişi hakkında daha gözaltı kararı çıkarıldı. Ankara merkezli 31 ilde düzenlenen operasyonlarda 70 kişi gözaltına alındı.</description>
+  </item>
+<item>
+   <title>Meksika'dan ABD'ye 'kartel ihbar hattı' tepkisi: Egemenliğe müdahale</title>
+   <link>https://tr.euronews.com/2026/11/28/meksikadan-abdye-kartel-ihbar-hatti-tepkisi-egemenlige-mudahale</link>
+   <guid>https://tr.euronews.com/2026/11/28/meksikadan-abdye-kartel-ihbar-hatti-tepkisi-egemenlige-mudahale</guid>
+   <pubDate>Sat, 28 Nov 2026 10:33:32 +0100</pubDate>
+   <description>Meksika Devlet Başkanı Claudia Sheinbaum, uyuşturucu kartellerine ilişkin ihbarların iletilmesi amacıyla ABD tarafından kurulan hattı cuma günü yabancı müdahalesi olarak nitelendirerek kınadı.</description>
+  </item>
+ </channel>
+</rss>

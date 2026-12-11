@@ -1,0 +1,14 @@
+# ios-native progress (2026-12-01)
+- Env: Xcode 27.2 (27B52), dev dir /Applications/Xcode.app/Contents/Developer, first-launch OK. Runtime iOS 27.2 (2 variants). No CocoaPods at start; brew install cocoapods started (log .tmp/ios-native/brew.log).
+- Simulator: own device "ada-ios-native" (clone iPhone 18 Pro) so the pre-booted iPhone 18 Pro Max (not mine) is untouched.
+- TODO: pods -> prebuild -> xcodebuild Debug -> seeded API + Metro -> screenshots -> iPad/RTL -> Release build -> docs/RELEASE-IOS.md update (it still says Xcode not installed).
+- [x] CocoaPods 1.17 via brew; expo prebuild --platform ios (APP_VARIANT=development) + pod install OK; xcodebuild Debug (iPhone 18 Pro sim, iOS 27.2) BUILD SUCCEEDED; Release (simulator, 95 MB .app, Hermes JS embedded) BUILD SUCCEEDED.
+- Debug run needed `defaults write <bundle> RCT_jsLocation localhost:<metro port>` (RCT_METRO_PORT not baked); Metro 5612 + API 5611 (temp DB .tmp/ios-native/ada.db). Both stopped.
+- Input tools (iOS simulator control, computer-use) NOT granted -> no taps. simctl openurl shows a system "Open in Ada?" dialog that only a tap dismisses. Workaround: QA-only remote navigator (src/lib/QaRemote.tsx, active only with EXPO_PUBLIC_QA=1) polls Documents/qa-route.txt; .tmp/ios-native/nav.sh writes route + screenshots.
+- [x] Samples docs/design/samples/ios-{feed,story,kisa,store,rehber,games,ben,onboarding,kesfet,ara}-{light,dark}.png (Release, iOS 27.2, Liquid Glass tab bar/chips render).
+- [x] Fix: Story hero status bar unreadable (dark icons on dark scrim in light theme) -> HeroStatusBar in StoryScreen.
+- [x] Dynamic Type accessibility-XL + increase contrast checked on feed/Ben (layout holds, bar becomes opaque).
+- [x] RTL (simulator ar_SA, relaunch): feed/story/Ben mirrored correctly (samples ios-rtl-*). iPad Pro 11 (M5): two-column feed/Rehber, floating bar (samples ios-ipad-*).
+- [x] scripts/release-ios.mjs --simulator verified end to end (prebuild --clean, pods, Release xcodebuild, BUILD SUCCEEDED); RELEASE-IOS.md section 0 + DEVIATIONS updated. tsc, vitest 85, biome, check:colors, check:logical-native, test:scripts 24 green.
+- Not verified: taps/swipes/keyboard/haptics/morph/sheet/mini-player (no input tool), reduce-transparency (could not toggle via simctl; increase-contrast bar looked opaque), Debug perf/60 fps, physical device, signing/TestFlight. Kısa swipes, games play screens not exercised.
+- Cleanup done: API, Metro stopped; own simulators deleted. Pre-booted iPhone 18 Pro Max (not mine) untouched.

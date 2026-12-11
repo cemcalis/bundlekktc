@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "id": "01JD8Z3Q6M7V9X2K4P5R8T0WYA",
+      "shortId": "k3f9a2xq",
+      "slug": "girne-sahil-yolu-calismasi",
+      "path": "/haber/girne-sahil-yolu-calismasi-k3f9a2xq",
+      "category": "gundem",
+      "region": "kktc",
+      "headline": {
+        "text": "Girne’de sahil yolu çalışması bu hafta tamamlanıyor",
+        "original": "Girne sahil yolunda çalışma sona eriyor!",
+        "isAi": true
+      },
+      "teaser": "Belediye açıklamasına göre sahil yolundaki asfalt çalışması cuma gününe kadar bitecek.",
+      "image": {
+        "src": "/v1/img/abc123/800.webp?sig=deadbeef",
+        "srcset": "/v1/img/abc123/400.webp?sig=a 400w, /v1/img/abc123/800.webp?sig=b 800w",
+        "width": 800,
+        "height": 450,
+        "thumbhash": "1QcSHQRnh493V4dIh4eXh1h4kJUI",
+        "dominantColor": null,
+        "alt": "Girne limanı",
+        "credit": "Örnek Gazete",
+        "sensitive": false
+      },
+      "sourceCount": 3,
+      "articleCount": 3,
+      "sources": [
+        {
+          "id": "demo-gazete",
+          "name": "Örnek Gazete",
+          "shortName": "Örnek Gazete",
+          "logoUrl": null,
+          "kind": "newspaper"
+        },
+        {
+          "id": "demo-portal",
+          "name": "Örnek Portal",
+          "shortName": "Örnek Portal",
+          "logoUrl": null,
+          "kind": "newspaper"
+        }
+      ],
+      "firstReporter": {
+        "id": "demo-gazete",
+        "name": "Örnek Gazete",
+        "shortName": "Örnek Gazete",
+        "logoUrl": null,
+        "kind": "newspaper"
+      },
+      "firstPublishedAt": "2026-11-26T08:15:00.000Z",
+      "updatedAt": "2026-11-26T09:40:00.000Z",
+      "districts": [
+        "girne"
+      ],
+      "topics": [
+        {
+          "slug": "girne",
+          "kind": "place",
+          "name": "Girne",
+          "path": "/konu/girne"
+        }
+      ],
+      "leadArticlePath": "/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4",
+      "heat": 72,
+      "flags": {
+        "breaking": false,
+        "featured": true,
+        "updated": true,
+        "sensitive": null,
+        "hasAiSummary": true,
+        "election": false
+      },
+      "reason": {
+        "kind": "follow-district",
+        "label": "İlçeniz: Girne",
+        "ref": "girne"
+      }
+    }
+  ],
+  "nextCursor": "eyJ0IjoxNzk1fQ",
+  "meta": {
+    "kind": "category",
+    "slug": "gundem",
+    "title": "Gündem",
+    "description": "KKTC gündem haberleri.",
+    "path": "/gundem",
+    "total": 120,
+    "seo": {
+      "title": "Gündem haberleri | Ada",
+      "description": "Girne Belediyesi, sahil yolundaki asfalt çalışmasının cuma gününe kadar tamamlanacağını duyurdu.",
+      "canonical": "https://adahaber.example/gundem",
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "indexable": true,
+      "ogImage": "https://adahaber.example/og/a1b2c3d4.png",
+      "hreflang": [
+        {
+          "lang": "tr",
+          "href": "https://adahaber.example/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://adahaber.example/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4"
+        }
+      ]
+    }
+  }
+}

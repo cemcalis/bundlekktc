@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Kıbrıs Türk Haber</title>
+    <link>https://www.kibristurk.com</link>
+    <description>Kıbrıs Türk Haber, en güncel Kıbrıs haberleri, KKTC son dakika haberleri, en son Kıbrıs ve KKTC haberleri için bizi takipte kalın.</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.kibristurk.com/rss/ekonomi" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2024. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:38 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.kibristurk.com/rss/ekonomi"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Borsa günü düşüşle tamamladı]]></title>
+      <link>https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-92</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-92" type="application/rss+xml"/>
+      <description><![CDATA[Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,83 değer kaybederek 10.655,74 puandan tamamladı.]]></description>
+      <category>EKONOMİ</category>
+      <guid>https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-92</guid>
+      <pubDate>Wed, 25 Nov 2026 19:31:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/02/v2borsastanbul-1639409081-1.webp" type="image/jpeg" length="24083"/>
+    </item>
+    <item>
+      <title><![CDATA[Dolar 50,85 TL, Euro 55,65 TL’den İşlem Görüyor]]></title>
+      <link>https://www.kibristurk.com/dolar-5085-tl-euro-5565-tlden-islem-goruyor</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/dolar-5085-tl-euro-5565-tlden-islem-goruyor" type="application/rss+xml"/>
+      <description><![CDATA[KKTC’de serbest piyasada sterlin 66,55 TL, euro 55,65 TL, dolar 50,85 TL’den işlem görüyor.]]></description>
+      <category>EKONOMİ, KIBRIS</category>
+      <guid>https://www.kibristurk.com/dolar-5085-tl-euro-5565-tlden-islem-goruyor</guid>
+      <pubDate>Wed, 25 Nov 2026 10:24:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/01/17695841056211768981557368176889154807417688056108671767944895803176785817049317676857357161767340141688176716541038717669907400671766732466413doviz.jpg" type="image/jpeg" length="53307"/>
+    </item>
+    <item>
+      <title><![CDATA[Borsa günü düşüşle tamamladı]]></title>
+      <link>https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-91</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-91" type="application/rss+xml"/>
+      <description><![CDATA[Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,25 değer kaybederek 10.965,93 puandan tamamladı.]]></description>
+      <category>EKONOMİ</category>
+      <guid>https://www.kibristurk.com/borsa-gunu-dususle-tamamladi-91</guid>
+      <pubDate>Tue, 24 Nov 2026 20:44:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/02/v2borsastanbul-1639409081-1.webp" type="image/jpeg" length="64003"/>
+    </item>
+    <item>
+      <title><![CDATA[Döviz Kurlarında Güncel Alış Ve Satış Fiyatları]]></title>
+      <link>https://www.kibristurk.com/doviz-kurlarinda-guncel-alis-ve-satis-fiyatlari</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/doviz-kurlarinda-guncel-alis-ve-satis-fiyatlari" type="application/rss+xml"/>
+      <description><![CDATA[24 Kasım 2026 saat 08.02 itibarıyla güncellenen döviz kurlarına göre dolar 50,52 TL’den alınırken 50,85 TL’den satılıyor.]]></description>
+      <category>EKONOMİ, KIBRIS</category>
+      <guid>https://www.kibristurk.com/doviz-kurlarinda-guncel-alis-ve-satis-fiyatlari</guid>
+      <pubDate>Tue, 24 Nov 2026 10:36:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2026/01/176915215886817690690097231768981557368176889154807417688056108671767944895803176785817049317676857357161767340141688176716541038717669907400671766732466413doviz.jpg" type="image/jpeg" length="46689"/>
+    </item>
+    <item>
+      <title><![CDATA[Yapay zeka endişeleri küresel piyasalardaki korkuyu canlı tutuyor]]></title>
+      <link>https://www.kibristurk.com/yapay-zeka-endiseleri-kuresel-piyasalardaki-korkuyu-canli-tutuyor</link>
+      <atom:link rel="self" href="https://www.kibristurk.com/yapay-zeka-endiseleri-kuresel-piyasalardaki-korkuyu-canli-tutuyor" type="application/rss+xml"/>
+      <description><![CDATA[Piyasalarda "korku endeksi" olarak bilinen ve S&P 500 Endeksi'ndeki dalgalanmayı gösteren VIX Endeksi, yapay zeka büyümesine ilişkin soru işaretlerinin dünya geneline yayılmasıyla yeniden 30 puanın üzerinde seyretmeye başladı.]]></description>
+      <category>EKONOMİ</category>
+      <guid>https://www.kibristurk.com/yapay-zeka-endiseleri-kuresel-piyasalardaki-korkuyu-canli-tutuyor</guid>
+      <pubDate>Mon, 23 Nov 2026 20:36:00 +0300</pubDate>
+      <enclosure url="https://kibristurkcom.teimg.com/crop/1280x720/kibristurk-com/uploads/2025/12/kuresel-11.png" type="image/jpeg" length="97596"/>
+    </item>
+</channel>
+</rss>

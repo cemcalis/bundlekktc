@@ -1,0 +1,62 @@
+{
+  "locale": "en",
+  "ogLocale": "en_GB",
+  "complete": true,
+  "title": {
+    "article": "{headline} | {brand}",
+    "story": "{headline} | {brand}",
+    "category": "{name} News | {brand}",
+    "topic": "{name} News | {brand}",
+    "district": "{name} News | {brand}",
+    "source": "{name} Headlines | {brand}",
+    "archive": "{name} News Archive | {brand}",
+    "rehber": "{name} | {brand}",
+    "home": "{brand} | Northern Cyprus News, Breaking and Local"
+  },
+  "description": {
+    "category": "{name} news from Northern Cyprus and nearby: the latest developments from every source on one page, with short AI-assisted summaries. {tagline}",
+    "topic": "Latest news on {name}: developments from several sources, AI-assisted summaries and links to the original reports on {brand}. {tagline}",
+    "district": "Latest news and local developments from {name}, with AI-assisted summaries and links to the original reports on {brand}. {tagline}",
+    "source": "Short AI-assisted summaries of the latest stories from {name}, with direct links to the original reports on {brand}. {tagline}",
+    "archive": "Northern Cyprus news archive for {name}: summaries by category and links to the original reports on {brand}. {tagline}",
+    "rehber": "{name}: current, local and verifiable information on {brand}. Sources and the last update time are shown on the page. {tagline}",
+    "home": "Breaking news, headlines and local developments from Northern Cyprus: every source in one feed, with short AI-assisted summaries and direct links to the originals. {tagline}"
+  },
+  "fillers": {
+    "article": [
+      "Source: {source}.",
+      "Find the AI-assisted summary, related developments and a link to the original report on {brand}.",
+      "{tagline}"
+    ],
+    "story": [
+      "A summary of the story compiled from {count} sources, with a timeline and links to each original report on {brand}.",
+      "{tagline}"
+    ]
+  },
+  "labels": {
+    "breadcrumbHome": "Home",
+    "breadcrumbStories": "News",
+    "breadcrumbArchive": "Archive",
+    "breadcrumbTopics": "Topics",
+    "breadcrumbDistricts": "Districts",
+    "breadcrumbSources": "Sources",
+    "breadcrumbRehber": "Guide",
+    "aiAssisted": "AI-assisted summary",
+    "creditText": "Source: {source}. The summary on this page is AI-assisted; the original report was published by the source.",
+    "page": "Page"
+  },
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ]
+}

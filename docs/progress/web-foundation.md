@@ -1,0 +1,13 @@
+# web-foundation progress
+- started: read docs; installing deps
+- deps installed (tokens, fontsource, lucide, motion, tanstack, radix, thumbhash, clsx)
+- plan: fonts+css -> theme -> i18n -> api -> shell -> ui kit -> styleguide -> QA
+- written: fonts, css, theme lib, i18n libs+messages, api layer, ui kit (Button Chip Skeleton Overlay Toast Segmented Tabs RelativeTime Category Art Image SourceBadge AiLabel States Breadcrumbs Pagination Widget), story kit. TODO: shell, layout, ThemeSwitcher, LangSwitcher, styleguide, tests, check script, README, QA
+- shell+layout written; next: typecheck, styleguide, tests, scripts
+- tests (33) + check-logical-props done; next: styleguide + build + QA
+- styleguide written, typecheck ok; next: build + screenshots + polish
+- fixed tslib skipped-optional pnpm quirk via root override tslib=2.8.1 (note in DEVIATIONS)
+- fixed Pagination server/client split (LoadMore.tsx); found tokens.css ";," bug drops light :root -> sync-tokens script
+- screenshots (light/dark/RTL, 390/768/1280) verified; samples saved docs/design/samples/web-foundation-*.png
+- biome clean, README written. remaining: final verify (build + curl) only
+- final verify done: typecheck/test(53)/build ok, curl 200, dark SSR data-theme ok, styleguide 404 in prod; biome clean on my files (remaining errors in web-pages routes)

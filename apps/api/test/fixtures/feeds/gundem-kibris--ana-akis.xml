@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</title>
+    <link>https://www.gundemkibris.com</link>
+    <description>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.gundemkibris.com/rss" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2025. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:13 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.gundemkibris.com/rss"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Lefkoşa’da kadına yönelik şiddete karşı yürüyüş]]></title>
+      <link>https://www.gundemkibris.com/lefkosada-kadina-yonelik-siddete-karsi-yuruyus</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/lefkosada-kadina-yonelik-siddete-karsi-yuruyus" type="application/rss+xml"/>
+      <description><![CDATA[Lefkoşa’da 25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü dolayısıyla düzenlenen yürüyüşte, kadına yönelik şiddetin önlenmesi için etkili politikaların ve koruyucu mekanizmaların hayata geçirilmesi talep edildi.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.gundemkibris.com/lefkosada-kadina-yonelik-siddete-karsi-yuruyus</guid>
+      <pubDate>Wed, 25 Nov 2026 21:11:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/yeni-proje-62.jpg" type="image/jpeg" length="73381"/>
+    </item>
+    <item>
+      <title><![CDATA[Malatya köyü ile Alsancak bölgesinin güney kısımlarında cuma günü elektrik kesintisi]]></title>
+      <link>https://www.gundemkibris.com/malatya-koyu-ile-alsancak-bolgesinin-guney-kisimlarinda-cuma-gunu-elektrik-kesintisi</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/malatya-koyu-ile-alsancak-bolgesinin-guney-kisimlarinda-cuma-gunu-elektrik-kesintisi" type="application/rss+xml"/>
+      <description><![CDATA[Malatya köyü ile Alsancak bölgesinin güney kısımlarında cuma günü elektrik kesintisi olacak.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.gundemkibris.com/malatya-koyu-ile-alsancak-bolgesinin-guney-kisimlarinda-cuma-gunu-elektrik-kesintisi</guid>
+      <pubDate>Wed, 25 Nov 2026 20:03:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2024/06/elektrik28.jpg" type="image/jpeg" length="30035"/>
+    </item>
+    <item>
+      <title><![CDATA[Üstel: Halkımız kopyacılara değil, UBP’ye oy verecek]]></title>
+      <link>https://www.gundemkibris.com/ustel-halkimiz-kopyacilara-degil-ubpye-oy-verecek</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/ustel-halkimiz-kopyacilara-degil-ubpye-oy-verecek" type="application/rss+xml"/>
+      <description><![CDATA[UBP Genel Başkanı ve Başbakan Ünal Üstel, gündeme ilişkin yeni açıklama yaptı. Üstel yaptığı açıklamada, seçim gündemini UBP’nin açıkladığı projelerin, yasa önerilerinin ve reformların belirlediğini söyledi.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.gundemkibris.com/ustel-halkimiz-kopyacilara-degil-ubpye-oy-verecek</guid>
+      <pubDate>Wed, 25 Nov 2026 19:55:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/ustel-24.jpg" type="image/jpeg" length="53932"/>
+    </item>
+    <item>
+      <title><![CDATA[Ekran bağımlılığı cildin yaşlanmasını ve lekelenmeyi hızlandırabiliyor]]></title>
+      <link>https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor" type="application/rss+xml"/>
+      <description><![CDATA[Uzmanlar, ekran bağımlılığının cildin yaşlanmasını ve lekelenmeyi hızlandırabildiğini belirterek, özellikle bazı hastaların güneş ışınları kadar ekran ışıklarından da filtreler yardımıyla korunması gerektiği uyarısında bulundu.]]></description>
+      <category>SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor</guid>
+      <pubDate>Wed, 25 Nov 2026 18:45:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/1795621071010tabletis-gorusmesi-1476061-1.jpg" type="image/jpeg" length="84412"/>
+    </item>
+    <item>
+      <title><![CDATA[Dinleyen, Anlayan ve Çözüm Üreten Siyaset: DP Girne’de]]></title>
+      <link>https://www.gundemkibris.com/dinleyen-anlayan-ve-cozum-ureten-siyaset-dp-girnede</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/dinleyen-anlayan-ve-cozum-ureten-siyaset-dp-girnede" type="application/rss+xml"/>
+      <description><![CDATA[Demokrat Parti Girne İlçe Teşkilatı, milletvekili adayları ve belediye meclis üyesi adaylarının katılımıyla Girne genelinde esnaf ziyaretleri gerçekleştirdi.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.gundemkibris.com/dinleyen-anlayan-ve-cozum-ureten-siyaset-dp-girnede</guid>
+      <pubDate>Wed, 25 Nov 2026 18:43:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/whatsapp-image-2026-11-25-at-174305.jpeg" type="image/jpeg" length="55806"/>
+    </item>
+</channel>
+</rss>

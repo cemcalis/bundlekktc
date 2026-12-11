@@ -1,0 +1,569 @@
+{
+ "locale": "tr",
+ "version": 1,
+ "aiLabel": [
+  "Bu haberin özeti yapay zekâ ile hazırlanmıştır.",
+  "Özet yapay zekâ desteğiyle yazıldı; kaynak bağlantıda.",
+  "AI özeti: kaynağı kontrol etmeyi unutmayın.",
+  "Yapay zekâ özeti. Doğrulamak için kaynağa bakın."
+ ],
+ "emoji": {
+  "policy": "neutral tone; at most one emoji in standard posts; breaking uses only the red dot; digests may use number keycaps; never in obituary, crime or disaster stories",
+  "standard": {
+   "max": 1,
+   "byCategory": {
+    "gundem": "📰",
+    "siyaset": "🏛️",
+    "ekonomi": "📈",
+    "spor": "⚽",
+    "teknoloji": "💡",
+    "yasam": "🌿",
+    "magazin": "🎭",
+    "dunya": "🌍"
+   }
+  },
+  "breaking": {
+   "max": 1,
+   "symbol": "🔴"
+  },
+  "digest": {
+   "numbered": [
+    "1️⃣",
+    "2️⃣",
+    "3️⃣",
+    "4️⃣",
+    "5️⃣"
+   ]
+  },
+  "neverFor": [
+   "obituary",
+   "crime-private",
+   "crime-public",
+   "graphic",
+   "sexual",
+   "minor",
+   "self-harm",
+   "disaster",
+   "health"
+  ]
+ },
+ "length": {
+  "instagram_caption": 2200,
+  "instagram_target": 900,
+  "instagram_story_text": 220,
+  "facebook_post": 600,
+  "whatsapp_message": 900,
+  "whatsapp_digest": 1000,
+  "summaryClamp": 180,
+  "headlineClamp": 140
+ },
+ "hashtags": {
+  "instagram": {
+   "min": 8,
+   "max": 12,
+   "base": [
+    "{brand}"
+   ],
+   "category": {
+    "gundem": [
+     "#KKTC",
+     "#Gündem",
+     "#KıbrısHaber",
+     "#SonDakika",
+     "#KuzeyKıbrıs",
+     "#Haber",
+     "#Lefkoşa",
+     "#Girne",
+     "#Gazimağusa",
+     "#TürkKıbrısHaber"
+    ],
+    "siyaset": [
+     "#KKTC",
+     "#Siyaset",
+     "#Meclis",
+     "#KıbrısHaber",
+     "#Gündem",
+     "#KuzeyKıbrıs",
+     "#Haber",
+     "#Lefkoşa",
+     "#TürkKıbrısHaber",
+     "#Hükümet"
+    ],
+    "ekonomi": [
+     "#KKTC",
+     "#Ekonomi",
+     "#Döviz",
+     "#Piyasa",
+     "#KıbrısHaber",
+     "#Altın",
+     "#TL",
+     "#KuzeyKıbrıs",
+     "#İş",
+     "#Haber"
+    ],
+    "spor": [
+     "#KKTC",
+     "#Spor",
+     "#KıbrısSpor",
+     "#Futbol",
+     "#Basketbol",
+     "#Maç",
+     "#KuzeyKıbrıs",
+     "#SporHaber",
+     "#Lig",
+     "#Haber"
+    ],
+    "teknoloji": [
+     "#KKTC",
+     "#Teknoloji",
+     "#Bilim",
+     "#Yenilik",
+     "#KıbrısHaber",
+     "#KuzeyKıbrıs",
+     "#Üniversite",
+     "#Haber",
+     "#Yapayzeka",
+     "#Dijital"
+    ],
+    "yasam": [
+     "#KKTC",
+     "#Yaşam",
+     "#KıbrısHaber",
+     "#KuzeyKıbrıs",
+     "#Sağlık",
+     "#Eğitim",
+     "#Çevre",
+     "#Haber",
+     "#Lefkoşa",
+     "#Girne"
+    ],
+    "magazin": [
+     "#KKTC",
+     "#Kültür",
+     "#Sanat",
+     "#Magazin",
+     "#Festival",
+     "#Konser",
+     "#KıbrısHaber",
+     "#KuzeyKıbrıs",
+     "#Etkinlik",
+     "#Haber"
+    ],
+    "dunya": [
+     "#Dünya",
+     "#SonDakika",
+     "#Haber",
+     "#Gündem",
+     "#KKTC",
+     "#KıbrısHaber",
+     "#Dünyadan",
+     "#DışHaber",
+     "#Uluslararası",
+     "#KuzeyKıbrıs"
+    ]
+   },
+   "district": {
+    "lefkosa": [
+     "#Lefkoşa",
+     "#Lefkosa",
+     "#LefkoşaHaber"
+    ],
+    "girne": [
+     "#Girne",
+     "#Kyrenia",
+     "#GirneHaber"
+    ],
+    "gazimagusa": [
+     "#Gazimağusa",
+     "#Famagusta",
+     "#GazimağusaHaber"
+    ],
+    "guzelyurt": [
+     "#Güzelyurt",
+     "#Morphou",
+     "#GüzelyurtHaber"
+    ],
+    "iskele": [
+     "#İskele",
+     "#Trikomo",
+     "#İskeleHaber"
+    ],
+    "lefke": [
+     "#Lefke",
+     "#LefkeHaber",
+     "#Lefka"
+    ]
+   }
+  },
+  "facebook": {
+   "max": 3,
+   "category": {
+    "gundem": [
+     "#KKTC",
+     "#Gündem",
+     "#KıbrısHaber"
+    ],
+    "siyaset": [
+     "#KKTC",
+     "#Siyaset",
+     "#Meclis"
+    ],
+    "ekonomi": [
+     "#KKTC",
+     "#Ekonomi",
+     "#Döviz"
+    ],
+    "spor": [
+     "#KKTC",
+     "#Spor",
+     "#KıbrısSpor"
+    ],
+    "teknoloji": [
+     "#KKTC",
+     "#Teknoloji",
+     "#Bilim"
+    ],
+    "yasam": [
+     "#KKTC",
+     "#Yaşam",
+     "#KıbrısHaber"
+    ],
+    "magazin": [
+     "#KKTC",
+     "#Kültür",
+     "#Sanat"
+    ],
+    "dunya": [
+     "#Dünya",
+     "#SonDakika",
+     "#Haber"
+    ]
+   }
+  }
+ },
+ "placeholders": [
+  "{headline}",
+  "{summary}",
+  "{source}",
+  "{sources_count}",
+  "{more}",
+  "{time}",
+  "{date}",
+  "{items}",
+  "{lines}",
+  "{link}",
+  "{ai_label}",
+  "{hashtags}",
+  "{category}",
+  "{brand}"
+ ],
+ "rules": [
+  "Lines whose placeholder resolves empty are dropped",
+  "No clickable links in Instagram captions (link in bio / link sticker)",
+  "Facebook posts carry the tracked short link as the link attachment",
+  "WhatsApp: *bold* headline, _italic_ source line; markers inside inserted text are stripped",
+  "Neutral tone, no questions as bait, no exaggeration"
+ ],
+ "templates": {
+  "instagram_story": {
+   "standard": [
+    "Gündemde:\n{headline}\nKaynak: {source} · {sources_count} kaynak\nBağlantı çıkartmasına dokunun.",
+    "Öne çıkan gelişme:\n{headline}\nKaynak: {source} · {sources_count} kaynak\nHaberin tamamı için bağlantıya dokunun.",
+    "Adadan haber:\n{headline}\nKaynak: {source} · {sources_count} kaynak\nKaynağa gitmek için bağlantı çıkartması.",
+    "Bugünün haberlerinden:\n{headline}\nKaynak: {source} · {sources_count} kaynak\nDetaylar bağlantıda."
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\nBağlantı çıkartmasına dokunun.",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\nHaberin tamamı için bağlantıya dokunun.",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\nKaynağa gitmek için bağlantı çıkartması.",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\nDetaylar bağlantıda."
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\nBağlantı çıkartmasına dokunun.",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\nHaberin tamamı için bağlantıya dokunun.",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\nDetaylar bağlantıda."
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\nBağlantı çıkartmasına dokunun.",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\nHaberin tamamı için bağlantıya dokunun.",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\nDetaylar bağlantıda."
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\nBağlantı çıkartmasına dokunun.",
+    "Bu hafta adada öne çıkanlar:\n{items}\nHaberin tamamı için bağlantıya dokunun.",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Haftalık özet hazır:\n{items}\nDetaylar bağlantıda."
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\nBağlantı çıkartmasına dokunun.",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\nHaberin tamamı için bağlantıya dokunun.",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\nDetaylar bağlantıda."
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\nBağlantı çıkartmasına dokunun.",
+    "Nöbetçi eczane listesi güncel:\n{lines}\nHaberin tamamı için bağlantıya dokunun.",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Nöbetçi eczaneler ({date}):\n{lines}\nDetaylar bağlantıda."
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\nBağlantı çıkartmasına dokunun.",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\nHaberin tamamı için bağlantıya dokunun.",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\nKaynağa gitmek için bağlantı çıkartması.",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\nDetaylar bağlantıda."
+   ]
+  },
+  "instagram_post": {
+   "standard": [
+    "Gündemde:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Öne çıkan gelişme:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Adadan haber:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Bugünün haberlerinden:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Bu hafta adada öne çıkanlar:\n{items}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Haftalık özet hazır:\n{items}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Nöbetçi eczane listesi güncel:\n{lines}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Nöbetçi eczaneler ({date}):\n{lines}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nHaberin tamamı için profildeki bağlantıya bakın.\n{hashtags}",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\n{ai_label}\nBağlantı biyografide.\n{hashtags}",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\n{ai_label}\nDetaylar için biyografideki bağlantı.\n{hashtags}",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nTüm haber: profilimizdeki bağlantıda.\n{hashtags}"
+   ]
+  },
+  "instagram_carousel": {
+   "standard": [
+    "Gündemde:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Öne çıkan gelişme:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Adadan haber:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Bugünün haberlerinden:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Bu hafta adada öne çıkanlar:\n{items}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Haftalık özet hazır:\n{items}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Nöbetçi eczane listesi güncel:\n{lines}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Nöbetçi eczaneler ({date}):\n{lines}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nKaydırın, ayrıntılar bağlantıda: profildeki bağlantıya bakın.\n{hashtags}",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\n{ai_label}\nKaydırarak devam edin. Bağlantı biyografide.\n{hashtags}",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\n{ai_label}\nSıradaki karta kaydırın; haberlerin tamamı biyografideki bağlantıda.\n{hashtags}",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nKaydırın. Tüm haberler profilimizdeki bağlantıda.\n{hashtags}"
+   ]
+  },
+  "facebook_post": {
+   "standard": [
+    "Gündemde:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nHaberin devamı: {link}",
+    "Öne çıkan gelişme:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nAyrıntılar için: {link}",
+    "Adadan haber:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nTam haber: {link}",
+    "Bugünün haberlerinden:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nOkumak için: {link}"
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nHaberin devamı: {link}",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nAyrıntılar için: {link}",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nTam haber: {link}",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nOkumak için: {link}"
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\n{ai_label}\nAyrıntılar için: {link}",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\n{ai_label}\nTam haber: {link}",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\n{ai_label}\nAyrıntılar için: {link}",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\n{ai_label}\nTam haber: {link}",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Bu hafta adada öne çıkanlar:\n{items}\n{ai_label}\nAyrıntılar için: {link}",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\n{ai_label}\nTam haber: {link}",
+    "Haftalık özet hazır:\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\n{ai_label}\nHaberin devamı: {link}",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\n{ai_label}\nAyrıntılar için: {link}",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\n{ai_label}\nTam haber: {link}",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\n{ai_label}\nHaberin devamı: {link}",
+    "Nöbetçi eczane listesi güncel:\n{lines}\n{ai_label}\nAyrıntılar için: {link}",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\n{ai_label}\nTam haber: {link}",
+    "Nöbetçi eczaneler ({date}):\n{lines}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nHaberin devamı: {link}",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\n{ai_label}\nAyrıntılar için: {link}",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\n{ai_label}\nTam haber: {link}",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nOkumak için: {link}"
+   ]
+  },
+  "whatsapp_message": {
+   "standard": [
+    "Gündemde:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nHaberin devamı: {link}",
+    "Öne çıkan gelişme:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nAyrıntılar: {link}",
+    "Adadan haber:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nTam haber: {link}",
+    "Bugünün haberlerinden:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nOkumak için: {link}"
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nHaberin devamı: {link}",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nAyrıntılar: {link}",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nTam haber: {link}",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nOkumak için: {link}"
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\n{ai_label}\nAyrıntılar: {link}",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\n{ai_label}\nTam haber: {link}",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\n{ai_label}\nAyrıntılar: {link}",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\n{ai_label}\nTam haber: {link}",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\n{ai_label}\nHaberin devamı: {link}",
+    "Bu hafta adada öne çıkanlar:\n{items}\n{ai_label}\nAyrıntılar: {link}",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\n{ai_label}\nTam haber: {link}",
+    "Haftalık özet hazır:\n{items}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\n{ai_label}\nHaberin devamı: {link}",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\n{ai_label}\nAyrıntılar: {link}",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\n{ai_label}\nTam haber: {link}",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\n{ai_label}\nHaberin devamı: {link}",
+    "Nöbetçi eczane listesi güncel:\n{lines}\n{ai_label}\nAyrıntılar: {link}",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\n{ai_label}\nTam haber: {link}",
+    "Nöbetçi eczaneler ({date}):\n{lines}\n{ai_label}\nOkumak için: {link}"
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nHaberin devamı: {link}",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\n{ai_label}\nAyrıntılar: {link}",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\n{ai_label}\nTam haber: {link}",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nOkumak için: {link}"
+   ]
+  },
+  "whatsapp_digest": {
+   "standard": [
+    "Gündemde:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Öne çıkan gelişme:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Adadan haber:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Bugünün haberlerinden:\n{headline}\n{summary}\nKaynak: {source} · {sources_count} kaynak\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "breaking": [
+    "SON DAKİKA\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "SON DAKİKA |\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Son dakika gelişmesi:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "SON DAKİKA:\n{headline}\nKaynak: {source} ({time})\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "digest_morning": [
+    "Günaydın! Günün özeti hazır.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Güne başlarken: bugünün öne çıkan haberleri.\n{date}\n{items}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Sabah bülteni: bugün adada neler oluyor?\n{date}\n{items}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Kahvenizi alın, sabah özeti burada.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "digest_evening": [
+    "Akşam bülteni: günün öne çıkanları.\n{date}\n{items}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Gün biterken: bugünün özeti.\n{date}\n{items}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Bugün neler oldu? Akşam özeti hazır.\n{date}\n{items}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Günü kaçıranlar için akşam özeti.\n{date}\n{items}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "weekly_recap": [
+    "Haftanın özeti:\n{items}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Bu hafta adada öne çıkanlar:\n{items}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Haftayı kapatırken: en çok okunan gelişmeler.\n{items}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Haftalık özet hazır:\n{items}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "services_daily": [
+    "Bugün KKTC'de: hava, döviz ve nöbetçi eczaneler.\n{date}\n{lines}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Günlük rehber: bugün bilmeniz gerekenler.\n{date}\n{lines}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Sabah rehberi: hava, kur ve nöbetçi eczane tek yerde.\n{date}\n{lines}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Güne hazırlık: günlük hizmet bilgileri.\n{date}\n{lines}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "pharmacy_duty": [
+    "Bugünün nöbetçi eczaneleri:\n{lines}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Nöbetçi eczane listesi güncel:\n{lines}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Gece lazım olursa: nöbetçi eczaneler.\n{lines}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Nöbetçi eczaneler ({date}):\n{lines}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ],
+   "weather_alert": [
+    "Hava durumu uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nHaberin devamı: {link}\nHaberi kaydedip arkadaşlarınızla paylaşabilirsiniz.",
+    "Meteorolojiden uyarı:\n{headline}\nKaynak: {source}\n{ai_label}\nAyrıntılar: {link}\nBilgi için paylaşın.",
+    "Dikkat: hava koşulları değişiyor.\n{headline}\nKaynak: {source}\n{ai_label}\nTam haber: {link}\nÇevrenize iletin.",
+    "Resmi hava uyarısı:\n{headline}\nKaynak: {source}\n{ai_label}\nOkumak için: {link}\nHaber kaynağına bağlantıdan ulaşabilirsiniz."
+   ]
+  }
+ }
+}

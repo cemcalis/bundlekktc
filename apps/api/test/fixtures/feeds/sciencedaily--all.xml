@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+	<channel>
+		<title>Latest Science News -- ScienceDaily</title>
+		<link>https://www.sciencedaily.com/news/</link>
+		<description></description>
+		<language>en-us</language>
+		<pubDate>Fri, 27 Nov 2026 05:02:16 EST</pubDate>
+		<lastBuildDate>Fri, 27 Nov 2026 05:02:16 EST</lastBuildDate>
+		<ttl>60</ttl>
+		<image>
+			<title>Latest Science News -- ScienceDaily</title>
+			<url>https://www.sciencedaily.com/images/scidaily-logo-rss.png</url>
+			<link>https://www.sciencedaily.com/news/</link>
+			<description>For more science news, visit ScienceDaily.</description>
+		</image>
+		<atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="https://www.sciencedaily.com/rss/all.xml" type="application/rss+xml" />
+		<item>
+			<title>Harvard’s tiny UV light chip could help shrink quantum computers</title>
+			<link>https://www.sciencedaily.com/releases/2026/11/261126063333.htm</link>
+			<description>Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.</description>
+			<pubDate>Thu, 26 Nov 2026 22:22:20 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261126063333.htm</guid>
+		</item>
+<item>
+			<title>The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret</title>
+			<link>https://www.sciencedaily.com/releases/2026/11/261126063316.htm</link>
+			<description>The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.</description>
+			<pubDate>Fri, 27 Nov 2026 05:01:39 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261126063316.htm</guid>
+		</item>
+<item>
+			<title>A fat-burning molecule has an unexpected benefit for your muscles</title>
+			<link>https://www.sciencedaily.com/releases/2026/11/261126063315.htm</link>
+			<description>Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dietary supplement, could open new avenues for treating muscle deterioration associated with type 2 diabetes.</description>
+			<pubDate>Thu, 26 Nov 2026 23:42:17 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261126063315.htm</guid>
+		</item>
+<item>
+			<title>Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil</title>
+			<link>https://www.sciencedaily.com/releases/2026/11/261126033501.htm</link>
+			<description>Virginia Tech scientists have discovered how to transform one of the world&#039;s hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.</description>
+			<pubDate>Fri, 27 Nov 2026 04:52:24 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261126033501.htm</guid>
+		</item>
+<item>
+			<title>Scientists identify two ages when children may be most vulnerable to screen time</title>
+			<link>https://www.sciencedaily.com/releases/2026/11/261126033220.htm</link>
+			<description>Scientists have identified two potentially critical periods when screen time may be especially detrimental to children&#039;s learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic performance and weaker working memory years later.</description>
+			<pubDate>Thu, 26 Nov 2026 22:56:06 EST</pubDate>
+			<guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/11/261126033220.htm</guid>
+		</item>
+	</channel>
+</rss>
+<!-- cached Fri, 27 Nov 2026 05:02:14 EST -->

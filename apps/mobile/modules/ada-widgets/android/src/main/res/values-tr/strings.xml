@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ada_widget_top_label">Öne çıkanlar</string>
+  <string name="ada_widget_top_desc">Öne çıkan haberler, hep güncel.</string>
+  <string name="ada_widget_story_label">Tek haber</string>
+  <string name="ada_widget_story_desc">Tek büyük haber. Sonrakine geçmek için oka dokun.</string>
+  <string name="ada_widget_hub_label">Haber Merkezi</string>
+  <string name="ada_widget_hub_desc">En soldaki ana ekranın için uzun, hep güncel haber listesi.</string>
+  <string name="ada_tile_label">Haber Merkezi</string>
+  <string name="ada_refresh">Yenile</string>
+  <string name="ada_next">Sonraki haber</string>
+  <string name="ada_sample_breaking">SON DAKİKA</string>
+  <string name="ada_sample_cat">Öne çıkanlar</string>
+  <string name="ada_sample_meta">Haber masası · 8 dk</string>
+  <string name="ada_sample_title1">Girne Limanı\'nda yeni sezon seferleri başlıyor</string>
+  <string name="ada_sample_title2">Dolar ve sterlin güne yükselişle başladı</string>
+  <string name="ada_sample_title3">Lefkoşa\'da hafta sonu bazı yollar kapalı olacak</string>
+  <string name="ada_shortcut_breaking">Son dakika</string>
+  <string name="ada_shortcut_breaking_long">Son dakika haberleri</string>
+  <string name="ada_shortcut_search">Ara</string>
+  <string name="ada_shortcut_search_long">Haberlerde ara</string>
+  <string name="ada_shortcut_short">Kısa</string>
+  <string name="ada_shortcut_short_long">Kısa haberler</string>
+  <string name="ada_brief">Günün Özeti</string>
+  <string name="ada_widget_trending_label">Gündemde</string>
+  <string name="ada_widget_trending_desc">Şu anda en hızlı yükselen üç haber.</string>
+  <string name="ada_widget_popular_label">En çok okunanlar</string>
+  <string name="ada_widget_popular_desc">Günün en çok okunan haberleri.</string>
+  <string name="ada_widget_updates_label">Son güncellemeler</string>
+  <string name="ada_widget_updates_desc">En yeni haberler, güncellenme saatiyle.</string>
+  <string name="ada_widget_card_label">Haber kartı</string>
+  <string name="ada_widget_card_desc">Büyük fotoğraflı tek haber. Okumak için dokun.</string>
+  <string name="ada_widget_list_label">Başlıklar</string>
+  <string name="ada_widget_list_desc">Son başlıkların kısa listesi.</string>
+  <string name="ada_widget_markets_label">Piyasalar</string>
+  <string name="ada_widget_markets_desc">Dolar, euro ve altın, Türk lirası karşılığıyla.</string>
+  <string name="ada_sample_mk_label">Dolar</string>
+  <string name="ada_sample_mk_value">42,10</string>
+  <string name="ada_sample_mk_change">+%0,3</string>
+</resources>

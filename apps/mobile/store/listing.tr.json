@@ -1,0 +1,21 @@
+{
+  "locale": "tr-TR",
+  "_note": "Ada rename-brand tarafından otomatik güncellenir. Karakter sınırları scripts/store-listings.test.ts ile denetlenir. Yapay zekâ ile ilgili cümleler yalnızca kaynaklar için YZ açıldıysa (docs/OWNER-GUIDE.tr.md) yayında kalmalı.",
+  "title": "Ada: KKTC Haberleri",
+  "subtitle": "Adanın nabzı, cebinde",
+  "promotionalText": "KKTC'nin tüm haber kaynakları tek akışta: aynı olay tek hikâyede, her zaman kaynağına bağlı. Nöbetçi eczane, hava durumu, döviz ve namaz vakitleri Rehber'de.",
+  "shortDescription": "KKTC haberleri tek akışta: hikâyeler, kaynaklar, nöbetçi eczane, döviz, hava.",
+  "fullDescription": "Ada, Kuzey Kıbrıs'ın nabzını tek uygulamada toplar.\n\nAYNI OLAY, TEK HİKÂYE\nGazete ve portalların aynı olay hakkındaki haberleri otomatik olarak tek hikâyede birleşir. Kim ilk duyurdu, başlıklar nasıl farklılaşıyor, olay nasıl gelişti: hepsi tek ekranda.\n\nKAYNAĞINA BAĞLI\nHer haberde yayıncının adı, saati ve orijinal habere giden bağlantı vardır. Ada haberi çalmaz; başlık, kısa özet ve küçük görselle yayıncıya trafik gönderir.\n\nREHBER\nHava durumu, döviz ve altın kurları, namaz vakitleri, nöbetçi eczaneler, resmi tatiller, acil numaralar ve elektrik/su kesintileri: ilçeni seç, günlük ihtiyaçların elinin altında olsun.\n\nKISA\nGünün önemli haberleri sabah ve akşam kısa bir bültende.\n\nSANA GÖRE\nİlçeni, takip ettiğin kaynak ve konuları seç; sessiz saatler ve son dakika bildirimleri ayarlarından istediğin gibi düzenlenir. Hesap açmana gerek yok.\n\nŞEFFAF YAPAY ZEKÂ\nYapay zekâ ile hazırlanan özetler ve çeviriler açıkça \"YZ\" etiketiyle işaretlenir, yalnızca başlık ve kısa özetlerden üretilir ve her zaman kaynağa bağlantı verir. \"Haberlere Sor\" ile bugünün haberlerine soru sorabilirsin; sorun yalnızca onay verirsen gönderilir.\n\nGÖZ YORMAYAN TASARIM\nAçık, koyu ve sistem teması; yazı boyutu ayarı; ekran okuyucu ve azaltılmış hareket desteği. Türkçe ve İngilizce arayüz.\n\nGİZLİLİK\nReklam takibi yok, üçüncü taraf analiz yok. Tüm verilerini Ayarlar > Gizlilik bölümünden tek dokunuşla silebilir veya indirebilirsin.\n\nAda bağımsız bir haber derleyicidir; haberlerin hakları yayıncılarına aittir. Hatalı bir bilgi görürsen \"Hatalı mı?\" düğmesiyle bize bildir.",
+  "keywords": "kktc,kıbrıs,haber,lefkoşa,girne,gazimağusa,son dakika,nöbetçi eczane,döviz,hava durumu,namaz,gündem",
+  "whatsNew": "İlk sürüm: KKTC haberleri tek akışta, Rehber, Kısa bülten, koyu tema ve bildirimler.",
+  "category": {
+    "ios": "News",
+    "iosSecondary": "Lifestyle",
+    "android": "News & Magazines"
+  },
+  "supportUrl": "https://adahaber.example/kunye",
+  "privacyUrl": "https://adahaber.example/gizlilik",
+  "marketingUrl": "https://adahaber.example",
+  "copyright": "© {{COMPANY_NAME}}",
+  "reviewNotes": "Hesap/giriş yoktur. Uygulama herkese açık haber akışını gösterir; test için özel bilgi gerekmez. Haberler yayıncıların RSS/Atom akışlarından derlenir ve her kartta orijinal habere bağlantı bulunur. Yapay zekâ içeriği 'YZ' etiketiyle işaretlenir. Bildirimler isteğe bağlıdır; izin ilk kez 'Takip et' veya bildirim ayarı açıldığında istenir."
+}

@@ -1,0 +1,569 @@
+{
+ "locale": "en",
+ "version": 1,
+ "aiLabel": [
+  "This summary was prepared with AI.",
+  "Summary written with AI assistance; source linked.",
+  "AI summary: please check the source.",
+  "AI-generated summary. See the source to verify."
+ ],
+ "emoji": {
+  "policy": "neutral tone; at most one emoji in standard posts; breaking uses only the red dot; digests may use number keycaps; never in obituary, crime or disaster stories",
+  "standard": {
+   "max": 1,
+   "byCategory": {
+    "gundem": "📰",
+    "siyaset": "🏛️",
+    "ekonomi": "📈",
+    "spor": "⚽",
+    "teknoloji": "💡",
+    "yasam": "🌿",
+    "magazin": "🎭",
+    "dunya": "🌍"
+   }
+  },
+  "breaking": {
+   "max": 1,
+   "symbol": "🔴"
+  },
+  "digest": {
+   "numbered": [
+    "1️⃣",
+    "2️⃣",
+    "3️⃣",
+    "4️⃣",
+    "5️⃣"
+   ]
+  },
+  "neverFor": [
+   "obituary",
+   "crime-private",
+   "crime-public",
+   "graphic",
+   "sexual",
+   "minor",
+   "self-harm",
+   "disaster",
+   "health"
+  ]
+ },
+ "length": {
+  "instagram_caption": 2200,
+  "instagram_target": 900,
+  "instagram_story_text": 220,
+  "facebook_post": 600,
+  "whatsapp_message": 900,
+  "whatsapp_digest": 1000,
+  "summaryClamp": 180,
+  "headlineClamp": 140
+ },
+ "hashtags": {
+  "instagram": {
+   "min": 8,
+   "max": 12,
+   "base": [
+    "{brand}"
+   ],
+   "category": {
+    "gundem": [
+     "#KKTC",
+     "#News",
+     "#CyprusNews",
+     "#SonDakika",
+     "#NorthCyprus",
+     "#News",
+     "#Lefkoşa",
+     "#Girne",
+     "#Gazimağusa",
+     "#TürkKıbrısHaber"
+    ],
+    "siyaset": [
+     "#KKTC",
+     "#Siyaset",
+     "#Meclis",
+     "#CyprusNews",
+     "#News",
+     "#NorthCyprus",
+     "#News",
+     "#Lefkoşa",
+     "#TürkKıbrısHaber",
+     "#Hükümet"
+    ],
+    "ekonomi": [
+     "#KKTC",
+     "#Ekonomi",
+     "#Döviz",
+     "#Piyasa",
+     "#CyprusNews",
+     "#Altın",
+     "#TL",
+     "#NorthCyprus",
+     "#İş",
+     "#News"
+    ],
+    "spor": [
+     "#KKTC",
+     "#Spor",
+     "#KıbrısSpor",
+     "#Futbol",
+     "#Basketbol",
+     "#Maç",
+     "#NorthCyprus",
+     "#SporHaber",
+     "#Lig",
+     "#News"
+    ],
+    "teknoloji": [
+     "#KKTC",
+     "#Teknoloji",
+     "#Bilim",
+     "#Yenilik",
+     "#CyprusNews",
+     "#NorthCyprus",
+     "#Üniversite",
+     "#News",
+     "#Yapayzeka",
+     "#Dijital"
+    ],
+    "yasam": [
+     "#KKTC",
+     "#Yaşam",
+     "#CyprusNews",
+     "#NorthCyprus",
+     "#Sağlık",
+     "#Eğitim",
+     "#Çevre",
+     "#News",
+     "#Lefkoşa",
+     "#Girne"
+    ],
+    "magazin": [
+     "#KKTC",
+     "#Kültür",
+     "#Sanat",
+     "#Magazin",
+     "#Festival",
+     "#Konser",
+     "#CyprusNews",
+     "#NorthCyprus",
+     "#Etkinlik",
+     "#News"
+    ],
+    "dunya": [
+     "#Dünya",
+     "#SonDakika",
+     "#News",
+     "#News",
+     "#KKTC",
+     "#CyprusNews",
+     "#Dünyadan",
+     "#DışHaber",
+     "#Uluslararası",
+     "#NorthCyprus"
+    ]
+   },
+   "district": {
+    "lefkosa": [
+     "#Lefkoşa",
+     "#Lefkosa",
+     "#LefkoşaHaber"
+    ],
+    "girne": [
+     "#Girne",
+     "#Kyrenia",
+     "#GirneHaber"
+    ],
+    "gazimagusa": [
+     "#Gazimağusa",
+     "#Famagusta",
+     "#GazimağusaHaber"
+    ],
+    "guzelyurt": [
+     "#Güzelyurt",
+     "#Morphou",
+     "#GüzelyurtHaber"
+    ],
+    "iskele": [
+     "#İskele",
+     "#Trikomo",
+     "#İskeleHaber"
+    ],
+    "lefke": [
+     "#Lefke",
+     "#LefkeHaber",
+     "#Lefka"
+    ]
+   }
+  },
+  "facebook": {
+   "max": 3,
+   "category": {
+    "gundem": [
+     "#KKTC",
+     "#News",
+     "#CyprusNews"
+    ],
+    "siyaset": [
+     "#KKTC",
+     "#Siyaset",
+     "#Meclis"
+    ],
+    "ekonomi": [
+     "#KKTC",
+     "#Ekonomi",
+     "#Döviz"
+    ],
+    "spor": [
+     "#KKTC",
+     "#Spor",
+     "#KıbrısSpor"
+    ],
+    "teknoloji": [
+     "#KKTC",
+     "#Teknoloji",
+     "#Bilim"
+    ],
+    "yasam": [
+     "#KKTC",
+     "#Yaşam",
+     "#CyprusNews"
+    ],
+    "magazin": [
+     "#KKTC",
+     "#Kültür",
+     "#Sanat"
+    ],
+    "dunya": [
+     "#Dünya",
+     "#SonDakika",
+     "#News"
+    ]
+   }
+  }
+ },
+ "placeholders": [
+  "{headline}",
+  "{summary}",
+  "{source}",
+  "{sources_count}",
+  "{more}",
+  "{time}",
+  "{date}",
+  "{items}",
+  "{lines}",
+  "{link}",
+  "{ai_label}",
+  "{hashtags}",
+  "{category}",
+  "{brand}"
+ ],
+ "rules": [
+  "Lines whose placeholder resolves empty are dropped",
+  "No clickable links in Instagram captions (link in bio / link sticker)",
+  "Facebook posts carry the tracked short link as the link attachment",
+  "WhatsApp: *bold* headline, _italic_ source line; markers inside inserted text are stripped",
+  "Neutral tone, no questions as bait, no exaggeration"
+ ],
+ "templates": {
+  "instagram_story": {
+   "standard": [
+    "In the news:\n{headline}\nSource: {source} · {sources_count} sources\nTap the link sticker.",
+    "Top story:\n{headline}\nSource: {source} · {sources_count} sources\nTap the link for the full story.",
+    "From the island:\n{headline}\nSource: {source} · {sources_count} sources\nLink sticker leads to the source.",
+    "Worth knowing:\n{headline}\nSource: {source} · {sources_count} sources\nDetails at the link."
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\nTap the link sticker.",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\nTap the link for the full story.",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\nLink sticker leads to the source.",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\nDetails at the link."
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\nTap the link sticker.",
+    "Start your day: today's top stories.\n{date}\n{items}\nTap the link for the full story.",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\nLink sticker leads to the source.",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\nDetails at the link."
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\nTap the link sticker.",
+    "As the day ends: today's recap.\n{date}\n{items}\nTap the link for the full story.",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\nLink sticker leads to the source.",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\nDetails at the link."
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\nTap the link sticker.",
+    "Top stories on the island this week:\n{items}\nTap the link for the full story.",
+    "Closing the week: the most read developments.\n{items}\nLink sticker leads to the source.",
+    "Weekly recap is ready:\n{items}\nDetails at the link."
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\nTap the link sticker.",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\nTap the link for the full story.",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\nLink sticker leads to the source.",
+    "Get ready: daily service info.\n{date}\n{lines}\nDetails at the link."
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\nTap the link sticker.",
+    "Duty pharmacy list is up to date:\n{lines}\nTap the link for the full story.",
+    "If you need one tonight: duty pharmacies.\n{lines}\nLink sticker leads to the source.",
+    "Duty pharmacies ({date}):\n{lines}\nDetails at the link."
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\nTap the link sticker.",
+    "Warning from the met office:\n{headline}\nSource: {source}\nTap the link for the full story.",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\nLink sticker leads to the source.",
+    "Official weather warning:\n{headline}\nSource: {source}\nDetails at the link."
+   ]
+  },
+  "instagram_post": {
+   "standard": [
+    "In the news:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Top story:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "From the island:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Worth knowing:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Start your day: today's top stories.\n{date}\n{items}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "As the day ends: today's recap.\n{date}\n{items}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Top stories on the island this week:\n{items}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "Closing the week: the most read developments.\n{items}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Weekly recap is ready:\n{items}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Get ready: daily service info.\n{date}\n{lines}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Duty pharmacy list is up to date:\n{lines}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "If you need one tonight: duty pharmacies.\n{lines}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Duty pharmacies ({date}):\n{lines}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\n{ai_label}\nFull story: link in bio.\n{hashtags}",
+    "Warning from the met office:\n{headline}\nSource: {source}\n{ai_label}\nLink in our bio.\n{hashtags}",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\n{ai_label}\nDetails via the link in bio.\n{hashtags}",
+    "Official weather warning:\n{headline}\nSource: {source}\n{ai_label}\nRead more: link in profile.\n{hashtags}"
+   ]
+  },
+  "instagram_carousel": {
+   "standard": [
+    "In the news:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Top story:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "From the island:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Worth knowing:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Start your day: today's top stories.\n{date}\n{items}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "As the day ends: today's recap.\n{date}\n{items}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Top stories on the island this week:\n{items}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "Closing the week: the most read developments.\n{items}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Weekly recap is ready:\n{items}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Get ready: daily service info.\n{date}\n{lines}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Duty pharmacy list is up to date:\n{lines}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "If you need one tonight: duty pharmacies.\n{lines}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Duty pharmacies ({date}):\n{lines}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\n{ai_label}\nSwipe through; details via the link in bio.\n{hashtags}",
+    "Warning from the met office:\n{headline}\nSource: {source}\n{ai_label}\nKeep swiping. Link in bio.\n{hashtags}",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\n{ai_label}\nSwipe to the next card; full stories via the link in bio.\n{hashtags}",
+    "Official weather warning:\n{headline}\nSource: {source}\n{ai_label}\nSwipe. All stories via the link in our profile.\n{hashtags}"
+   ]
+  },
+  "facebook_post": {
+   "standard": [
+    "In the news:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead more: {link}",
+    "Top story:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nDetails: {link}",
+    "From the island:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nFull story: {link}",
+    "Worth knowing:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead it here: {link}"
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead more: {link}",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\n{ai_label}\nDetails: {link}",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\n{ai_label}\nFull story: {link}",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead it here: {link}"
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\n{ai_label}\nRead more: {link}",
+    "Start your day: today's top stories.\n{date}\n{items}\n{ai_label}\nDetails: {link}",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\n{ai_label}\nFull story: {link}",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\n{ai_label}\nRead more: {link}",
+    "As the day ends: today's recap.\n{date}\n{items}\n{ai_label}\nDetails: {link}",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\n{ai_label}\nFull story: {link}",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\n{ai_label}\nRead more: {link}",
+    "Top stories on the island this week:\n{items}\n{ai_label}\nDetails: {link}",
+    "Closing the week: the most read developments.\n{items}\n{ai_label}\nFull story: {link}",
+    "Weekly recap is ready:\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\n{ai_label}\nRead more: {link}",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\n{ai_label}\nDetails: {link}",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\n{ai_label}\nFull story: {link}",
+    "Get ready: daily service info.\n{date}\n{lines}\n{ai_label}\nRead it here: {link}"
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\n{ai_label}\nRead more: {link}",
+    "Duty pharmacy list is up to date:\n{lines}\n{ai_label}\nDetails: {link}",
+    "If you need one tonight: duty pharmacies.\n{lines}\n{ai_label}\nFull story: {link}",
+    "Duty pharmacies ({date}):\n{lines}\n{ai_label}\nRead it here: {link}"
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\n{ai_label}\nRead more: {link}",
+    "Warning from the met office:\n{headline}\nSource: {source}\n{ai_label}\nDetails: {link}",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\n{ai_label}\nFull story: {link}",
+    "Official weather warning:\n{headline}\nSource: {source}\n{ai_label}\nRead it here: {link}"
+   ]
+  },
+  "whatsapp_message": {
+   "standard": [
+    "In the news:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead more: {link}",
+    "Top story:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nDetails: {link}",
+    "From the island:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nFull story: {link}",
+    "Worth knowing:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead it here: {link}"
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead more: {link}",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\n{ai_label}\nDetails: {link}",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\n{ai_label}\nFull story: {link}",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead it here: {link}"
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\n{ai_label}\nRead more: {link}",
+    "Start your day: today's top stories.\n{date}\n{items}\n{ai_label}\nDetails: {link}",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\n{ai_label}\nFull story: {link}",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\n{ai_label}\nRead more: {link}",
+    "As the day ends: today's recap.\n{date}\n{items}\n{ai_label}\nDetails: {link}",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\n{ai_label}\nFull story: {link}",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\n{ai_label}\nRead more: {link}",
+    "Top stories on the island this week:\n{items}\n{ai_label}\nDetails: {link}",
+    "Closing the week: the most read developments.\n{items}\n{ai_label}\nFull story: {link}",
+    "Weekly recap is ready:\n{items}\n{ai_label}\nRead it here: {link}"
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\n{ai_label}\nRead more: {link}",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\n{ai_label}\nDetails: {link}",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\n{ai_label}\nFull story: {link}",
+    "Get ready: daily service info.\n{date}\n{lines}\n{ai_label}\nRead it here: {link}"
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\n{ai_label}\nRead more: {link}",
+    "Duty pharmacy list is up to date:\n{lines}\n{ai_label}\nDetails: {link}",
+    "If you need one tonight: duty pharmacies.\n{lines}\n{ai_label}\nFull story: {link}",
+    "Duty pharmacies ({date}):\n{lines}\n{ai_label}\nRead it here: {link}"
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\n{ai_label}\nRead more: {link}",
+    "Warning from the met office:\n{headline}\nSource: {source}\n{ai_label}\nDetails: {link}",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\n{ai_label}\nFull story: {link}",
+    "Official weather warning:\n{headline}\nSource: {source}\n{ai_label}\nRead it here: {link}"
+   ]
+  },
+  "whatsapp_digest": {
+   "standard": [
+    "In the news:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Top story:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nDetails: {link}\nPass it on.",
+    "From the island:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Worth knowing:\n{headline}\n{summary}\nSource: {source} · {sources_count} sources\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "breaking": [
+    "BREAKING\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "BREAKING |\n{headline}\nSource: {source} ({time})\n{ai_label}\nDetails: {link}\nPass it on.",
+    "Breaking news:\n{headline}\nSource: {source} ({time})\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "BREAKING:\n{headline}\nSource: {source} ({time})\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "digest_morning": [
+    "Good morning! Today's briefing is ready.\n{date}\n{items}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Start your day: today's top stories.\n{date}\n{items}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "Morning briefing: what is happening on the island.\n{date}\n{items}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Grab a coffee, the morning briefing is here.\n{date}\n{items}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "digest_evening": [
+    "Evening briefing: the day's top stories.\n{date}\n{items}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "As the day ends: today's recap.\n{date}\n{items}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "What happened today? Evening briefing is ready.\n{date}\n{items}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Missed the day? Here is the evening recap.\n{date}\n{items}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "weekly_recap": [
+    "This week in review:\n{items}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Top stories on the island this week:\n{items}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "Closing the week: the most read developments.\n{items}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Weekly recap is ready:\n{items}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "services_daily": [
+    "Today in North Cyprus: weather, exchange rates and duty pharmacies.\n{date}\n{lines}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Daily guide: what you need to know today.\n{date}\n{lines}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "Morning guide: weather, rates and duty pharmacies in one place.\n{date}\n{lines}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Get ready: daily service info.\n{date}\n{lines}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "pharmacy_duty": [
+    "Today's duty pharmacies:\n{lines}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Duty pharmacy list is up to date:\n{lines}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "If you need one tonight: duty pharmacies.\n{lines}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Duty pharmacies ({date}):\n{lines}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ],
+   "weather_alert": [
+    "Weather alert:\n{headline}\nSource: {source}\n{ai_label}\nRead more: {link}\nShare to keep others informed.",
+    "Warning from the met office:\n{headline}\nSource: {source}\n{ai_label}\nDetails: {link}\nPass it on.",
+    "Heads up: conditions are changing.\n{headline}\nSource: {source}\n{ai_label}\nFull story: {link}\nSend it to friends and family.",
+    "Official weather warning:\n{headline}\nSource: {source}\n{ai_label}\nRead it here: {link}\nThe source is one tap away."
+   ]
+  }
+ }
+}

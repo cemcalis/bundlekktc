@@ -1,0 +1,875 @@
+{
+  "Home": {
+    "title": "Kuzey Kıbrıs haberleri, tek yerde",
+    "lead": "Yerel kaynaklardan derlenen, yapay zeka destekli özetlerle haber akışı.",
+    "switchLanguage": "English",
+    "district": {
+      "title": "Hangi ilçedesiniz?",
+      "text": "Hava durumu ve nöbetçi eczane için lazım. İstediğiniz zaman değiştirebilirsiniz.",
+      "skip": "Şimdi değil"
+    }
+  },
+  "Meta": {
+    "description": "KKTC haberlerini yerel kaynaklardan derleyen, yapay zeka destekli haber uygulaması."
+  },
+  "Shell": {
+    "skip": "İçeriğe geç",
+    "homeLink": "{brand} ana sayfa",
+    "header": {
+      "label": "Site üstbilgisi"
+    },
+    "search": {
+      "label": "Ara",
+      "placeholder": "Haberlerde ara",
+      "submit": "Aramayı başlat"
+    },
+    "nav": {
+      "label": "Kategoriler",
+      "guide": "Rehber",
+      "kisa": "Kısa",
+      "digest": "Özet",
+      "store": "Mağaza",
+      "games": "Oyunlar",
+      "more": "Keşfet",
+      "home": "Ana sayfa",
+      "myAda": "Benim Ada'm"
+    },
+    "region": {
+      "label": "Bölge",
+      "kktc": "Kıbrıs",
+      "tr": "Türkiye",
+      "world": "Dünya",
+      "global": "Global (English)"
+    },
+    "theme": {
+      "label": "Görünüm",
+      "system": "Sistem",
+      "light": "Açık",
+      "dark": "Koyu",
+      "auto": "Otomatik",
+      "current": "Görünüm: {mode}"
+    },
+    "language": {
+      "label": "Dil",
+      "partial": "Yapay zekâ çevirisi",
+      "current": "Dil: {language}"
+    },
+    "footer": {
+      "label": "Site altbilgisi",
+      "categories": "Kategoriler",
+      "legal": "Yasal",
+      "follow": "Bizi takip edin",
+      "aiNote": "Özetler yapay zeka ile hazırlanır. Haberlerin telifi yayıncılarına aittir; her sayfada orijinal habere bağlantı verilir.",
+      "copyright": "© {year} {brand}. Tüm hakları saklıdır.",
+      "links": {
+        "privacy": "Gizlilik",
+        "terms": "Kullanım koşulları",
+        "imprint": "Künye",
+        "cookies": "Çerez politikası",
+        "kvkk": "KVKK aydınlatma",
+        "takedown": "İçerik kaldırma ve telif",
+        "publisher": "Yayıncı başvurusu",
+        "corrections": "Düzeltmeler",
+        "bot": "AdaBot",
+        "about": "Hakkımızda",
+        "contact": "İletişim",
+        "advertise": "Reklam ve yayıncılar"
+      },
+      "me": "Sizin için",
+      "meLinks": {
+        "guide": "Rehber",
+        "digest": "Günün Özeti",
+        "kisa": "Kısa",
+        "store": "İçerik Mağazası",
+        "games": "Oyunlar",
+        "myAda": "Benim Ada'm",
+        "ask": "Haberlere Sor",
+        "saved": "Kaydedilenler",
+        "following": "Takip ettiklerim",
+        "settings": "Ayarlar",
+        "interests": "İlgi alanlarım",
+        "reader": "Okuyucu modu"
+      }
+    },
+    "election": {
+      "label": "Seçim dönemi"
+    },
+    "appBanner": {
+      "title": "{brand} uygulaması cebinde",
+      "text": "Daha hızlı okuma, bildirimler ve çevrimdışı mod.",
+      "cta": "İndir",
+      "dismiss": "Kapat",
+      "scan": "Telefonunuzla tarayıp uygulamayı indirin."
+    },
+    "widgets": {
+      "label": "Güncel göstergeler",
+      "more": "Rehber",
+      "city": "Şehir"
+    },
+    "tabbar": {
+      "label": "Ana gezinme",
+      "news": "Haberler",
+      "guide": "Rehber",
+      "listen": "Dinle",
+      "search": "Ara",
+      "me": "Ben"
+    }
+  },
+  "Ui": {
+    "close": "Kapat",
+    "back": "Geri",
+    "loading": "Yükleniyor",
+    "more": "Daha fazla",
+    "less": "Daha az",
+    "empty": {
+      "title": "Burada henüz bir şey yok",
+      "text": "Biraz sonra yeniden bakın, yeni haberler geldiğinde burada görünecek."
+    },
+    "error": {
+      "title": "Bir şeyler ters gitti",
+      "text": "Sayfa yüklenemedi. Birkaç saniye sonra yeniden deneyin."
+    },
+    "apiDown": {
+      "title": "Haberlere şu an ulaşılamıyor",
+      "text": "Sunucuya bağlanamadık. Sorun geçici olabilir; yeniden deneyin."
+    },
+    "offline": {
+      "title": "Çevrimdışısınız",
+      "text": "Bağlantı geri geldiğinde sayfa kendiliğinden yenilenir."
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "text": "Aradığınız haber taşınmış ya da kaldırılmış olabilir.",
+      "home": "Ana sayfaya dön"
+    },
+    "gone": {
+      "title": "Bu içerik kaldırıldı",
+      "text": "Yayıncının ya da hak sahibinin talebiyle bu sayfa yayından çıkarıldı."
+    },
+    "pagination": {
+      "label": "Sayfalama",
+      "prev": "Önceki sayfa",
+      "next": "Sonraki sayfa",
+      "page": "Sayfa {n}",
+      "current": "Sayfa {n}, şu an buradasınız",
+      "more": "Daha fazla haber",
+      "endOfFeed": "Bugünlük bu kadar",
+      "older": "Daha eski haberler"
+    },
+    "breadcrumbs": {
+      "label": "Sayfa yolu"
+    },
+    "card": {
+      "aria": "{title}. {source}, {time}. {sources}",
+      "breaking": "Son dakika",
+      "sponsored": "Sponsorlu",
+      "sponsoredBy": "Sponsorlu · {advertiser}",
+      "bookmark": "Haberi kaydet",
+      "unbookmark": "Kaydedilenlerden çıkar",
+      "rank": "{n}. sırada",
+      "updated": "Güncellendi"
+    },
+    "headline": {
+      "toggleLabel": "Başlık türü",
+      "aiNote": "Tarafsız başlık yapay zeka ile yazıldı"
+    },
+    "ai": {
+      "explainerTitle": "Yapay zeka özeti nedir?",
+      "explainerOpen": "Yapay zeka açıklamasını aç"
+    },
+    "evidence": {
+      "show": "Kanıt: {source}",
+      "hide": "Kanıtı gizle",
+      "multiple": "Kanıt: {count} kaynak",
+      "none": "Kanıt bulunamadı"
+    },
+    "coverage": {
+      "neutral": "Tarafsız",
+      "publisher": "Yayıncı başlıkları",
+      "first": "İlk haber",
+      "showAll": "Tümünü göster",
+      "showLess": "Daha az göster"
+    },
+    "timeline": {
+      "more": "Daha fazla göster",
+      "less": "Daha az göster",
+      "updatedAt": "Güncellendi {time}"
+    },
+    "image": {
+      "credit": "Görsel: {source}",
+      "decorative": "Görsel yüklenemedi"
+    },
+    "share": {
+      "title": "Paylaş",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram Hikâye",
+      "facebook": "Facebook",
+      "copy": "Bağlantıyı kopyala",
+      "saveCard": "Kartı kaydet",
+      "copied": "Bağlantı kopyalandı",
+      "preview": "Paylaşım kartı önizlemesi"
+    },
+    "widget": {
+      "lastChecked": "Son kontrol {time}",
+      "stale": "Eski veri",
+      "source": "Kaynak: {source}",
+      "loading": "Veri yükleniyor"
+    },
+    "toast": {
+      "dismiss": "Bildirimi kapat",
+      "undo": "Geri al"
+    },
+    "summarySheet": {
+      "title": "{count, plural, one {# kaynağa göre} other {# kaynağa göre}}"
+    }
+  },
+  "Pages": {
+    "home": {
+      "breaking": "Son dakika haberi",
+      "topics": "Gündemdeki konular",
+      "aside": "Yan sütun",
+      "weather": "Hava durumu",
+      "prayer": "Namaz vakitleri",
+      "minMax": "En düşük {min}°, en yüksek {max}°",
+      "nextPrayer": "Sıradaki vakit: {name} {time}"
+    },
+    "prayer": {
+      "imsak": "İmsak",
+      "gunes": "Güneş",
+      "ogle": "Öğle",
+      "ikindi": "İkindi",
+      "aksam": "Akşam",
+      "yatsi": "Yatsı"
+    },
+    "hub": {
+      "pageOf": "Sayfa {n}",
+      "emptyTitle": "Bu sayfada henüz haber yok",
+      "emptyText": "Yeni haberler geldiğinde burada görünecek. Bu arada ana sayfaya göz atabilirsiniz.",
+      "category": "Kategori",
+      "topic": "Konu",
+      "district": "İlçe",
+      "source": "Kaynak",
+      "archive": "Haber arşivi",
+      "related": "İlgili konular ve kategoriler",
+      "visitSite": "{domain} sitesine git",
+      "days": "Gün gezinmesi",
+      "prevDay": "Önceki gün",
+      "nextDay": "Sonraki gün"
+    },
+    "article": {
+      "imageCredit": "Görsel: {credit}",
+      "thin": "Bu haber için yeterli bilgi yok.",
+      "bodyLabel": "Haber metni",
+      "keyPoints": "Ana noktalar",
+      "report": "Hatalı mı? Bildirin",
+      "rights": "Bu sayfadaki özet yapay zeka ile, yalnızca {source} tarafından yayımlanan başlık ve özete dayanarak hazırlandı. Haberin tüm hakları yayıncısına aittir.",
+      "aside": "Yan sütun",
+      "explore": "Daha fazlası",
+      "related": "İlgili haberler",
+      "ctaLabel": "Haberin devamı",
+      "ctaTitle": "Haberin tamamı {source} sitesinde"
+    },
+    "story": {
+      "imageCredit": "Görsel: {credit}",
+      "thin": "Bu haber için yeterli bilgi yok.",
+      "synthesis": "Haberin ayrıntıları",
+      "sourcesAndComparison": "Kaynaklar ve karşılaştırma",
+      "sourceLinks": "Kaynak bağlantıları ({count})",
+      "adaPage": "Haber sayfası",
+      "report": "Hatalı mı? Bildirin",
+      "rights": "Bu sayfadaki metinler yapay zeka ile, kaynakların yayımladığı başlık ve özetlere dayanarak hazırlandı; her iddia kaynağına atfedilir. Haberlerin tüm hakları yayıncılarına aittir.",
+      "aside": "Yan sütun",
+      "explore": "Daha fazlası",
+      "related": "İlgili hikâyeler",
+      "bar": {
+        "label": "Haber işlemleri",
+        "listen": "Dinle",
+        "stop": "Durdur",
+        "whatsapp": "WhatsApp",
+        "whatsappLong": "WhatsApp ile gönder",
+        "save": "Kaydet",
+        "saved": "Kaydedildi",
+        "savedToast": "Kaydedildi",
+        "unsavedToast": "Kayıttan çıkarıldı",
+        "textSize": "Yazı",
+        "size": {
+          "m": "Yazı boyutu: normal",
+          "l": "Yazı boyutu: büyük",
+          "xl": "Yazı boyutu: çok büyük"
+        }
+      },
+      "contentTag": "Türkçe",
+      "contentNote": "Haber metni Türkçe. Bu dilde yapay zekâ çevirisi henüz yok, özetler yayıncıların Türkçe haberlerine dayanır."
+    },
+    "search": {
+      "title": "Haberlerde ara",
+      "description": "Kuzey Kıbrıs haberlerinde, kaynaklarda ve konularda arayın.",
+      "resultsFor": "“{q}” için sonuçlar",
+      "clear": "Aramayı temizle",
+      "suggestions": "Arama önerileri",
+      "kind": {
+        "query": "Arama",
+        "source": "Kaynak",
+        "topic": "Konu",
+        "district": "İlçe",
+        "story": "Haber",
+        "author": "Yazar"
+      },
+      "types": "Sonuç türü",
+      "filters": "Kategori filtresi",
+      "allCategories": "Tüm kategoriler",
+      "tab": {
+        "all": "Tümü",
+        "stories": "Haberler",
+        "sources": "Kaynaklar",
+        "topics": "Konular",
+        "authors": "Yazarlar"
+      },
+      "articles": "Kaynak haberleri",
+      "failedTitle": "Arama şu an yapılamıyor",
+      "failedText": "Birkaç saniye sonra yeniden deneyin.",
+      "noResultsHelp": "Yazımı kontrol edin ya da daha kısa, daha genel bir ifade deneyin.",
+      "popularTopics": "Popüler konular"
+    }
+  },
+  "Rest": {
+    "rehber": {
+      "title": "Rehber",
+      "hubTitle": "Rehber: KKTC günlük hizmetler",
+      "lead": "Hava durumu, döviz ve altın, namaz vakitleri, nöbetçi eczaneler, resmî tatiller ve acil numaralar: tek yerde, her gün güncel.",
+      "hubMeta": "KKTC için bugünün hava durumu, döviz ve altın kurları, namaz vakitleri, nöbetçi eczaneler, resmî tatiller ve acil numaralar. Kaynakları ve son güncelleme saati açık.",
+      "updated": "Son güncelleme {time}",
+      "verified": "Son doğrulama {time}",
+      "source": "Kaynak",
+      "today": "Bugün",
+      "districtPick": "İlçe seçin",
+      "districts": "İlçeler",
+      "otherDistricts": "Diğer ilçeler",
+      "relatedTitle": "Diğer rehber sayfaları",
+      "faq": "Sık sorulanlar",
+      "openGuide": "Rehberi aç",
+      "staleNote": "Kaynak şu an yanıt vermiyor; son bilinen veri gösteriliyor.",
+      "noData": "Bu bilgi şu anda alınamıyor. Lütfen biraz sonra tekrar deneyin.",
+      "externalLink": "Dış bağlantı: yeni sekmede açılır",
+      "askTitle": "Haberlere Sor",
+      "askText": "Bugünkü haberlerle ilgili merak ettiğiniz bir şeyi sorun; yanıt yalnızca kaynaklı haberlerden hazırlanır.",
+      "digestTitle": "Günün Özeti",
+      "digestText": "Sabah ve akşam bültenini yazılı okuyun ya da sesli dinleyin.",
+      "cards": {
+        "weather": "Hava durumu",
+        "fx": "Döviz ve altın",
+        "prayer": "Namaz vakitleri",
+        "pharmacies": "Nöbetçi eczane",
+        "holidays": "Resmî tatiller",
+        "emergency": "Acil numaralar",
+        "outages": "Kesinti, uçuş ve feribot"
+      },
+      "weather": {
+        "title": "{district} hava durumu",
+        "h1": "{district} hava durumu",
+        "metaTitle": "{district} hava durumu bugün",
+        "metaDesc": "{district} için bugünün hava durumu: anlık sıcaklık, saatlik tahmin ve 10 günlük görünüm. {summary}",
+        "summary": "{date} tarihinde {district} için hava {condition}, sıcaklık {temp}°C. Bugün en düşük {min}°C, en yüksek {max}°C bekleniyor.",
+        "feels": "Hissedilen",
+        "humidity": "Nem",
+        "wind": "Rüzgâr",
+        "hourly": "Saatlik tahmin",
+        "daily": "10 günlük tahmin",
+        "min": "En düşük",
+        "max": "En yüksek",
+        "precip": "Yağış ihtimali",
+        "kph": "km/sa",
+        "now": "Şimdi",
+        "intro": "Anlık durum ve önümüzdeki günlerin tahmini. Veriler uluslararası bir meteoroloji hizmetinden alınır ve yaklaşık değerdir; resmî uyarılar için Meteoroloji Dairesi’ni takip edin."
+      },
+      "fx": {
+        "h1": "Döviz ve altın kurları",
+        "metaTitle": "Döviz ve altın kurları bugün: dolar, euro, sterlin, gram altın",
+        "metaDesc": "{date} güncel döviz kurları ve altın fiyatları. {summary}",
+        "summary": "Dolar {usd}, euro {eur}, sterlin {gbp}; gram altın {gold}.",
+        "currency": "Para birimi",
+        "buy": "Alış",
+        "sell": "Satış",
+        "mid": "Orta kur",
+        "change": "Değişim",
+        "gold": "Altın",
+        "goldGram": "Gram altın",
+        "goldCeyrek": "Çeyrek altın",
+        "goldYarim": "Yarım altın",
+        "goldTam": "Tam altın",
+        "goldOns": "Ons altın (USD)",
+        "indicative": "Altın fiyatları gösterge niteliğindedir; kuyumcu fiyatları farklı olabilir.",
+        "intro": "Türk lirası karşılığında günün kurları. Bu sayfa yatırım tavsiyesi vermez."
+      },
+      "prayer": {
+        "h1": "{district} namaz vakitleri",
+        "metaTitle": "{district} namaz vakitleri bugün",
+        "metaDesc": "{date} {district} namaz vakitleri: imsak {imsak}, öğle {ogle}, akşam {aksam}. Bir sonraki vakit ve yöntem bilgisiyle.",
+        "summary": "{date} günü {district} için imsak {imsak}, güneş {gunes}, öğle {ogle}, ikindi {ikindi}, akşam {aksam}, yatsı {yatsi}.",
+        "next": "Sıradaki vakit: {name}, {time}",
+        "method": "Hesaplama yöntemi: {method}",
+        "intro": "Vakitler yerel saatle gösterilir. Hesaplama resmî cetvele göre birkaç dakika farklı olabilir.",
+        "faq1q": "İmsak ile sabah ezanı aynı mıdır?",
+        "faq1a": "İmsak, tan ağarmasıyla başlayan sabah namazı vaktinin başlangıcıdır; sabah ezanı bu vakitte okunur.",
+        "faq2q": "Vakitler ilçeden ilçeye değişir mi?",
+        "faq2a": "Evet, KKTC’de ilçeler arasında birkaç dakikalık fark olabilir; bu yüzden ilçenizi seçin."
+      },
+      "pharmacies": {
+        "h1": "{district} nöbetçi eczaneler",
+        "metaTitle": "{district} nöbetçi eczane bugün ({date})",
+        "metaDesc": "{date} {district} nöbetçi eczaneleri: adres, telefon ve nöbet saatleri. {summary}",
+        "summary": "Bugün {district} için {count} nöbetçi eczane listeleniyor.",
+        "summaryNone": "Bugün {district} için nöbetçi eczane listesi alınamadı.",
+        "hours": "Nöbet saatleri",
+        "call": "Ara",
+        "map": "Haritada aç",
+        "intro": "Liste Kıbrıs Türk Eczacılar Birliği’nin yayımladığı nöbet çizelgesine dayanır. Gitmeden önce telefonla doğrulamanız önerilir.",
+        "faq1q": "Nöbetçi eczaneler hangi saatlerde açıktır?",
+        "faq1a": "Nöbet süresi eczaneye göre değişir; her satırda başlangıç ve bitiş saati gösterilir. Acil durumlarda 112’yi arayın.",
+        "faq2q": "Liste ne sıklıkla güncellenir?",
+        "faq2a": "Çizelge günlük olarak yeniden alınır; sayfanın üstündeki doğrulama saatine bakın.",
+        "empty": "Bu ilçe için bugün nöbetçi eczane görünmüyor. Komşu ilçelere bakın."
+      },
+      "holidays": {
+        "h1": "{year} KKTC resmî tatilleri",
+        "metaTitle": "{year} KKTC resmî tatilleri ve bayram günleri",
+        "metaDesc": "{year} yılı KKTC resmî tatil takvimi: bayramlar, ulusal günler ve yarım günler. {summary}",
+        "summary": "Sıradaki tatil: {name}, {date}.",
+        "summaryNone": "Yıl içinde kalan resmî tatil yok.",
+        "next": "Sıradaki tatil",
+        "daysLeft": "{count, plural, =0 {bugün} =1 {yarın} other {# gün sonra}}",
+        "kind": {
+          "official": "Resmî tatil",
+          "religious": "Dinî bayram",
+          "national": "Ulusal gün",
+          "half-day": "Yarım gün"
+        },
+        "intro": "Resmî tatil günleri ve dinî bayramlar. Dinî bayram tarihleri ay takvimine göre yıldan yıla kayar.",
+        "passed": "Geçmiş",
+        "upcoming": "Yaklaşan",
+        "faq1q": "Dinî bayram tarihleri neden her yıl değişir?",
+        "faq1a": "Dinî bayramlar ay takvimine göre belirlendiği için miladi takvimde her yıl yaklaşık on bir gün erkene kayar."
+      },
+      "emergency": {
+        "h1": "KKTC acil numaralar",
+        "metaTitle": "KKTC acil numaralar: ambulans, polis, itfaiye",
+        "metaDesc": "KKTC’de ambulans, polis, itfaiye ve diğer acil durum telefon numaraları; son doğrulama tarihiyle birlikte.",
+        "summary": "Acil durumda önce 112’yi arayın.",
+        "call": "Ara",
+        "intro": "Numaralar resmî kurumların sayfalarından doğrulanır. Sayfayı çevrimdışı da görebilmeniz için kaydedin.",
+        "faq1q": "Acil durumda önce hangi numarayı aramalıyım?",
+        "faq1a": "Yaşamı tehdit eden bir durumda 112 ambulansı arayın; polis ve itfaiye için aşağıdaki listeye bakın."
+      },
+      "outages": {
+        "h1": "Kesintiler, uçuş ve feribot",
+        "metaTitle": "KKTC elektrik ve su kesintileri, uçuş ve feribot bağlantıları",
+        "metaDesc": "Planlı elektrik ve su kesintileri ile Ercan uçuşları ve feribot seferleri için resmî sayfalara hızlı bağlantılar.",
+        "intro": "Kesinti bilgileri yayınlandığı ölçüde listelenir; boş liste, yayımlanmış bir kesinti olmadığı anlamına gelir. Uçuş ve feribot için kurumların kendi sayfalarına bağlantılar verilir.",
+        "none": "Şu anda yayımlanmış planlı kesinti görünmüyor.",
+        "power": "Elektrik",
+        "water": "Su",
+        "other": "Diğer",
+        "from": "Başlangıç",
+        "to": "Bitiş",
+        "links": "Resmî bağlantılar",
+        "linkKibtek": "Kıb-Tek: elektrik duyuruları",
+        "linkKibtekText": "Planlı elektrik kesintisi ve arıza duyuruları.",
+        "linkFlights": "Ercan uçuş bilgileri",
+        "linkFlightsText": "Kalkış ve varış saatleri için havalimanı sayfası.",
+        "linkFerry": "Feribot seferleri",
+        "linkFerryText": "Girne–Taşucu deniz yolculuğu sefer saatleri.",
+        "linkNote": "Bağlantılar editör tarafından seçilir; içeriklerinden sorumlu değiliz."
+      },
+      "hub": {
+        "pharmacyTitle": "Bugün nöbetçi eczane: {district}",
+        "allPharmacies": "Hepsi ({count})",
+        "call": "Ara",
+        "directions": "Yol tarifi",
+        "weatherNow": "{district} şu an",
+        "nextPrayer": "Sıradaki namaz vakti",
+        "usd": "Dolar",
+        "eur": "Euro",
+        "gold": "Gram altın",
+        "mine": "{district} için nöbetçi eczaneler"
+      }
+    },
+    "ozet": {
+      "title": "Günün Özeti",
+      "morning": "Sabah bülteni",
+      "evening": "Akşam bülteni",
+      "metaDesc": "{date} {edition}: KKTC’nin gününü sesli ve yazılı özetleyen bülten. Her haber için kaynaklara bağlantı.",
+      "notFound": "Bu tarih için özet bulunamadı.",
+      "notFoundText": "Bülten yayımlandığında burada görünür. Şimdilik son haberlere göz atın.",
+      "latest": "Son haberler",
+      "script": "Bülten metni",
+      "stories": "Bültendeki haberler",
+      "sources": "{count, plural, one {# kaynak} other {# kaynak}}",
+      "listen": "Dinle",
+      "play": "Oynat",
+      "pause": "Duraklat",
+      "resume": "Devam et",
+      "stop": "Durdur",
+      "speed": "Hız",
+      "voice": "Ses",
+      "noVoice": "Tarayıcınız sesli okumayı desteklemiyor. Metni okuyabilirsiniz.",
+      "duration": "Yaklaşık {min} dk",
+      "share": "Bülteni paylaş",
+      "whatsapp": "WhatsApp’ta paylaş",
+      "copy": "Bağlantıyı kopyala",
+      "other": "Diğer bülten",
+      "prev": "Önceki gün",
+      "today": "Bugünün özeti",
+      "aiNote": "Bu bülten yapay zekâ ile haber özetlerinden hazırlanır ve hata içerebilir."
+    },
+    "me": {
+      "savedTitle": "Kaydedilenler",
+      "savedMeta": "Kaydettiğiniz haberler bu cihazda saklanır.",
+      "savedEmpty": "Henüz kaydedilmiş haber yok",
+      "savedEmptyText": "Bir haberin yanındaki Kaydet düğmesine dokunun; burada görünür.",
+      "remove": "Kaldır",
+      "savedAt": "{time} kaydedildi",
+      "followTitle": "Takip ettiklerim",
+      "followMeta": "Takip ettiğiniz kaynaklar, konular ve ilçeler.",
+      "followEmpty": "Henüz kimseyi takip etmiyorsunuz",
+      "followEmptyText": "Kaynak, konu veya ilçe sayfalarındaki Takip et düğmesini kullanın ya da aşağıdan seçin.",
+      "followSuggest": "Önerilen takipler",
+      "kind": {
+        "source": "Kaynaklar",
+        "topic": "Konular",
+        "district": "İlçeler",
+        "category": "Kategoriler",
+        "author": "Yazarlar"
+      },
+      "unfollow": "Takibi bırak",
+      "follow": "Takip et",
+      "following": "Takip ediliyor",
+      "settingsTitle": "Ayarlar",
+      "settingsMeta": "Görünüm, dil, ilçe ve gizlilik tercihleri.",
+      "appearance": "Görünüm",
+      "language": "Dil",
+      "languageHint": "Arayüzün dili. Diğer diller yapay zekâ ile çevrildi, eksikler İngilizce görünür. Haber metinleri yayıncının dilinde (Türkçe) kalır.",
+      "district": "İlçem",
+      "districtNone": "Seçilmedi",
+      "districtHint": "Ana sayfada ilçenizin haberleri öne çıkar.",
+      "headline": "Başlık biçimi",
+      "headlineNeutral": "Tarafsız başlık",
+      "headlineOriginal": "Orijinal başlık",
+      "notifications": "Bildirimler",
+      "notificationsText": "Son dakika ve Günün Özeti bildirimlerini bu tarayıcı için aşağıdan açabilirsiniz; mobil uygulamada ayrıntılı ayarlar vardır.",
+      "privacy": "Gizlilik",
+      "privacyText": "Hesap yok; kişiselleştirme için yalnızca anonim bir cihaz profili kullanılır ve ancak bir kaynağı takip ettiğinizde ya da haber kaydettiğinizde oluşur.",
+      "analytics": "Anonim kullanım ölçümü",
+      "analyticsText": "Hangi sayfaların kullanıldığını kimliksiz ve toplu biçimde ölçeriz. Kapatabilirsiniz.",
+      "rotateId": "Ölçüm kimliğini yenile",
+      "rotated": "Ölçüm kimliği yenilendi",
+      "export": "Verilerimi indir",
+      "exportText": "Cihaz profilinizdeki takip, kayıt ve tercihleri JSON olarak indirin.",
+      "exportNone": "İndirilecek veri yok: bu cihazda profil oluşturulmadı.",
+      "delete": "Verilerimi sil",
+      "deleteText": "Cihaz profilini ve tüm bağlı verileri kalıcı olarak siler.",
+      "deleteConfirmTitle": "Verileriniz silinsin mi?",
+      "deleteConfirmText": "Takipleriniz, kayıtlı haberleriniz ve tercihleriniz kalıcı olarak silinir. Bu işlem geri alınamaz.",
+      "deleteDone": "Verileriniz silindi",
+      "deleteNone": "Bu cihazda silinecek profil yok.",
+      "hasProfile": "Bu cihazda bir profil var",
+      "noProfile": "Bu cihazda henüz profil oluşturulmadı",
+      "on": "Açık",
+      "off": "Kapalı",
+      "legalLinks": "Gizlilik politikası",
+      "install": "Uygulamayı yükle",
+      "installText": "{brand}’yı ana ekrana ekleyin; çevrimdışı da açılır.",
+      "installCta": "Yükle",
+      "installed": "Yüklü",
+      "installIos": "Safari’de Paylaş’a ve ardından Ana Ekrana Ekle’ye dokunun."
+    },
+    "ask": {
+      "title": "Haberlere Sor",
+      "meta": "Bugünkü haberler hakkında soru sorun; yanıtlar yalnızca kaynaklı haberlerden hazırlanır.",
+      "lead": "Soru sorun; yanıt yalnızca haber başlıkları ve özetlerinden, kaynaklarıyla birlikte hazırlanır.",
+      "label": "Sorunuz",
+      "submit": "Sor",
+      "asking": "Yanıt hazırlanıyor…",
+      "citations": "Dayanak haberler",
+      "consentTitle": "Sorunuz yapay zekâ sağlayıcısına gönderilecek",
+      "consentBody": "Yazdığınız soru yanıt üretmek için bir yapay zekâ hizmetine iletilir; cihaz kimliğinizle ilişkilendirilmez ve 30 gün saklanır.",
+      "consentAccept": "Kabul ediyorum",
+      "consentDecline": "Vazgeç",
+      "consentMore": "Gizlilik politikasını oku",
+      "refused": "Bu soruya yanıt veremiyoruz",
+      "refusal": {
+        "thin_evidence": "Bu konuda yeterli haber bulunamadı.",
+        "election": "Seçim dönemi: bu konuda yalnızca kaynak haberlere bakabilirsiniz.",
+        "advice": "Tıbbi, hukuki veya finansal tavsiye veremeyiz.",
+        "off_topic": "Soru haberlerle ilgili görünmüyor.",
+        "personal_data": "Kişisel veri içeren sorulara yanıt vermiyoruz.",
+        "unavailable": "Hizmet şu anda kullanılamıyor."
+      },
+      "error": "Bir sorun oluştu. Lütfen tekrar deneyin.",
+      "rate": "Çok fazla soru sordunuz; biraz bekleyin.",
+      "examples": "Örnek sorular",
+      "ex1": "Bugün Girne’de neler oldu?",
+      "ex2": "Elektrik kesintisi duyurusu var mı?",
+      "ex3": "Ekonomide bugünün öne çıkanları nedir?"
+    },
+    "legal": {
+      "draft": "TASLAK",
+      "draftNote": "Bu metin taslaktır ve hukuki görüş değildir; yayımlanmadan önce hukuk danışmanınca gözden geçirilmelidir. İşaretli alanlar doldurulacaktır.",
+      "onlyTr": "Bu metnin yalnızca Türkçe sürümü vardır.",
+      "toc": "İçindekiler"
+    },
+    "publisher": {
+      "title": "Yayıncı başvurusu",
+      "meta": "Yayıncılar için: haberlerinizin gösterimini yönetin, içerik kaldırma veya ortaklık talebi gönderin.",
+      "form": "Başvuru formu",
+      "name": "Adınız soyadınız",
+      "email": "E-posta (kurumsal tercih edilir)",
+      "org": "Yayın / kuruluş",
+      "role": "Unvanınız",
+      "url": "Haber bağlantısı (varsa)",
+      "scope": "Talebiniz",
+      "scopes": {
+        "remove_source": "Kaynağımı tamamen kaldırın",
+        "headline_link_only": "Yalnızca başlık ve bağlantı gösterilsin",
+        "no_ai": "Yapay zekâ özeti üretilmesin",
+        "no_images": "Görsellerim gösterilmesin",
+        "no_social": "Sosyal medyada kullanılmasın",
+        "snippet_length": "Alıntı uzunluğu kısaltılsın",
+        "remove_item": "Belirli bir içerik kaldırılsın"
+      },
+      "message": "Açıklama",
+      "affirm": "Bilgilerimin doğru olduğunu ve yetkili olduğumu beyan ederim.",
+      "privacy": "Başvurum yanıtlanmak için işlenir (KVKK aydınlatma metni).",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor…",
+      "ok": "Başvurunuz alındı",
+      "okText": "Referans: {id}. En geç {time} tarihine kadar yanıtlayacağız.",
+      "error": "Gönderilemedi. Lütfen alanları kontrol edip tekrar deneyin.",
+      "required": "Bu alan zorunlu"
+    },
+    "corrections": {
+      "title": "Düzeltmeler",
+      "meta": "Yayımladığımız yapay zekâ özetlerinde ve bültenlerde yaptığımız düzeltmelerin açık kaydı.",
+      "lead": "Hata bulduğumuzda burada açıkça yayımlarız.",
+      "empty": "Henüz düzeltme yok",
+      "emptyText": "Bir düzeltme yapıldığında bu sayfada tarihiyle birlikte görünür.",
+      "kind": {
+        "article": "Haber",
+        "story": "Gelişme",
+        "ai_text": "Yapay zekâ metni",
+        "digest": "Bülten",
+        "ask": "Haberlere Sor"
+      },
+      "view": "İlgili sayfa"
+    },
+    "bot": {
+      "title": "AdaBot",
+      "meta": "AdaBot, {brand}’nın haber başlıklarını ve özetlerini toplayan tarayıcıdır. Nasıl çalıştığı, nasıl engelleneceği ve iletişim.",
+      "lead": "AdaBot, {brand}’nın kamuya açık haber akışlarını ve sayfalarını okuyan tarayıcıdır.",
+      "h1": "AdaBot ne yapar?",
+      "p1": "Yalnızca kamuya açık RSS/Atom akışlarını ve haber sayfalarını okur; giriş gerektiren alanlara girmez.",
+      "p2": "Yayıncı sitelerine aşırı yük bindirmemek için istekleri yavaş ve kaynak başına sınırlı yapar; robots.txt kurallarına uyar.",
+      "p3": "Başlık, kısa özet ve küçük görseli gösterir; her sayfada orijinal habere bağlantı verir. Okurların IP adresleri yayıncılara iletilmez.",
+      "h2": "Nasıl engellenir veya yavaşlatılır?",
+      "block": "robots.txt dosyanıza şunu ekleyin:",
+      "blockAlt": "Sayfa düzeyinde nosnippet, noai veya max-snippet işaretlerini de otomatik olarak yeniden denetleriz.",
+      "h3": "İletişim",
+      "contact": "Yayıncı başvuru formunu kullanın: içerik kaldırma talepleri 24 saat içinde ara tedbirle yanıtlanır.",
+      "ua": "Kullanıcı aracısı"
+    }
+  },
+  "Company": {
+    "about": {
+      "title": "Hakkımızda",
+      "emailMissing": "E-posta adresi yayın öncesinde işletmeci tarafından eklenecek. Bu sırada aşağıdaki bağlantıdaki formu kullanabilirsiniz.",
+      "metaDesc": "{brand} nedir, haberleri nasıl derler, yapay zekâyı nasıl kullanır: ilkelerimiz ve çalışma biçimimiz.",
+      "lead": "{brand}, Kuzey Kıbrıs'ın gündemini yerel, Türkiye ve dünya kaynaklarından tek akışta toplar; aynı olayı anlatan haberleri bir araya getirir ve kısa, kaynaklı özetlerle sunar.",
+      "s1": {
+        "h": "Ne yapıyoruz",
+        "p": "Yayıncıların kamuya açık beslemelerinden başlık, kısa özet ve görsel alır, her olayı tek bir hikâye sayfasında toplarız. Haberin tamamı için her zaman yayıncının sayfasına bağlantı veririz; okurlarımızı kaynağa yönlendirmek işimizin parçasıdır."
+      },
+      "s2": {
+        "h": "Yapay zekâyı nasıl kullanıyoruz",
+        "p": "Özetler, “neden önemli” notları, tarafsız başlık önerileri ve çeviriler yapay zekâ ile üretilir ve her birinde “AI” etiketi bulunur. Orijinal başlık ve orijinal metin her zaman bir dokunuş uzaktadır. Hatalı ya da yanıltıcı bir şey görürseniz bildirebilirsiniz; bildirimler incelenir."
+      },
+      "s3": {
+        "h": "Editoryal ilkeler",
+        "p": "Haber üretmeyiz; yayıncıların işini onlara okur göndererek destekleriz. Seçim dönemlerinde siyasi içeriği yorumlamayız. Düzeltmeler herkese açık bir kayıtta tutulur."
+      },
+      "s4": {
+        "h": "Gizlilik",
+        "p": "Hesap açmanız gerekmez. Kişiselleştirme, cihazınıza bağlı anonim bir profille yapılır ve tamamını istediğiniz an silebilirsiniz."
+      },
+      "contact": "İletişime geçin",
+      "corrections": "Düzeltme kaydı",
+      "imprint": "Künye"
+    },
+    "contact": {
+      "title": "İletişim",
+      "metaDesc": "{brand} ile iletişim: genel sorular, yayıncı başvuruları, düzeltme ve içerik kaldırma, kişisel veri talepleri.",
+      "lead": "Konunuza uygun kanalı seçin; böylece yanıtımız daha hızlı gelir.",
+      "general": "Genel sorular ve geri bildirim",
+      "ads": "Reklam ve iş birliği",
+      "privacy": "Kişisel veriler (KVKK)",
+      "emailMissing": "E-posta adresi yayın öncesinde işletmeci tarafından eklenecek.",
+      "topics": "Doğru kanal",
+      "t1": {
+        "h": "Yayıncı başvurusu",
+        "p": "Kaynağınızı eklemek ya da içerik tercihlerinizi güncellemek için.",
+        "a": "Yayıncı başvurusu"
+      },
+      "t2": {
+        "h": "İçerik kaldırma ve telif",
+        "p": "Telif ya da kişilik hakkı bildirimleri için.",
+        "a": "Kaldırma talebi"
+      },
+      "t3": {
+        "h": "Düzeltme ve yanıt",
+        "p": "Hatalı bir bilgi ya da yanıltıcı başlık için.",
+        "a": "Düzeltmeler"
+      },
+      "t4": {
+        "h": "Kişisel veri talepleri",
+        "p": "Verilerinizi silmek ya da bilgi almak için ayarlardan kendiniz yapabilirsiniz.",
+        "a": "Ayarlar"
+      },
+      "social": "Bizi takip edin"
+    },
+    "advertise": {
+      "title": "Reklam ve yayıncılar",
+      "emailMissing": "E-posta adresi yayın öncesinde işletmeci tarafından eklenecek. Bu sırada aşağıdaki bağlantıdaki formu kullanabilirsiniz.",
+      "metaDesc": "{brand} üzerinde reklam vermek ya da yayıncı olarak yer almak için bilgiler.",
+      "lead": "{brand}, yerel okura ulaşmak isteyen markalar ve okurlarına ulaşmak isteyen yayıncılar için tasarlandı.",
+      "brands": {
+        "h": "Markalar için",
+        "p": "Reklamlar her zaman “Reklam” etiketiyle ve içerikten ayrı alanlarda gösterilir; sayfa düzenini bozmayan sabit boyutlu alanlar kullanılır. Reklam alanları henüz yayında değildir; ön talepleriniz için aşağıdaki adrese yazın."
+      },
+      "publishers": {
+        "h": "Yayıncılar için",
+        "p": "Yayına katılmak ücretsizdir. Başlık, kısa özet ve küçük görsel gösterilir, her haberde sizin sayfanıza net bir bağlantı bulunur. Bağlantılar izleme parametresiyle size gelen okuru ölçmenize izin verir. Dilediğiniz zaman kaldırma isteyebilirsiniz."
+      },
+      "readers": {
+        "h": "Okurlarımız",
+        "p": "KKTC'ye odaklı, mobil ağırlıklı ve gün boyu haber takip eden bir kitle. Ölçümlerimiz kişisel veri toplamadan yapılır."
+      },
+      "apply": "Yayıncı başvurusu",
+      "contact": "Bize yazın"
+    }
+  },
+  "Engage": {
+    "like": "Beğen",
+    "liked": "Beğenildi",
+    "likeCount": "{count, plural, one {# beğeni} other {# beğeni}}",
+    "likeError": "Beğeni şu an kaydedilemedi",
+    "author": "Yazar",
+    "byAuthor": "Yazar: {name}",
+    "authorPage": "{name} imzalı haberler",
+    "authorKicker": "Yazar",
+    "authorEmpty": "Bu yazara ait haber bulunamadı.",
+    "authors": "Yazarlar",
+    "followAuthor": "Yazarı takip et",
+    "translated": "AI ile çevrildi",
+    "seeOriginal": "Orijinalini gör",
+    "seeTranslation": "Çeviriyi göster",
+    "translating": "Çeviriliyor…",
+    "translateNote": "Başlık ve kısa özet yapay zekâ ile çevrilir; hata içerebilir.",
+    "originalLang": "Orijinal dil",
+    "readerTitle": "Okuyucu modu",
+    "readerLead": "Dikkat dağıtmayan sade bir görünümde okuyun: yazı boyutu, satır aralığı ve tema size göre ayarlanır.",
+    "mute": "Sessize al",
+    "unmute": "Sesi aç",
+    "carouselPrev": "Önceki öne çıkan haber",
+    "carouselNext": "Sonraki öne çıkan haber",
+    "filter": "Filtre",
+    "filterTitle": "Haberleri filtrele",
+    "filterCategory": "Kategori",
+    "filterAll": "Tümü",
+    "filterSort": "Sıralama",
+    "sortLatest": "En yeni",
+    "sortPopular": "Popüler",
+    "filterRegion": "Bölge",
+    "filterRegionHeader": "Üstteki seçim",
+    "filterApply": "Uygula",
+    "filterReset": "Sıfırla",
+    "filterEmpty": "Bu filtreyle haber bulunamadı",
+    "filterEmptyText": "Filtreyi gevşetmeyi ya da sıfırlamayı deneyin.",
+    "density": {
+      "label": "Görünüm",
+      "card": "Kartlar",
+      "list": "Liste"
+    }
+  },
+  "PushHelp": {
+    "ios": {
+      "title": "iPhone’da bildirim için önce Ada’yı ana ekrana ekleyin",
+      "s1": "Paylaş düğmesine dokunun",
+      "s1h": "Safari’de ekranın altındaki kare ve ok simgesi.",
+      "s2": "“Ana Ekrana Ekle”yi seçin",
+      "s2h": "Listeyi kaydırın, sonra sağ üstte “Ekle”ye dokunun.",
+      "s3": "Ada’yı ana ekrandan açın",
+      "s3h": "Orada “Bildirimleri aç”a dokunup izin verin."
+    },
+    "denied": {
+      "title": "Bildirimler kapalı. Şöyle açabilirsiniz",
+      "a1": "Adres çubuğunun solundaki kilit ya da ayar simgesine dokunun.",
+      "a2": "“Bildirimler”i bulun.",
+      "a3": "“İzin ver”i seçin.",
+      "i1": "iPhone’un Ayarlar uygulamasını açın.",
+      "i2": "“Bildirimler” bölümünden Ada’ya dokunun.",
+      "i3": "“Bildirimlere izin ver”i açın.",
+      "after": "Sonra bu sayfaya dönüp yenileyin."
+    },
+    "prefs": {
+      "breaking": "Son dakika",
+      "breakingHint": "Önemli gelişmeler olunca haber verir.",
+      "digest": "Günün Özeti",
+      "digestHint": "Sabah ve akşam kısa özet.",
+      "district": "İlçemdeki haberler",
+      "districtHint": "Yalnızca seçtiğiniz ilçeyi ilgilendirenler.",
+      "perDay": "Günde en fazla",
+      "quiet": "Gece sessiz olsun",
+      "quietHint": "{from} ile {to} arasında bildirim gelmez."
+    }
+  },
+  "Briefing": {
+    "title": "Günün Özeti",
+    "metaTitle": "Günün Özeti: günün haberleri, sesli dinleyin",
+    "metaDesc": "KKTC’nin günün haberleri tek yerde: her haber için kısa özet, kaynak adları ve sesli dinleme.",
+    "edition": {
+      "morning": "Sabah",
+      "evening": "Akşam"
+    },
+    "scopeLabel": "Bölge",
+    "scopeAll": "Tüm KKTC",
+    "count": "{count} haber, yaklaşık {minutes} dk",
+    "cardSub": "{count} haber, {minutes} dakika",
+    "cardCta": "Özeti aç",
+    "listen": "Dinle",
+    "playerLabel": "Sesli özet oynatıcısı",
+    "play": "Dinle",
+    "pause": "Duraklat",
+    "replay": "Baştan dinle",
+    "prev": "Önceki haber",
+    "next": "Sonraki haber",
+    "speed": "Okuma hızı {value} kat. Değiştirmek için seçin",
+    "speedChange": "Okuma hızı",
+    "voice": "Ses",
+    "goTo": "{n}. habere git",
+    "storyOf": "Haber {current}/{total}",
+    "intro": "Giriş",
+    "outro": "Kapanış",
+    "time": "{elapsed} / {total}",
+    "progress": "Haber ilerlemesi",
+    "noSpeech": "Bu tarayıcı sesli okumayı desteklemiyor. Özeti aşağıdan okuyabilirsiniz.",
+    "noVoice": "Bu cihazda Türkçe ses bulunamadı. Varsayılan ses kullanılacak, okunuşu bozuk olabilir.",
+    "stories": "Günün haberleri",
+    "openStory": "Haberi aç",
+    "sourceNote": "Kaynağın kısa açıklaması",
+    "sourcesMore": "+{count} kaynak",
+    "nowReading": "Şimdi okunuyor",
+    "aiNote": "Özetler yapay zekâ ile hazırlanır ve yalnızca kaynak başlık ve açıklamalarına dayanır. Ayrıntı için haberin kaynağına gidin.",
+    "unavailable": "Bugünün özeti henüz hazır değil",
+    "unavailableText": "Haberler geldikçe burada toplanır. Biraz sonra tekrar bakın.",
+    "latest": "Son haberler",
+    "homeEyebrow": "Bugün"
+  }
+}

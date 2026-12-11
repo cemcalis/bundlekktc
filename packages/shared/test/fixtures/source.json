@@ -1,0 +1,21 @@
+{
+  "id": "demo-gazete",
+  "name": "Örnek Gazete",
+  "shortName": "Örnek Gazete",
+  "region": "kktc",
+  "country": "KKTC",
+  "lang": "tr",
+  "kind": "newspaper",
+  "homepage": "https://demo-gazete.example/",
+  "logoUrl": null,
+  "defaultCategory": "gundem",
+  "weight": 0.8,
+  "social": {
+    "instagram": null,
+    "facebook": null,
+    "x": null
+  },
+  "linkOnly": false,
+  "lastItemAt": "2026-11-26T08:15:00.000Z",
+  "articleCount7d": 120
+}

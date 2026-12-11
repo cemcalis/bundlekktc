@@ -1,0 +1,34 @@
+/* polish-web: editorial calm layer. Loaded after glass.css and readable.css. No colours here, tokens only. */
+
+/* Small labels read as normal words (owner: simple enough for an elderly reader). The one loud exception is the
+   breaking chip, which opts back in with .ada-caps. */
+.ada-t-overline {
+  text-transform: none;
+  letter-spacing: 0.005em;
+  font-weight: 700;
+}
+.ada-caps {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* Calmer chrome: slimmer ticker strip, one hairline instead of two. */
+.ada-widgets-strip ul {
+  padding-block: 0;
+  gap: 1.25rem;
+}
+.ada-widgets-strip {
+  font-size: 0.8125rem;
+}
+
+/* Cards: tabular meta never wraps mid-token; headline gets the space. */
+[data-card="standard"] [data-card-body] {
+  gap: 0.625rem;
+}
+
+/* Fields that draw their focus ring on the wrapper (focus-within) opt out of the global outline; the global
+   rule is unlayered, so Tailwind's outline-none alone cannot win and produced a ring inside the ring. */
+input.outline-none:focus-visible,
+textarea.outline-none:focus-visible {
+  outline: none;
+}

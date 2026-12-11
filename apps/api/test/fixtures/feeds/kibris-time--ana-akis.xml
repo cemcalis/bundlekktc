@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Kıbrıs Time</title>
+    <link>https://www.kibristime.com</link>
+    <description>Haberde Özgür - Yorumda Kalite</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.kibristime.com/rss" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Kibris Time</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:32 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.kibristime.com/rss"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Akaryakıt fiyatlarında indirime gidiliyor.]]></title>
+      <link>https://www.kibristime.com/akaryakit-fiyatlarinda-indirime-gidiliyor-1</link>
+      <atom:link rel="self" href="https://www.kibristime.com/akaryakit-fiyatlarinda-indirime-gidiliyor-1" type="application/rss+xml"/>
+      <description><![CDATA[Bu gece yarısından itibaren 95 oktan benzin 77,12 TL'den 71,12 TL’ye, 98 oktan benzin 78,12 TL'den 72,12 TL’ye gerilerken, euro dizel ve gaz yağı ise 76,00 TL'den 72,00 TL’ye inecek.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.kibristime.com/akaryakit-fiyatlarinda-indirime-gidiliyor-1</guid>
+      <pubDate>Wed, 25 Nov 2026 20:54:00 +0300</pubDate>
+      <enclosure url="https://kibristimecom.teimg.com/crop/1280x720/kibristime-com/uploads/2026/11/1795619708310akaryakit-benzin-pompa.jpg" type="image/jpeg" length="55850"/>
+    </item>
+    <item>
+      <title><![CDATA[“Halkımız kopyacılara değil, UBP’ye oy verecek”]]></title>
+      <link>https://www.kibristime.com/halkimiz-kopyacilara-degil-ubpye-oy-verecek</link>
+      <atom:link rel="self" href="https://www.kibristime.com/halkimiz-kopyacilara-degil-ubpye-oy-verecek" type="application/rss+xml"/>
+      <description><![CDATA[Başbakan, Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, seçim gündemini UBP’nin açıkladığı projeler, yasa önerileri ve reformların belirlediğini ifade etti.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.kibristime.com/halkimiz-kopyacilara-degil-ubpye-oy-verecek</guid>
+      <pubDate>Wed, 25 Nov 2026 20:52:00 +0300</pubDate>
+      <enclosure url="https://kibristimecom.teimg.com/crop/1280x720/kibristime-com/uploads/2026/11/v2normalhaberboyutuablonsuzkopyaskopyaskopyaskopyaskopyaskopyas-2026-10-05t161204276-1791206153.webp" type="image/jpeg" length="20713"/>
+    </item>
+    <item>
+      <title><![CDATA[“7 Aralık’ta kamu okullarında eğitime bir gün ara verilecek, seçim görevlileri izinli sayılacak”]]></title>
+      <link>https://www.kibristime.com/7-aralikta-kamu-okullarinda-egitime-bir-gun-ara-verilecek-secim-gorevlileri-izinli-sayilacak</link>
+      <atom:link rel="self" href="https://www.kibristime.com/7-aralikta-kamu-okullarinda-egitime-bir-gun-ara-verilecek-secim-gorevlileri-izinli-sayilacak" type="application/rss+xml"/>
+      <description><![CDATA[Başbakanlık, 6 Aralık seçimleri dolayısıyla 7 Aralık’ta kamu okullarında eğitim ve öğretime bir gün ara verileceğini, sandık görevlilerinin de idari izinli sayılacağını bildirdi.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.kibristime.com/7-aralikta-kamu-okullarinda-egitime-bir-gun-ara-verilecek-secim-gorevlileri-izinli-sayilacak</guid>
+      <pubDate>Wed, 25 Nov 2026 16:02:00 +0300</pubDate>
+      <enclosure url="https://kibristimecom.teimg.com/crop/1280x720/kibristime-com/uploads/2026/11/1795609713741basbakanlik.jpg" type="image/jpeg" length="73129"/>
+    </item>
+    <item>
+      <title><![CDATA[Denktaş’tan gençlere kredi, vergi muafiyeti ve staj desteği önerisi]]></title>
+      <link>https://www.kibristime.com/denktastan-genclere-kredi-vergi-muafiyeti-ve-staj-destegi-onerisi</link>
+      <atom:link rel="self" href="https://www.kibristime.com/denktastan-genclere-kredi-vergi-muafiyeti-ve-staj-destegi-onerisi" type="application/rss+xml"/>
+      <description><![CDATA[Toplumsal Adalet ve Mücadele Partisi (TAM Parti) Genel Başkanı Serdar Denktaş, genç girişimcilere iki yıllık kredi, ilk yıl ödemesiz dönem ve beş yıl vergi muafiyeti önerdi, koşulsuz bedelli askerlik, GKK’nın geleceği ve stajyer gençlerin sosyal sigorta primleri konusunda değerlendirmelerde bulundu.]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.kibristime.com/denktastan-genclere-kredi-vergi-muafiyeti-ve-staj-destegi-onerisi</guid>
+      <pubDate>Wed, 25 Nov 2026 15:14:00 +0300</pubDate>
+      <enclosure url="https://kibristimecom.teimg.com/crop/1280x720/kibristime-com/uploads/2026/11/1795605032923denktas-bedesten-2.jpg" type="image/jpeg" length="46521"/>
+    </item>
+    <item>
+      <title><![CDATA[Ecel misafir olduğu evde yakaladı]]></title>
+      <link>https://www.kibristime.com/ecel-misafir-oldugu-evde-yakaladi</link>
+      <atom:link rel="self" href="https://www.kibristime.com/ecel-misafir-oldugu-evde-yakaladi" type="application/rss+xml"/>
+      <description><![CDATA[41 yaşındaki Önder Özengil hayatını kaybetti]]></description>
+      <category>KIBRIS</category>
+      <guid>https://www.kibristime.com/ecel-misafir-oldugu-evde-yakaladi</guid>
+      <pubDate>Wed, 25 Nov 2026 14:53:00 +0300</pubDate>
+      <enclosure url="https://kibristimecom.teimg.com/crop/1280x720/kibristime-com/uploads/2026/11/1748854729439ambulans17-32.jpeg" type="image/jpeg" length="68916"/>
+    </item>
+</channel>
+</rss>

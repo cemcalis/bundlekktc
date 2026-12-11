@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Science & Environment]]></description>
+        <link>https://www.bbc.co.uk/news/science_and_environment</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/science_and_environment</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:02:46 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Hundreds of thousands still without power a day after US slammed with Thanksgiving storms]]></title>
+            <description><![CDATA[Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 01:55:33 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058e/live/011ab230-eaab-11f1-9d2d-dd9286f639a6.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza]]></title>
+            <description><![CDATA[There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo#0</guid>
+            <pubDate>Fri, 27 Nov 2026 20:34:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a324/live/235d3bb0-ea97-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[New satellite data shows how fast some African cities are sinking]]></title>
+            <description><![CDATA[Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq074p95z4llo#0</guid>
+            <pubDate>Fri, 27 Nov 2026 19:03:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3110/live/92589920-e988-11f1-9d1c-4dcc8fcde666.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Severe Thanksgiving storms leave roads flooded and trees fallen]]></title>
+            <description><![CDATA[Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/ckvg20y511p4o#0</guid>
+            <pubDate>Fri, 27 Nov 2026 16:46:47 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8b3/live/b600e9f0-ea81-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA['Can't control the weather': Sadness as Macy's Thanksgiving parade postponed]]></title>
+            <description><![CDATA[Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo#0</guid>
+            <pubDate>Fri, 27 Nov 2026 15:27:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/257b/live/9b91c8f0-ea72-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+    </channel>
+</rss>

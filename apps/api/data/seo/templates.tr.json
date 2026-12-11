@@ -1,0 +1,62 @@
+{
+  "locale": "tr",
+  "ogLocale": "tr_TR",
+  "complete": true,
+  "title": {
+    "article": "{headline} | {brand}",
+    "story": "{headline} | {brand}",
+    "category": "{name} Haberleri | {brand}",
+    "topic": "{name} Haberleri | {brand}",
+    "district": "{name} Haberleri | {brand}",
+    "source": "{name} Haberleri ve Manşetleri | {brand}",
+    "archive": "{name} Haber Arşivi | {brand}",
+    "rehber": "{name} | {brand}",
+    "home": "{brand} | KKTC Haberleri, Son Dakika ve Gündem"
+  },
+  "description": {
+    "category": "KKTC ve çevresinden {name} haberleri: tüm kaynaklardan son gelişmeler, AI destekli kısa özetlerle tek sayfada. {tagline}",
+    "topic": "{name} konusundaki son haberler: farklı kaynaklardan gelişmeler, AI destekli özetler ve kaynak bağlantıları {brand} sayfasında. {tagline}",
+    "district": "{name} bölgesinden son haberler, yerel gelişmeler ve kaynak bağlantıları AI destekli özetlerle {brand} sayfasında. {tagline}",
+    "source": "{name} kaynağından yayımlanan son haberlerin AI destekli kısa özetleri ve kaynağa doğrudan bağlantılar {brand} sayfasında. {tagline}",
+    "archive": "{name} tarihinde yayımlanan KKTC haberlerinin arşivi: kategorilere göre özetler ve kaynak bağlantıları {brand} sayfasında. {tagline}",
+    "rehber": "{name}: güncel, yerel ve doğrulanabilir bilgi {brand} sayfasında. Kaynaklar ve son güncelleme saati sayfada belirtilir. {tagline}",
+    "home": "KKTC'den son dakika haberleri, gündem ve yerel gelişmeler: tüm kaynaklar tek akışta, AI destekli kısa özetlerle ve kaynağa doğrudan bağlantılarla. {tagline}"
+  },
+  "fillers": {
+    "article": [
+      "Kaynak: {source}.",
+      "Haberin AI destekli özetini, ilgili gelişmeleri ve kaynağa bağlantıyı {brand} sayfasında bulabilirsiniz.",
+      "{tagline}"
+    ],
+    "story": [
+      "{count} kaynaktan derlenen gelişmenin özeti, zaman çizelgesi ve kaynak bağlantıları {brand} sayfasında.",
+      "{tagline}"
+    ]
+  },
+  "labels": {
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbStories": "Haberler",
+    "breadcrumbArchive": "Arşiv",
+    "breadcrumbTopics": "Konular",
+    "breadcrumbDistricts": "İlçeler",
+    "breadcrumbSources": "Kaynaklar",
+    "breadcrumbRehber": "Rehber",
+    "aiAssisted": "AI destekli özet",
+    "creditText": "Kaynak: {source}. Sayfadaki özet yapay zeka desteğiyle hazırlanmıştır; özgün haber kaynağında yayımlanmıştır.",
+    "page": "Sayfa"
+  },
+  "months": [
+    "Ocak",
+    "Şubat",
+    "Mart",
+    "Nisan",
+    "Mayıs",
+    "Haziran",
+    "Temmuz",
+    "Ağustos",
+    "Eylül",
+    "Ekim",
+    "Kasım",
+    "Aralık"
+  ]
+}

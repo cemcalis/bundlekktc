@@ -1,0 +1,555 @@
+/* GENERATED from src/tokens.ts by scripts/build-css.mjs. Do not edit by hand. */
+/* Usage (web): @import "tailwindcss"; @import "@ada/tokens/tokens.css";  Theme switch: <html data-theme="dark"> or class="dark". */
+
+:root {
+  --ada-bg: #FFFFFF;
+  --ada-bg-sunken: #F5F5F5;
+  --ada-surface: #FFFFFF;
+  --ada-surface-raised: #FFFFFF;
+  --ada-border: #E4E4E4;
+  --ada-border-strong: #7F7F7F;
+  --ada-text-1: #000000;
+  --ada-text-2: #3D3D3D;
+  --ada-text-3: #595959;
+  --ada-brand: #0A5F78;
+  --ada-brand-hover: #074C61;
+  --ada-brand-contrast: #FFFFFF;
+  --ada-brand-soft: #E3F0F4;
+  --ada-brand-soft-text: #07485C;
+  --ada-accent: #E58A1F;
+  --ada-accent-text: #8F4B09;
+  --ada-accent-soft: #F5F5F5;
+  --ada-breaking: #C4271E;
+  --ada-on-breaking: #FFFFFF;
+  --ada-breaking-soft: #FDE8E6;
+  --ada-success: #1F7A3E;
+  --ada-success-soft: #E2F4E8;
+  --ada-warning: #8A5A00;
+  --ada-warning-soft: #FFF1C2;
+  --ada-info: #1D5F94;
+  --ada-info-soft: #E1EDF8;
+  --ada-focus-ring: #0A5F78;
+  --ada-overlay: rgba(0,0,0,0.5);
+  --ada-image-scrim: rgba(0,0,0,0.72);
+  --ada-skeleton-base: #F0F0F0;
+  --ada-skeleton-highlight: #FAFAFA;
+  --ada-cat-gundem: #1D4E89;
+  --ada-cat-gundem-on: #FFFFFF;
+  --ada-cat-gundem-soft: #E1EAF6;
+  --ada-cat-gundem-soft-text: #173F70;
+  --ada-cat-gundem-grad-a: #1D4E89;
+  --ada-cat-gundem-grad-b: #2F7BB8;
+  --ada-cat-siyaset: #4A5568;
+  --ada-cat-siyaset-on: #FFFFFF;
+  --ada-cat-siyaset-soft: #E6E8EC;
+  --ada-cat-siyaset-soft-text: #3A4354;
+  --ada-cat-siyaset-grad-a: #3A4354;
+  --ada-cat-siyaset-grad-b: #68758C;
+  --ada-cat-ekonomi: #55701D;
+  --ada-cat-ekonomi-on: #FFFFFF;
+  --ada-cat-ekonomi-soft: #E8EED3;
+  --ada-cat-ekonomi-soft-text: #435A16;
+  --ada-cat-ekonomi-grad-a: #44581A;
+  --ada-cat-ekonomi-grad-b: #7E9A33;
+  --ada-cat-spor: #B4491F;
+  --ada-cat-spor-on: #FFFFFF;
+  --ada-cat-spor-soft: #FADFD2;
+  --ada-cat-spor-soft-text: #8E3716;
+  --ada-cat-spor-grad-a: #9A3D18;
+  --ada-cat-spor-grad-b: #DD7A3E;
+  --ada-cat-teknoloji: #4F46B5;
+  --ada-cat-teknoloji-on: #FFFFFF;
+  --ada-cat-teknoloji-soft: #E5E3F7;
+  --ada-cat-teknoloji-soft-text: #3E3792;
+  --ada-cat-teknoloji-grad-a: #3F3896;
+  --ada-cat-teknoloji-grad-b: #7A70DA;
+  --ada-cat-yasam: #0B7A6C;
+  --ada-cat-yasam-on: #FFFFFF;
+  --ada-cat-yasam-soft: #D8F0EB;
+  --ada-cat-yasam-soft-text: #095F54;
+  --ada-cat-yasam-grad-a: #09675B;
+  --ada-cat-yasam-grad-b: #2DAE9C;
+  --ada-cat-magazin: #B03A66;
+  --ada-cat-magazin-on: #FFFFFF;
+  --ada-cat-magazin-soft: #F9E0E9;
+  --ada-cat-magazin-soft-text: #8C2D51;
+  --ada-cat-magazin-grad-a: #912C52;
+  --ada-cat-magazin-grad-b: #D96A93;
+  --ada-cat-dunya: #3A3A3A;
+  --ada-cat-dunya-on: #FFFFFF;
+  --ada-cat-dunya-soft: #EDEDED;
+  --ada-cat-dunya-soft-text: #2B2B2B;
+  --ada-cat-dunya-grad-a: #1F1F1F;
+  --ada-cat-dunya-grad-b: #5E5E5E;
+  --ada-shadow-e0: none;
+  --ada-shadow-e1: 0 1px 2px rgba(0,0,0,0.06), 0 1px 1px rgba(0,0,0,0.04);
+  --ada-shadow-e2: 0 2px 6px rgba(0,0,0,0.06), 0 8px 20px -8px rgba(0,0,0,0.12);
+  --ada-shadow-e3: 0 6px 16px rgba(0,0,0,0.08), 0 18px 40px -12px rgba(0,0,0,0.18);
+  --ada-shadow-e4: 0 12px 28px rgba(0,0,0,0.12), 0 32px 64px -20px rgba(0,0,0,0.26);
+  --ada-glass-thin: rgba(255,255,255,0.6);
+  --ada-glass-regular: rgba(255,255,255,0.74);
+  --ada-glass-thick: rgba(255,255,255,0.94);
+  --ada-glass-bar: rgba(255,255,255,0.84);
+  --ada-glass-on-image: rgba(0,0,0,0.58);
+  --ada-glass-solid: #FFFFFF;
+  --ada-glass-solid-thick: #FFFFFF;
+  --ada-glass-solid-bar: #FFFFFF;
+  --ada-glass-solid-on-image: #141414;
+  --ada-glass-stroke: rgba(255,255,255,1);
+  --ada-glass-edge: rgba(0,0,0,0.10);
+  --ada-glass-shade: rgba(0,0,0,0.12);
+  --ada-glass-specular: rgba(255,255,255,1);
+  --ada-glass-shade-mix: 16%;
+  --ada-glass-shadow-sm: 0 1px 1px rgba(0,0,0,0.05), 0 4px 10px -4px rgba(0,0,0,0.14);
+  --ada-glass-shadow: 0 1px 1px rgba(0,0,0,0.04), 0 8px 20px -8px rgba(0,0,0,0.16), 0 24px 48px -24px rgba(0,0,0,0.18);
+  color-scheme: light;
+  --ada-font-display: var(--font-fraunces, 'Fraunces'), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --ada-font-sans: var(--font-manrope, 'Manrope'), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ada-space-0: 0px;
+  --ada-space-1: 4px;
+  --ada-space-2: 8px;
+  --ada-space-3: 12px;
+  --ada-space-4: 16px;
+  --ada-space-5: 20px;
+  --ada-space-6: 24px;
+  --ada-space-7: 28px;
+  --ada-space-8: 32px;
+  --ada-space-10: 40px;
+  --ada-space-12: 48px;
+  --ada-space-14: 56px;
+  --ada-space-16: 64px;
+  --ada-space-20: 80px;
+  --ada-space-24: 96px;
+  --ada-space-0_5: 2px;
+  --ada-space-1_5: 6px;
+  --ada-radius-none: 0px;
+  --ada-radius-xs: 4px;
+  --ada-radius-sm: 8px;
+  --ada-radius-md: 12px;
+  --ada-radius-lg: 16px;
+  --ada-radius-xl: 24px;
+  --ada-radius-xxl: 32px;
+  --ada-radius-pill: 999px;
+  --ada-z-base: 0;
+  --ada-z-sticky: 10;
+  --ada-z-header: 20;
+  --ada-z-tab-bar: 30;
+  --ada-z-mini-player: 35;
+  --ada-z-dropdown: 40;
+  --ada-z-sheet: 50;
+  --ada-z-modal: 60;
+  --ada-z-toast: 70;
+  --ada-z-tooltip: 80;
+  --ada-dur-instant: 90ms;
+  --ada-dur-fast: 140ms;
+  --ada-dur-base: 220ms;
+  --ada-dur-slow: 360ms;
+  --ada-dur-page: 480ms;
+  --ada-dur-shimmer: 1400ms;
+  --ada-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ada-ease-decelerate: cubic-bezier(0, 0, 0, 1);
+  --ada-ease-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --ada-ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+  --ada-glass-blur-thin: 12px;
+  --ada-glass-blur-regular: 24px;
+  --ada-glass-blur-thick: 40px;
+  --ada-glass-saturate: 1.8;
+  --ada-spring-snappy: linear(0, 0.014, 0.051, 0.103, 0.163, 0.228, 0.294, 0.359, 0.421, 0.481, 0.536, 0.587, 0.634, 0.676, 0.715, 0.749, 0.78, 0.807, 0.831, 0.853, 0.872, 0.888, 0.903, 0.916, 0.927, 0.937, 0.945, 0.953, 0.959, 0.965, 0.969, 0.974, 0.977, 0.98, 0.983, 0.985, 0.988, 0.989, 0.991, 0.992, 0.993, 0.994, 0.995, 0.996, 0.996, 0.997, 0.997, 0.998, 1);
+  --ada-spring-snappy-dur: 380ms;
+  --ada-spring-bouncy: linear(0, 0.028, 0.102, 0.206, 0.328, 0.458, 0.587, 0.707, 0.815, 0.908, 0.984, 1.043, 1.085, 1.114, 1.129, 1.134, 1.131, 1.121, 1.107, 1.091, 1.074, 1.056, 1.04, 1.025, 1.013, 1.003, 0.995, 0.989, 0.985, 0.983, 0.982, 0.982, 0.984, 0.985, 0.988, 0.99, 0.992, 0.995, 0.996, 0.998, 1, 1.001, 1.001, 1.002, 1.002, 1.002, 1.002, 1.002, 1);
+  --ada-spring-bouncy-dur: 610ms;
+  --ada-spring-soft: linear(0, 0.007, 0.025, 0.053, 0.088, 0.127, 0.171, 0.217, 0.264, 0.312, 0.359, 0.406, 0.451, 0.495, 0.536, 0.576, 0.613, 0.649, 0.682, 0.712, 0.741, 0.767, 0.792, 0.814, 0.834, 0.853, 0.87, 0.885, 0.899, 0.911, 0.922, 0.933, 0.941, 0.949, 0.957, 0.963, 0.968, 0.973, 0.977, 0.981, 0.984, 0.987, 0.99, 0.992, 0.994, 0.995, 0.996, 0.998, 1);
+  --ada-spring-soft-dur: 400ms;
+  --ada-spring-liquid: linear(0, 0.031, 0.111, 0.226, 0.36, 0.501, 0.639, 0.768, 0.881, 0.975, 1.05, 1.104, 1.14, 1.16, 1.166, 1.161, 1.147, 1.128, 1.106, 1.083, 1.06, 1.038, 1.02, 1.004, 0.992, 0.983, 0.977, 0.973, 0.972, 0.973, 0.976, 0.979, 0.982, 0.986, 0.99, 0.994, 0.997, 0.999, 1.001, 1.003, 1.004, 1.004, 1.005, 1.004, 1.004, 1.004, 1.003, 1.002, 1);
+  --ada-spring-liquid-dur: 770ms;
+  --ada-reveal-distance: 14px;
+  --ada-reveal-dur: 520ms;
+  --ada-stagger: 55ms;
+  --ada-gutter: 16px;
+  --ada-content-max: 1200px;
+  --ada-article-max: 720px;
+  --ada-header-h: 56px;
+  --ada-type-display-size: 36px;,  --ada-type-display-line: 40px;,  --ada-type-h1-size: 28px;,  --ada-type-h1-line: 34px;,  --ada-type-h2-size: 22px;,  --ada-type-h2-line: 28px;,  --ada-type-h3-size: 19px;,  --ada-type-h3-line: 25px;,  --ada-type-card-hero-size: 24px;,  --ada-type-card-hero-line: 29px;,  --ada-type-card-title-size: 17px;,  --ada-type-card-title-line: 22px;,  --ada-type-card-compact-size: 15px;,  --ada-type-card-compact-line: 20px;,  --ada-type-lead-size: 17px;,  --ada-type-lead-line: 26px;,  --ada-type-body-lg-size: 17px;,  --ada-type-body-lg-line: 27px;,  --ada-type-body-size: 15px;,  --ada-type-body-line: 23px;,  --ada-type-body-sm-size: 13px;,  --ada-type-body-sm-line: 19px;,  --ada-type-label-size: 14px;,  --ada-type-label-line: 18px;,  --ada-type-label-sm-size: 12px;,  --ada-type-label-sm-line: 16px;,  --ada-type-caption-size: 12px;,  --ada-type-caption-line: 16px;,  --ada-type-overline-size: 11px;,  --ada-type-overline-line: 14px;,  --ada-type-number-size: 15px;,  --ada-type-number-line: 20px;,  --ada-type-number-lg-size: 24px;,  --ada-type-number-lg-line: 28px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --ada-gutter: 24px;
+    --ada-header-h: 72px;
+    --ada-type-display-size: 56px;
+    --ada-type-display-line: 60px;
+    --ada-type-h1-size: 40px;
+    --ada-type-h1-line: 46px;
+    --ada-type-h2-size: 28px;
+    --ada-type-h2-line: 34px;
+    --ada-type-h3-size: 22px;
+    --ada-type-h3-line: 28px;
+    --ada-type-card-hero-size: 30px;
+    --ada-type-card-hero-line: 35px;
+    --ada-type-card-title-size: 19px;
+    --ada-type-card-title-line: 25px;
+    --ada-type-card-compact-size: 16px;
+    --ada-type-card-compact-line: 21px;
+    --ada-type-lead-size: 19px;
+    --ada-type-lead-line: 29px;
+    --ada-type-body-lg-size: 18px;
+    --ada-type-body-lg-line: 30px;
+    --ada-type-body-size: 16px;
+    --ada-type-body-line: 26px;
+    --ada-type-body-sm-size: 14px;
+    --ada-type-body-sm-line: 21px;
+    --ada-type-label-size: 14px;
+    --ada-type-label-line: 18px;
+    --ada-type-label-sm-size: 12px;
+    --ada-type-label-sm-line: 16px;
+    --ada-type-caption-size: 12px;
+    --ada-type-caption-line: 16px;
+    --ada-type-overline-size: 11px;
+    --ada-type-overline-line: 14px;
+    --ada-type-number-size: 16px;
+    --ada-type-number-line: 20px;
+    --ada-type-number-lg-size: 28px;
+    --ada-type-number-lg-line: 32px;
+  }
+}
+@media (min-width: 1024px) { :root { --ada-gutter: 32px; } }
+
+/* Dark: explicit choice wins; otherwise follow the OS unless the user forced light. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']):not(.light) {
+    --ada-bg: #000000;
+    --ada-bg-sunken: #141414;
+    --ada-surface: #0A0A0A;
+    --ada-surface-raised: #141414;
+    --ada-border: #2A2A2A;
+    --ada-border-strong: #858585;
+    --ada-text-1: #FFFFFF;
+    --ada-text-2: #C2C2C2;
+    --ada-text-3: #9E9E9E;
+    --ada-brand: #5FC3D6;
+    --ada-brand-hover: #86D4E3;
+    --ada-brand-contrast: #000000;
+    --ada-brand-soft: #0E2E37;
+    --ada-brand-soft-text: #A9E2EC;
+    --ada-accent: #F2A541;
+    --ada-accent-text: #F5B65E;
+    --ada-accent-soft: #1F1F1F;
+    --ada-breaking: #FF6B5E;
+    --ada-on-breaking: #000000;
+    --ada-breaking-soft: #2E0F0C;
+    --ada-success: #6FCB93;
+    --ada-success-soft: #0E2A19;
+    --ada-warning: #E8B84A;
+    --ada-warning-soft: #2B2208;
+    --ada-info: #79B8EE;
+    --ada-info-soft: #0F2538;
+    --ada-focus-ring: #86D4E3;
+    --ada-overlay: rgba(0,0,0,0.7);
+    --ada-image-scrim: rgba(0,0,0,0.85);
+    --ada-skeleton-base: #141414;
+    --ada-skeleton-highlight: #222222;
+    --ada-cat-gundem: #7DAEE8;
+    --ada-cat-gundem-on: #06182E;
+    --ada-cat-gundem-soft: #14293F;
+    --ada-cat-gundem-soft-text: #A9C8F0;
+    --ada-cat-gundem-grad-a: #0F2B4D;
+    --ada-cat-gundem-grad-b: #2B6AA3;
+    --ada-cat-siyaset: #A5B0C4;
+    --ada-cat-siyaset-on: #12161F;
+    --ada-cat-siyaset-soft: #222936;
+    --ada-cat-siyaset-soft-text: #C3CBDA;
+    --ada-cat-siyaset-grad-a: #1E2531;
+    --ada-cat-siyaset-grad-b: #55627A;
+    --ada-cat-ekonomi: #A8C264;
+    --ada-cat-ekonomi-on: #17210A;
+    --ada-cat-ekonomi-soft: #222D10;
+    --ada-cat-ekonomi-soft-text: #C2D88A;
+    --ada-cat-ekonomi-grad-a: #202B0E;
+    --ada-cat-ekonomi-grad-b: #6C8A2C;
+    --ada-cat-spor: #F0976A;
+    --ada-cat-spor-on: #2C1005;
+    --ada-cat-spor-soft: #3A1D10;
+    --ada-cat-spor-soft-text: #F6B792;
+    --ada-cat-spor-grad-a: #3A160A;
+    --ada-cat-spor-grad-b: #C46330;
+    --ada-cat-teknoloji: #A9A2F2;
+    --ada-cat-teknoloji-on: #16113F;
+    --ada-cat-teknoloji-soft: #25214A;
+    --ada-cat-teknoloji-soft-text: #C5C0F7;
+    --ada-cat-teknoloji-grad-a: #201B52;
+    --ada-cat-teknoloji-grad-b: #6A5FD0;
+    --ada-cat-yasam: #58CDB9;
+    --ada-cat-yasam-on: #032A24;
+    --ada-cat-yasam-soft: #0F3029;
+    --ada-cat-yasam-soft-text: #8FE0D1;
+    --ada-cat-yasam-grad-a: #073B33;
+    --ada-cat-yasam-grad-b: #1F9A89;
+    --ada-cat-magazin: #F08DB0;
+    --ada-cat-magazin-on: #35091B;
+    --ada-cat-magazin-soft: #3D1527;
+    --ada-cat-magazin-soft-text: #F6B4CB;
+    --ada-cat-magazin-grad-a: #4A1129;
+    --ada-cat-magazin-grad-b: #C2507F;
+    --ada-cat-dunya: #C9C9C9;
+    --ada-cat-dunya-on: #0A0A0A;
+    --ada-cat-dunya-soft: #1F1F1F;
+    --ada-cat-dunya-soft-text: #DADADA;
+    --ada-cat-dunya-grad-a: #141414;
+    --ada-cat-dunya-grad-b: #6B6B6B;
+    --ada-shadow-e0: none;
+    --ada-shadow-e1: 0 1px 2px rgba(0,0,0,0.60), inset 0 1px 0 rgba(255,255,255,0.05);
+    --ada-shadow-e2: 0 2px 8px rgba(0,0,0,0.60), 0 8px 20px -6px rgba(0,0,0,0.70), inset 0 1px 0 rgba(255,255,255,0.06);
+    --ada-shadow-e3: 0 8px 20px rgba(0,0,0,0.70), 0 18px 40px -10px rgba(0,0,0,0.80), inset 0 1px 0 rgba(255,255,255,0.08);
+    --ada-shadow-e4: 0 14px 32px rgba(0,0,0,0.80), 0 32px 64px -16px rgba(0,0,0,0.90), inset 0 1px 0 rgba(255,255,255,0.10);
+    --ada-glass-thin: rgba(30,30,30,0.66);
+    --ada-glass-regular: rgba(26,26,26,0.72);
+    --ada-glass-thick: rgba(20,20,20,0.92);
+    --ada-glass-bar: rgba(14,14,14,0.82);
+    --ada-glass-on-image: rgba(0,0,0,0.58);
+    --ada-glass-solid: #141414;
+    --ada-glass-solid-thick: #141414;
+    --ada-glass-solid-bar: #0A0A0A;
+    --ada-glass-solid-on-image: #0A0A0A;
+    --ada-glass-stroke: rgba(255,255,255,0.22);
+    --ada-glass-edge: rgba(255,255,255,0.10);
+    --ada-glass-shade: rgba(0,0,0,0.55);
+    --ada-glass-specular: rgba(255,255,255,0.34);
+    --ada-glass-shade-mix: 45%;
+    --ada-glass-shadow-sm: 0 1px 1px rgba(0,0,0,0.6), 0 6px 14px -6px rgba(0,0,0,0.8);
+    --ada-glass-shadow: 0 1px 1px rgba(0,0,0,0.6), 0 14px 30px -12px rgba(0,0,0,0.8), 0 32px 64px -28px rgba(0,0,0,0.9);
+    color-scheme: dark;
+  }
+}
+.dark,
+[data-theme='dark'] {
+  --ada-bg: #000000;
+  --ada-bg-sunken: #141414;
+  --ada-surface: #0A0A0A;
+  --ada-surface-raised: #141414;
+  --ada-border: #2A2A2A;
+  --ada-border-strong: #858585;
+  --ada-text-1: #FFFFFF;
+  --ada-text-2: #C2C2C2;
+  --ada-text-3: #9E9E9E;
+  --ada-brand: #5FC3D6;
+  --ada-brand-hover: #86D4E3;
+  --ada-brand-contrast: #000000;
+  --ada-brand-soft: #0E2E37;
+  --ada-brand-soft-text: #A9E2EC;
+  --ada-accent: #F2A541;
+  --ada-accent-text: #F5B65E;
+  --ada-accent-soft: #1F1F1F;
+  --ada-breaking: #FF6B5E;
+  --ada-on-breaking: #000000;
+  --ada-breaking-soft: #2E0F0C;
+  --ada-success: #6FCB93;
+  --ada-success-soft: #0E2A19;
+  --ada-warning: #E8B84A;
+  --ada-warning-soft: #2B2208;
+  --ada-info: #79B8EE;
+  --ada-info-soft: #0F2538;
+  --ada-focus-ring: #86D4E3;
+  --ada-overlay: rgba(0,0,0,0.7);
+  --ada-image-scrim: rgba(0,0,0,0.85);
+  --ada-skeleton-base: #141414;
+  --ada-skeleton-highlight: #222222;
+  --ada-cat-gundem: #7DAEE8;
+  --ada-cat-gundem-on: #06182E;
+  --ada-cat-gundem-soft: #14293F;
+  --ada-cat-gundem-soft-text: #A9C8F0;
+  --ada-cat-gundem-grad-a: #0F2B4D;
+  --ada-cat-gundem-grad-b: #2B6AA3;
+  --ada-cat-siyaset: #A5B0C4;
+  --ada-cat-siyaset-on: #12161F;
+  --ada-cat-siyaset-soft: #222936;
+  --ada-cat-siyaset-soft-text: #C3CBDA;
+  --ada-cat-siyaset-grad-a: #1E2531;
+  --ada-cat-siyaset-grad-b: #55627A;
+  --ada-cat-ekonomi: #A8C264;
+  --ada-cat-ekonomi-on: #17210A;
+  --ada-cat-ekonomi-soft: #222D10;
+  --ada-cat-ekonomi-soft-text: #C2D88A;
+  --ada-cat-ekonomi-grad-a: #202B0E;
+  --ada-cat-ekonomi-grad-b: #6C8A2C;
+  --ada-cat-spor: #F0976A;
+  --ada-cat-spor-on: #2C1005;
+  --ada-cat-spor-soft: #3A1D10;
+  --ada-cat-spor-soft-text: #F6B792;
+  --ada-cat-spor-grad-a: #3A160A;
+  --ada-cat-spor-grad-b: #C46330;
+  --ada-cat-teknoloji: #A9A2F2;
+  --ada-cat-teknoloji-on: #16113F;
+  --ada-cat-teknoloji-soft: #25214A;
+  --ada-cat-teknoloji-soft-text: #C5C0F7;
+  --ada-cat-teknoloji-grad-a: #201B52;
+  --ada-cat-teknoloji-grad-b: #6A5FD0;
+  --ada-cat-yasam: #58CDB9;
+  --ada-cat-yasam-on: #032A24;
+  --ada-cat-yasam-soft: #0F3029;
+  --ada-cat-yasam-soft-text: #8FE0D1;
+  --ada-cat-yasam-grad-a: #073B33;
+  --ada-cat-yasam-grad-b: #1F9A89;
+  --ada-cat-magazin: #F08DB0;
+  --ada-cat-magazin-on: #35091B;
+  --ada-cat-magazin-soft: #3D1527;
+  --ada-cat-magazin-soft-text: #F6B4CB;
+  --ada-cat-magazin-grad-a: #4A1129;
+  --ada-cat-magazin-grad-b: #C2507F;
+  --ada-cat-dunya: #C9C9C9;
+  --ada-cat-dunya-on: #0A0A0A;
+  --ada-cat-dunya-soft: #1F1F1F;
+  --ada-cat-dunya-soft-text: #DADADA;
+  --ada-cat-dunya-grad-a: #141414;
+  --ada-cat-dunya-grad-b: #6B6B6B;
+  --ada-shadow-e0: none;
+  --ada-shadow-e1: 0 1px 2px rgba(0,0,0,0.60), inset 0 1px 0 rgba(255,255,255,0.05);
+  --ada-shadow-e2: 0 2px 8px rgba(0,0,0,0.60), 0 8px 20px -6px rgba(0,0,0,0.70), inset 0 1px 0 rgba(255,255,255,0.06);
+  --ada-shadow-e3: 0 8px 20px rgba(0,0,0,0.70), 0 18px 40px -10px rgba(0,0,0,0.80), inset 0 1px 0 rgba(255,255,255,0.08);
+  --ada-shadow-e4: 0 14px 32px rgba(0,0,0,0.80), 0 32px 64px -16px rgba(0,0,0,0.90), inset 0 1px 0 rgba(255,255,255,0.10);
+  --ada-glass-thin: rgba(30,30,30,0.66);
+  --ada-glass-regular: rgba(26,26,26,0.72);
+  --ada-glass-thick: rgba(20,20,20,0.92);
+  --ada-glass-bar: rgba(14,14,14,0.82);
+  --ada-glass-on-image: rgba(0,0,0,0.58);
+  --ada-glass-solid: #141414;
+  --ada-glass-solid-thick: #141414;
+  --ada-glass-solid-bar: #0A0A0A;
+  --ada-glass-solid-on-image: #0A0A0A;
+  --ada-glass-stroke: rgba(255,255,255,0.22);
+  --ada-glass-edge: rgba(255,255,255,0.10);
+  --ada-glass-shade: rgba(0,0,0,0.55);
+  --ada-glass-specular: rgba(255,255,255,0.34);
+  --ada-glass-shade-mix: 45%;
+  --ada-glass-shadow-sm: 0 1px 1px rgba(0,0,0,0.6), 0 6px 14px -6px rgba(0,0,0,0.8);
+  --ada-glass-shadow: 0 1px 1px rgba(0,0,0,0.6), 0 14px 30px -12px rgba(0,0,0,0.8), 0 32px 64px -28px rgba(0,0,0,0.9);
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --ada-dur-instant: 1ms; --ada-dur-fast: 1ms; --ada-dur-base: 1ms; --ada-dur-slow: 1ms; --ada-dur-page: 1ms; --ada-dur-shimmer: 0ms; --ada-spring-snappy-dur: 1ms; --ada-spring-bouncy-dur: 1ms; --ada-spring-soft-dur: 1ms; --ada-spring-liquid-dur: 1ms; --ada-reveal-dur: 1ms; --ada-reveal-distance: 0px; --ada-stagger: 0ms; }
+}
+
+/* Type role classes (responsive through the variables above). */
+.ada-t-display { font-family: var(--ada-font-display); font-weight: 700; font-size: var(--ada-type-display-size); line-height: var(--ada-type-display-line); letter-spacing: -0.015em; }
+.ada-t-h1 { font-family: var(--ada-font-display); font-weight: 700; font-size: var(--ada-type-h1-size); line-height: var(--ada-type-h1-line); letter-spacing: -0.01em; }
+.ada-t-h2 { font-family: var(--ada-font-display); font-weight: 600; font-size: var(--ada-type-h2-size); line-height: var(--ada-type-h2-line); letter-spacing: -0.005em; }
+.ada-t-h3 { font-family: var(--ada-font-display); font-weight: 600; font-size: var(--ada-type-h3-size); line-height: var(--ada-type-h3-line); letter-spacing: 0em; }
+.ada-t-card-hero { font-family: var(--ada-font-display); font-weight: 700; font-size: var(--ada-type-card-hero-size); line-height: var(--ada-type-card-hero-line); letter-spacing: -0.01em; }
+.ada-t-card-title { font-family: var(--ada-font-display); font-weight: 600; font-size: var(--ada-type-card-title-size); line-height: var(--ada-type-card-title-line); letter-spacing: -0.002em; }
+.ada-t-card-compact { font-family: var(--ada-font-display); font-weight: 600; font-size: var(--ada-type-card-compact-size); line-height: var(--ada-type-card-compact-line); letter-spacing: 0em; }
+.ada-t-lead { font-family: var(--ada-font-sans); font-weight: 600; font-size: var(--ada-type-lead-size); line-height: var(--ada-type-lead-line); letter-spacing: 0em; }
+.ada-t-body-lg { font-family: var(--ada-font-sans); font-weight: 400; font-size: var(--ada-type-body-lg-size); line-height: var(--ada-type-body-lg-line); letter-spacing: 0em; }
+.ada-t-body { font-family: var(--ada-font-sans); font-weight: 400; font-size: var(--ada-type-body-size); line-height: var(--ada-type-body-line); letter-spacing: 0em; }
+.ada-t-body-sm { font-family: var(--ada-font-sans); font-weight: 400; font-size: var(--ada-type-body-sm-size); line-height: var(--ada-type-body-sm-line); letter-spacing: 0em; }
+.ada-t-label { font-family: var(--ada-font-sans); font-weight: 600; font-size: var(--ada-type-label-size); line-height: var(--ada-type-label-line); letter-spacing: 0.005em; }
+.ada-t-label-sm { font-family: var(--ada-font-sans); font-weight: 600; font-size: var(--ada-type-label-sm-size); line-height: var(--ada-type-label-sm-line); letter-spacing: 0.01em; }
+.ada-t-caption { font-family: var(--ada-font-sans); font-weight: 400; font-size: var(--ada-type-caption-size); line-height: var(--ada-type-caption-line); letter-spacing: 0.01em; }
+.ada-t-overline { font-family: var(--ada-font-sans); font-weight: 700; font-size: var(--ada-type-overline-size); line-height: var(--ada-type-overline-line); letter-spacing: 0.09em; text-transform: uppercase; }
+.ada-t-number { font-family: var(--ada-font-sans); font-weight: 700; font-size: var(--ada-type-number-size); line-height: var(--ada-type-number-line); letter-spacing: 0em; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: 'tnum' 1, 'lnum' 1; }
+.ada-t-number-lg { font-family: var(--ada-font-sans); font-weight: 700; font-size: var(--ada-type-number-lg-size); line-height: var(--ada-type-number-lg-line); letter-spacing: -0.01em; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: 'tnum' 1, 'lnum' 1; }
+
+/* ---------- Tailwind v4 mapping ---------- */
+@custom-variant dark (&:where(.dark, .dark *, [data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --color-bg: var(--ada-bg);
+  --color-bg-sunken: var(--ada-bg-sunken);
+  --color-surface: var(--ada-surface);
+  --color-surface-raised: var(--ada-surface-raised);
+  --color-border: var(--ada-border);
+  --color-border-strong: var(--ada-border-strong);
+  --color-text-1: var(--ada-text-1);
+  --color-text-2: var(--ada-text-2);
+  --color-text-3: var(--ada-text-3);
+  --color-brand: var(--ada-brand);
+  --color-brand-hover: var(--ada-brand-hover);
+  --color-brand-contrast: var(--ada-brand-contrast);
+  --color-brand-soft: var(--ada-brand-soft);
+  --color-brand-soft-text: var(--ada-brand-soft-text);
+  --color-accent: var(--ada-accent);
+  --color-accent-text: var(--ada-accent-text);
+  --color-accent-soft: var(--ada-accent-soft);
+  --color-breaking: var(--ada-breaking);
+  --color-on-breaking: var(--ada-on-breaking);
+  --color-breaking-soft: var(--ada-breaking-soft);
+  --color-success: var(--ada-success);
+  --color-success-soft: var(--ada-success-soft);
+  --color-warning: var(--ada-warning);
+  --color-warning-soft: var(--ada-warning-soft);
+  --color-info: var(--ada-info);
+  --color-info-soft: var(--ada-info-soft);
+  --color-focus-ring: var(--ada-focus-ring);
+  --color-skeleton-base: var(--ada-skeleton-base);
+  --color-skeleton-highlight: var(--ada-skeleton-highlight);
+  --color-overlay: var(--ada-overlay);
+  --color-image-scrim: var(--ada-image-scrim);
+  --color-cat-gundem: var(--ada-cat-gundem);
+  --color-cat-gundem-on: var(--ada-cat-gundem-on);
+  --color-cat-gundem-soft: var(--ada-cat-gundem-soft);
+  --color-cat-gundem-soft-text: var(--ada-cat-gundem-soft-text);
+  --color-cat-siyaset: var(--ada-cat-siyaset);
+  --color-cat-siyaset-on: var(--ada-cat-siyaset-on);
+  --color-cat-siyaset-soft: var(--ada-cat-siyaset-soft);
+  --color-cat-siyaset-soft-text: var(--ada-cat-siyaset-soft-text);
+  --color-cat-ekonomi: var(--ada-cat-ekonomi);
+  --color-cat-ekonomi-on: var(--ada-cat-ekonomi-on);
+  --color-cat-ekonomi-soft: var(--ada-cat-ekonomi-soft);
+  --color-cat-ekonomi-soft-text: var(--ada-cat-ekonomi-soft-text);
+  --color-cat-spor: var(--ada-cat-spor);
+  --color-cat-spor-on: var(--ada-cat-spor-on);
+  --color-cat-spor-soft: var(--ada-cat-spor-soft);
+  --color-cat-spor-soft-text: var(--ada-cat-spor-soft-text);
+  --color-cat-teknoloji: var(--ada-cat-teknoloji);
+  --color-cat-teknoloji-on: var(--ada-cat-teknoloji-on);
+  --color-cat-teknoloji-soft: var(--ada-cat-teknoloji-soft);
+  --color-cat-teknoloji-soft-text: var(--ada-cat-teknoloji-soft-text);
+  --color-cat-yasam: var(--ada-cat-yasam);
+  --color-cat-yasam-on: var(--ada-cat-yasam-on);
+  --color-cat-yasam-soft: var(--ada-cat-yasam-soft);
+  --color-cat-yasam-soft-text: var(--ada-cat-yasam-soft-text);
+  --color-cat-magazin: var(--ada-cat-magazin);
+  --color-cat-magazin-on: var(--ada-cat-magazin-on);
+  --color-cat-magazin-soft: var(--ada-cat-magazin-soft);
+  --color-cat-magazin-soft-text: var(--ada-cat-magazin-soft-text);
+  --color-cat-dunya: var(--ada-cat-dunya);
+  --color-cat-dunya-on: var(--ada-cat-dunya-on);
+  --color-cat-dunya-soft: var(--ada-cat-dunya-soft);
+  --color-cat-dunya-soft-text: var(--ada-cat-dunya-soft-text);
+  --font-display: var(--ada-font-display);
+  --font-sans: var(--ada-font-sans);
+  --breakpoint-xs: 360px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --spacing: 0.25rem;
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-pill: 999px;
+  --shadow-e1: var(--ada-shadow-e1);
+  --shadow-e2: var(--ada-shadow-e2);
+  --shadow-e3: var(--ada-shadow-e3);
+  --shadow-e4: var(--ada-shadow-e4);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0, 1);
+  --ease-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-shimmer: ada-shimmer var(--ada-dur-shimmer) linear infinite;
+  --animate-pill-in: ada-pill-in var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+  --animate-sheet-up: ada-sheet-up var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+}
+
+@keyframes ada-shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+@keyframes ada-pill-in { from { opacity: 0; transform: translate(-50%, -12px) scale(0.92); } to { opacity: 1; transform: translate(-50%, 0) scale(1); } }
+@keyframes ada-sheet-up { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Shared primitives that must not depend on utility classes. */
+.ada-skeleton { background: linear-gradient(90deg, var(--ada-skeleton-base) 25%, var(--ada-skeleton-highlight) 50%, var(--ada-skeleton-base) 75%); background-size: 200% 100%; animation: ada-shimmer var(--ada-dur-shimmer) linear infinite; border-radius: var(--ada-radius-sm); }
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline: 2px solid var(--ada-focus-ring); outline-offset: 2px; border-radius: inherit; }
+@media (prefers-reduced-motion: reduce) { .ada-skeleton { animation: none; } }

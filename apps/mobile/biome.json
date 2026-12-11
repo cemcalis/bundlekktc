@@ -1,0 +1,25 @@
+{
+  "root": false,
+  "extends": "//",
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/dist-native",
+      "!**/.expo",
+      "!android",
+      "!ios",
+      "!**/.cxx",
+      "!modules/ada-widgets/android/build",
+      "!targets/widget/Assets.xcassets",
+      "!expo-env.d.ts"
+    ]
+  },
+  "linter": {
+    "rules": {
+      "correctness": { "noReactNativeRawText": "off" },
+      "suspicious": { "noArrayIndexKey": "off" }
+    }
+  }
+}

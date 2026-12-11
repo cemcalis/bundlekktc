@@ -1,0 +1,60 @@
+{
+  "schema": "ada.export.v1",
+  "exportedAt": "2026-11-26T09:40:00.000Z",
+  "device": {
+    "deviceId": "01JD8Z3Q6M7V9X2K4P5R8T0WYC",
+    "platform": "ios",
+    "createdAt": "2026-11-26T08:15:00.000Z",
+    "lastSeenAt": "2026-11-26T09:40:00.000Z",
+    "appVersion": "1.0.0"
+  },
+  "prefs": {
+    "region": "kktc",
+    "district": null,
+    "locale": "tr",
+    "theme": "system",
+    "amoled": false,
+    "textSize": 1,
+    "headlineMode": "neutral",
+    "analyticsOptOut": false,
+    "push": {
+      "breaking": false,
+      "digest": false,
+      "districtAlerts": false,
+      "maxPerDay": 3,
+      "quietHours": {
+        "enabled": true,
+        "from": "23:00",
+        "to": "07:00"
+      }
+    }
+  },
+  "follows": [],
+  "mutes": [],
+  "bookmarks": [
+    {
+      "subject": "story",
+      "shortId": "k3f9a2xq",
+      "path": "/haber/girne-sahil-yolu-calismasi-k3f9a2xq",
+      "headline": "Girne’de sahil yolu çalışması bu hafta tamamlanıyor",
+      "excerpt": "Belediye açıklamasına göre sahil yolundaki asfalt çalışması cuma gününe kadar bitecek.",
+      "sourceName": "Örnek Gazete",
+      "savedAt": "2026-11-26T09:40:00.000Z"
+    }
+  ],
+  "history": [
+    {
+      "subject": "story",
+      "shortId": "k3f9a2xq",
+      "readAt": "2026-11-26T09:40:00.000Z"
+    }
+  ],
+  "pushTokens": [
+    {
+      "kind": "expo",
+      "platform": "ios",
+      "createdAt": "2026-11-26T08:15:00.000Z",
+      "tokenSuffix": "x9Qz"
+    }
+  ]
+}

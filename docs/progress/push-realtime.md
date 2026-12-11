@@ -1,0 +1,11 @@
+# push-realtime progress
+- [x] API: tables (push_campaigns/inbox/templates/test_devices/pairing/device_settings via db/extras hook), rules store, rule-based detection (multi-source, authority, keyword, velocity, rank flag, regions, categories, source/topic allow-deny, election modes), approval state machine, scheduler (auto 20 s + kick after ingest, due 15 s, top-up, receipts, prune), deliver() core (inbox for every device, caps, quiet, gap, retries, badge, categories, web push payload with open token)
+- [x] API routes: /v1/admin/push/* (overview, rules, pause, campaigns, approve/reject/cancel, estimate, test devices + pairing, templates, audit, explain) and /v1/push/* (settings, inbox, read, opened beacon, pair)
+- [x] ingest fast tier (ingest/fast-tier.ts, runner.ts edit, onNewItems hook)
+- [x] API tests: rules 7, detect 10, studio 25, routes 8 + existing push tests (all green)
+- [x] web admin Push Studio code written + wired (nav, /admin/push, tsc clean); screenshots/polish pass: see below
+- [x] web push client/SW (src/app/sw.js/route.ts: open beacon, image, requireInteraction), src/features/push
+- [x] mobile code: push/{client,hooks,Primer,PushBridge,push}.ts(x), settings/notifications.tsx, inbox/InboxScreen + app/inbox.tsx, strings/push.ts (tsc+biome clean); visual check pending
+- [x] docs/PUSH.md (TR+EN), DEVIATIONS, REQUESTS
+- [x] UI pass with skills (frontend-design, ui-review, ui-polish, accessibility-review, ux-copy, design-critique, verification): web Push Studio dashboard rebuilt (hero metrics, calm banner, quieter kill switch), phone preview rebuilt as lock screen (iPhone/Android, light/dark); mobile settings/primer/inbox screenshot-reviewed at 390 light+dark via Expo web export; servers stopped
+- Gates (fresh): api push tests 83 pass, mobile vitest 115 pass, web vitest 134 pass, mobile+web tsc clean, biome clean on owned paths, check:colors + logical-props OK. Not run: pnpm smoke (boot path untouched this session), real device push, native iOS/Android run

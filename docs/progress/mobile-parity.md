@@ -1,0 +1,6 @@
+# mobile-parity progress (2026-11-28)
+Done (code written, typecheck + vitest ok): catalog (client/hooks/Store/Package screens, routes app/store/**), clickbait (HeadlineMark/report), reader (ReaderScreen + typography, route app/reader/[ref]), summary sheet + "Özet" pill (SummaryHost in root layout), offline (expo-sqlite store.native.ts, web store.ts, downloader, DownloadsScreen, banner), Kısa (KisaScreen, tab via config.tabs, entry in feed header), personalization (For You + Benim Ada'm feed tabs, ReasonLine, InterestStep onboarding, PushPrompt after value), tests test/parity.test.ts.
+Strings: features/catalog/strings-data.ts (p.* keys, tr+en).
+Logged edits in others' files: FeedScreen, StoryCard, TabBar, (tabs)/_layout, _layout, OnboardingScreen (push step removed), SettingsScreen (+rows), StoryScreen (reader button), components/icons.ts (+13 icons).
+Pending: verification (check:colors, logical-native, doctor, export, screenshots, Android), docs REQUESTS/DEVIATIONS.
+Verified 2026-11-28: tsc (mine clean), vitest 37, biome, check:colors, check:logical-native, expo-doctor 20/20, expo export web/ios/android ok, Expo-web shots (store, kisa, reader, for-you, benim ada'm, downloads; light/dark/RTL). Not run: Android emulator, iOS sim, native sqlite at runtime, summary-sheet tap flow.

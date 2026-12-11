@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Business | Euronews RSS</title>
+  <link>https://www.euronews.com</link>
+  <language>en</language>
+  <description>Latest news from Euronews</description>
+  <copyright>Euronews 2026</copyright>
+  <lastBuildDate>Fri, 27 Nov 2026 19:36:56 +0100</lastBuildDate>
+  <pubDate>Fri, 27 Nov 2026 19:36:56 +0100</pubDate>
+  <ttl>30</ttl>
+  <atom:link href="https://www.euronews.com/rss?level=theme&amp;name=business" rel="self" type="application/rss+xml"/>
+  <image>
+   <url>https://www.euronews.com/images/logos/euronews_flatblue.png</url>
+   <title>Business | Euronews RSS</title>
+   <link>https://www.euronews.com</link>
+  </image>
+  <item>
+   <title>Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks</title>
+   <link>https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks</link>
+   <guid>https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks</guid>
+   <pubDate>Fri, 27 Nov 2026 19:36:53 +0100</pubDate>
+   <description>Azerbaijan and Armenia's civil societies hold their fifth round of &quot;Peace Bridge&quot; talks to openly address differences and find a way forward together.</description>
+  </item>
+<item>
+   <title>Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews</title>
+   <link>https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews</link>
+   <guid>https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews</guid>
+   <pubDate>Fri, 27 Nov 2026 15:29:14 +0100</pubDate>
+   <description>US tariffs brought the EU and Indonesia closer, Indonesia's Coordinating Minister for Economic Affairs Airlangga Hartarto said in an exclusive interview with Euronews. After a decade of talks, the two sides signed a deal last week, and the minister expects it to lift trade by 50% in three years.</description>
+  </item>
+<item>
+   <title>Uzbekistan and Kazakhstan reopen key border crossing for up to 100,000 travellers a day</title>
+   <link>https://www.euronews.com/2026/11/27/uzbekistan-and-kazakhstan-reopen-key-border-crossing-for-up-to-100000-travellers-a-day</link>
+   <guid>https://www.euronews.com/2026/11/27/uzbekistan-and-kazakhstan-reopen-key-border-crossing-for-up-to-100000-travellers-a-day</guid>
+   <pubDate>Fri, 27 Nov 2026 14:43:50 +0100</pubDate>
+   <description>The reopening comes as the EU seeks stronger transport and trade links with Central Asia. The upgraded checkpoint could also ease pressure on regional freight routes and support cross-border tourism.</description>
+  </item>
+<item>
+   <title>German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say</title>
+   <link>https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say</link>
+   <guid>https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say</guid>
+   <pubDate>Fri, 27 Nov 2026 11:37:52 +0100</pubDate>
+   <description>If confirmed, the cuts could affect about 9% of the company's global workforce. SAP's shares in Frankfurt were down on Friday morning.</description>
+  </item>
+<item>
+   <title>France's inflation slows to 2.9% in November as energy prices fall</title>
+   <link>https://www.euronews.com/2026/11/27/frances-inflation-slows-to-29-in-november-as-energy-prices-fall</link>
+   <guid>https://www.euronews.com/2026/11/27/frances-inflation-slows-to-29-in-november-as-energy-prices-fall</guid>
+   <pubDate>Fri, 27 Nov 2026 10:24:57 +0100</pubDate>
+   <description>Consumer prices fell by 0.7% in November 2026, after rising by 0.4% in October, according to the latest figures from Insee, published this Friday.</description>
+  </item>
+ </channel>
+</rss>

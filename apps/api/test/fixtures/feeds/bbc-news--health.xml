@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Health]]></description>
+        <link>https://www.bbc.co.uk/news/health</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/health</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 28 Nov 2026 13:02:44 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Pharmacies get new powers to swap prescriptions during shortages]]></title>
+            <description><![CDATA[If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro#0</guid>
+            <pubDate>Sat, 28 Nov 2026 06:00:11 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d4d/live/7569eb90-ea5d-11f1-89b9-f318b11567ea.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Should I get a flu vaccine now?]]></title>
+            <description><![CDATA[Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq8e018jyjngo#0</guid>
+            <pubDate>Sat, 28 Nov 2026 01:03:11 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/267a/live/e3b37190-ea74-11f1-a828-d384c0290f6b.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[What's behind the surge in severe flu cases?]]></title>
+            <description><![CDATA[A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o#0</guid>
+            <pubDate>Fri, 27 Nov 2026 13:23:13 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de9d/live/a0e7b3b0-ea62-11f1-ad88-915444d789fa.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[My self-care ritual is a meal at a fancy restaurant - on my own]]></title>
+            <description><![CDATA[Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo#0</guid>
+            <pubDate>Fri, 27 Nov 2026 10:10:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png"/>
+        </item>
+<item>
+            <title><![CDATA[NHS boss warns of 'horrible spike' in flu as hospital admissions surge]]></title>
+            <description><![CDATA[Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o#0</guid>
+            <pubDate>Fri, 27 Nov 2026 09:57:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/569b/live/83ef8790-ea37-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+    </channel>
+</rss>

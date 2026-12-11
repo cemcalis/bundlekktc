@@ -1,0 +1,11 @@
+# fixes-release progress
+- [start] 2026-12-01 docker/hadolint/caddy not installed
+- check-data predev/prebuild in apps/api DONE (missing answers.json fails loudly)
+- clean copy: /private/tmp/claude-501/-Users-shift-Desktop-MONEY/6317b4f3-ee37-4d94-afe1-ffef32d6c413/scratchpad/fixes-release/clean (install ok, API boot+seed OK)
+- clean verify: build/typecheck/lint/colors OK, tests 1330, smoke 86/86 (clean copy)
+- Company emailMissing (about/advertise) + ADA_CONTACT_EMAIL env + test DONE
+- mobile resolveApiConfig (+ConfigError screen, tests) DONE; biome ignores ios/android/dist-release
+- found: standalone web with HOSTNAME=127.0.0.1 loops / (307); deploy/smoke.mjs now HOSTNAME=0.0.0.0
+- smoke: ADA_PUBLIC_URL runtime, hreflang case, sitemap check; deploy smoke 17 expected
+- clean re-verify: tests 1335, lint 0 errors, smoke 86/86, deploy smoke 17/17. TODO: docs RELEASE-*.md, DEVIATIONS
+- docs RELEASE-WEB/ANDROID/IOS + DEVIATIONS DONE; remaining: final live-tree checks

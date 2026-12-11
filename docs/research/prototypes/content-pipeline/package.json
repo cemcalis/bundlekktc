@@ -1,0 +1,20 @@
+{
+  "name": "ada-content-pipeline-prototype",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Research prototype: article extraction chain, fetch compliance and n-gram overlap gate for Ada. Not part of the monorepo build.",
+  "scripts": {
+    "extract": "node extract.mjs",
+    "overlap": "node overlap.mjs --selftest"
+  },
+  "engines": { "node": ">=22.12" },
+  "dependencies": {
+    "@extractus/article-extractor": "*",
+    "@mozilla/readability": "*",
+    "defuddle": "*",
+    "fast-xml-parser": "*",
+    "linkedom": "*",
+    "jsdom": "*"
+  }
+}

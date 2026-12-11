@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+  android:description="@string/ada_widget_hub_desc"
+  android:initialLayout="@layout/ada_widget_list"
+  android:minWidth="250dp"
+  android:minHeight="300dp"
+  android:minResizeWidth="110dp"
+  android:minResizeHeight="200dp"
+  android:previewLayout="@layout/ada_widget_list"
+  android:resizeMode="horizontal|vertical"
+  android:targetCellWidth="4"
+  android:targetCellHeight="5"
+  android:updatePeriodMillis="1800000"
+  android:widgetCategory="home_screen" />

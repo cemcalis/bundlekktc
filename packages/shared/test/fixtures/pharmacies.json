@@ -1,0 +1,22 @@
+{
+  "district": "girne",
+  "date": "2026-11-26",
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "verifiedAt": "2026-11-26T09:40:00.000Z",
+  "items": [
+    {
+      "name": "Örnek Eczanesi",
+      "district": "girne",
+      "address": "Atatürk Cd. 1, Girne",
+      "phone": "+90 392 000 00 00",
+      "lat": null,
+      "lon": null,
+      "from": null,
+      "to": null,
+      "note": null
+    }
+  ]
+}

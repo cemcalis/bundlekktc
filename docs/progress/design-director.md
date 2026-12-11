@@ -1,0 +1,1 @@
+- ALL DONE: tokens, brand, social cards (32 PNG), styleguide + 4 screenshots, DESIGN.md (391 lines), social-cards.md, README, DEVIATIONS/REQUESTS. Known: samples are fictional; brand script deps not in root yet.

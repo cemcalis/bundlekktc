@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+            xmlns:media="http://search.yahoo.com/mrss/"
+        
+    >
+    <channel>
+        <title>Engadget - Technology News &amp; Expert Reviews</title>
+        <atom:link href="https://www.engadget.com/feed/" rel="self" type="application/rss+xml" />
+        <link>https://www.engadget.com/</link>
+        <description>Breaking news from the worlds of technology and entertainment, and expert reviews of the latest consumer tech products.</description>
+        <lastBuildDate>Sat, 28 Nov 2026 01:45:03 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>hourly</sy:updatePeriod>
+        <sy:updateFrequency>1</sy:updateFrequency>
+                                <item>
+                    <title><![CDATA[5 ways to make sure your console isn't holding back your GTA 6 performance]]></title>
+                    <link>https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/</link>
+                    <pubDate>Fri, 27 Nov 2026 22:46:29 +0000</pubDate>
+                                            <author>staff@engadget.com (Luke James)</author>
+                                                            		<category><![CDATA[Gaming]]></category>
+                    <guid>https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/</guid>
+                                            <description><![CDATA[GTA 6 pulled a lot of tricks to run on current consoles, so you should make sure you&#39;re getting the best performance available.  ]]></description>
+
+                                                                                    <content:encoded><![CDATA[GTA 6 pulled a lot of tricks to run on current consoles, so you should make sure you&#39;re getting the best performance available.  <p><img src="https://www.engadget.com/img/gallery/5-ways-to-make-sure-your-console-isnt-holding-back-your-gta-6-performance/intro-1795819325.jpg" /></p>]]></content:encoded>
+                                                                                                                    <media:thumbnail url="https://www.engadget.com/img/gallery/5-ways-to-make-sure-your-console-isnt-holding-back-your-gta-6-performance/l-intro-1795819325.jpg"/>
+                        <enclosure url="https://www.engadget.com/img/gallery/5-ways-to-make-sure-your-console-isnt-holding-back-your-gta-6-performance/l-intro-1795819325.jpg" type="image/jpg" length="373120"/>
+                                    </item>
+<item>
+                    <title><![CDATA[LA school district blocks Google's AI search features]]></title>
+                    <link>https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/</link>
+                    <pubDate>Fri, 27 Nov 2026 22:00:08 +0000</pubDate>
+                                            <author>staff@engadget.com (Will Shanklin)</author>
+                                                            		<category><![CDATA[Google]]></category>
+                    <guid>https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/</guid>
+                                            <description><![CDATA[The company has insisted that AI overviews and search are a package deal.]]></description>
+
+                                                                                    <content:encoded><![CDATA[The company has insisted that AI overviews and search are a package deal.<p><img src="https://www.engadget.com/img/gallery/la-school-district-blocks-googles-ai-search-features/intro-1795816633.jpg" /></p>]]></content:encoded>
+                                                                                                                    <media:thumbnail url="https://www.engadget.com/img/gallery/la-school-district-blocks-googles-ai-search-features/l-intro-1795816633.jpg"/>
+                        <enclosure url="https://www.engadget.com/img/gallery/la-school-district-blocks-googles-ai-search-features/l-intro-1795816633.jpg" type="image/jpg" length="314088"/>
+                                    </item>
+<item>
+                    <title><![CDATA[Samsung is reportedly giving its camera app an AI mode]]></title>
+                    <link>https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/</link>
+                    <pubDate>Fri, 27 Nov 2026 20:06:02 +0000</pubDate>
+                                            <author>staff@engadget.com (Ian Carlos Campbell)</author>
+                                                            		<category><![CDATA[Samsung]]></category>
+                    <guid>https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/</guid>
+                                            <description><![CDATA[The feature could mirror the Siri mode Apple added in iOS 27.]]></description>
+
+                                                                                    <content:encoded><![CDATA[The feature could mirror the Siri mode Apple added in iOS 27.<p><img src="https://www.engadget.com/img/gallery/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/intro-1795809894.jpg" /></p>]]></content:encoded>
+                                                                                                                    <media:thumbnail url="https://www.engadget.com/img/gallery/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/l-intro-1795809894.jpg"/>
+                        <enclosure url="https://www.engadget.com/img/gallery/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/l-intro-1795809894.jpg" type="image/jpg" length="89801"/>
+                                    </item>
+<item>
+                    <title><![CDATA[Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang]]></title>
+                    <link>https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/</link>
+                    <pubDate>Fri, 27 Nov 2026 19:45:23 +0000</pubDate>
+                                            <author>staff@engadget.com (Igor Bonifacic)</author>
+                                                            		<category><![CDATA[Big Tech]]></category>
+                    <guid>https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/</guid>
+                                            <description><![CDATA[Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.]]></description>
+
+                                                                                    <content:encoded><![CDATA[Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.<p><img src="https://www.engadget.com/img/gallery/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/intro-1795804126.jpg" /></p>]]></content:encoded>
+                                                                                                                    <media:thumbnail url="https://www.engadget.com/img/gallery/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/l-intro-1795804126.jpg"/>
+                        <enclosure url="https://www.engadget.com/img/gallery/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/l-intro-1795804126.jpg" type="image/jpg" length="236888"/>
+                                    </item>
+<item>
+                    <title><![CDATA[OpenAI countersues Apple and accuses it of stealing trade secrets]]></title>
+                    <link>https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/</link>
+                    <pubDate>Fri, 27 Nov 2026 19:44:38 +0000</pubDate>
+                                            <author>staff@engadget.com (Lawrence Bonk)</author>
+                                                            		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apple]]></category>
+                    <guid>https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/</guid>
+                                            <description><![CDATA[The suit suggests that the iPhone maker is trying to "compete unfairly by any means available."]]></description>
+
+                                                                                    <content:encoded><![CDATA[The suit suggests that the iPhone maker is trying to "compete unfairly by any means available."<p><img src="https://www.engadget.com/img/gallery/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/intro-1795808637.jpg" /></p>]]></content:encoded>
+                                                                                                                    <media:thumbnail url="https://www.engadget.com/img/gallery/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/l-intro-1795808637.jpg"/>
+                        <enclosure url="https://www.engadget.com/img/gallery/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/l-intro-1795808637.jpg" type="image/jpg" length="198935"/>
+                                    </item>
+                        </channel>
+
+</rss>

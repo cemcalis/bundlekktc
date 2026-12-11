@@ -1,0 +1,5 @@
+- [x] fixture apps/api/test/ai/fixtures/regression-set.json (51 cases: 30 qv + 21 run1; 21 bad)
+- [x] claims.ts, claimpass.ts, sanitize.ts, turkish.ts, coherence.ts, generate.ts wired, local.ts entail task, prompts-local.ts loc-8, extractive.ts. Tests in test/ai (284 pass). Lexical half: 18 of 29 catchable defects dropped, 0 false drops.
+- [x] docs/LOCAL-AI.md section 7, DEVIATIONS.md entries, biome clean on owned paths, tsc clean.
+- [ ] BLOCKED (Ollama on :11434 down all session, starting one was denied): entailment tuning, 40-cluster regrade + 30 self-graded, qwen3 vs gemma on loc-8, stories/hour, why coverage. Scripts in .tmp/ai-quality/eval-scripts/ (copy to apps/api to run). Regrade DB: .tmp/ai-quality/regrade.db (no loc-8 rows yet).
+- Web-polish note: extractive teaser code is under modules/ai (done), nothing to hand over.

@@ -1,0 +1,40 @@
+import type { Entries } from "./define";
+
+export const commonStrings = {
+  "f.back": ["Geri", "Back"],
+  "f.close": ["Kapat", "Close"],
+  "f.cancel": ["Vazgeç", "Cancel"],
+  "f.ok": ["Tamam", "OK"],
+  "f.next": ["İleri", "Next"],
+  "f.skip": ["Şimdilik geç", "Not now"],
+  "f.save": ["Kaydet", "Save"],
+  "f.search": ["Ara", "Search"],
+  "f.clear": ["Temizle", "Clear"],
+  "f.more": ["Daha fazla göster", "Show more"],
+  "f.less": ["Daha az göster", "Show less"],
+  "f.retry": ["Tekrar dene", "Try again"],
+  "f.notFoundTitle": ["Sayfa bulunamadı", "Page not found"],
+  "f.notFoundBody": [
+    "Aradığınız sayfa taşınmış ya da kaldırılmış olabilir.",
+    "The page you are looking for may have moved or been removed.",
+  ],
+  "f.goHome": ["Akışa dön", "Back to the feed"],
+  "f.goneTitle": ["Bu haber artık yayında değil", "This story is no longer available"],
+  "f.goneBody": [
+    "Yayıncının talebi ya da bir düzeltme nedeniyle kaldırıldı.",
+    "It was removed after a publisher request or a correction.",
+  ],
+  "f.errorTitle": ["Bir şeyler ters gitti", "Something went wrong"],
+  "f.errorBody": [
+    "Sorun bize bildirildi. Ana sayfaya dönebilirsiniz.",
+    "You can go back to the home screen.",
+  ],
+  "f.mins": ["{count} dk", "{count} min"],
+  "f.openLink": ["Bağlantıyı aç", "Open link"],
+  "f.call": ["Ara", "Call"],
+  "f.directions": ["Yol tarifi", "Directions"],
+  "f.source": ["Kaynak: {name}", "Source: {name}"],
+  "f.checkedAt": ["Son kontrol {time}", "Checked {time}"],
+  "f.on": ["Açık", "On"],
+  "f.off": ["Kapalı", "Off"],
+} satisfies Entries;

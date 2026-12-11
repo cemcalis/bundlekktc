@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>CHIP Online</title>
+        <link>https://www.chip.com.tr</link>
+        <description>CHIP Online RSS Beslemesi</description>
+        <atom:link href="https://www.chip.com.tr/rss" rel="self" type="application/rss+xml" />
+        <language>tr</language>
+        <copyright>Copyright 2026 - CHIP Online</copyright>
+        <category>News</category>
+        <lastBuildDate>Fri, 27 Nov 2026 23:09:00 +0300</lastBuildDate>
+        <pubDate>Fri, 27 Nov 2026 23:09:00 +0300</pubDate>
+        <image>
+            <url>https://s.chip.com.tr/assets/web/images/logo.png</url>
+            <link>https://www.chip.com.tr</link>
+            <title>CHIP Online</title>
+        </image>
+        <ttl>1</ttl>
+                <item>
+            <title>Sıfırı bekleneni veremedi, ikinci eli zirveye çıktı: Tesla Cybertruck sürprizi</title>
+            <category>Chip Galeri</category>
+            <description>Tesla&#039;nın satış hedeflerini yakalayamayan elektrikli pick-up modeli Cybertruck, ikinci el pazarında zirveye yerleşti. Ekim 2026 verilerine göre ortalama 39,1 günde alıcı bulan modelin üretiminin sona ermesi, önümüzdeki dönemde talebi daha da artırabilir.</description>
+            <media:content url="https://img.chip.com.tr/storage/files/images/2026/11/26/sifiri-bekleneni-veremedi-ikinci-eli-zirveye-cikti-tesla-cybertruck-surprizi-jylc.jpg" type="image/jpeg" medium="image" />
+            <media:thumbnail url="https://img.chip.com.tr/storage/files/images/2026/11/26/sifiri-bekleneni-veremedi-ikinci-eli-zirveye-cikti-tesla-cybertruck-surprizi-jylc.jpg" />
+            <enclosure url="https://img.chip.com.tr/storage/files/images/2026/11/26/sifiri-bekleneni-veremedi-ikinci-eli-zirveye-cikti-tesla-cybertruck-surprizi-jylc.jpg" length="50000" type="image/jpeg" />
+            <pubDate>Fri, 27 Nov 2026 23:09:00 +0300</pubDate>
+            <link>https://www.chip.com.tr/galeri/sifiri-bekleneni-veremedi-ikinci-eli-zirveye-cikti-tesla-cybertruck-surprizi_185617.html</link>
+            <guid>https://www.chip.com.tr/galeri/sifiri-bekleneni-veremedi-ikinci-eli-zirveye-cikti-tesla-cybertruck-surprizi_185617.html</guid>
+        </item>
+<item>
+            <title>Otomobile uçak benzini koyarsanız ne olur?</title>
+            <category>Güncel</category>
+            <description>Yüksek oktan değeriyle dikkat çeken havacılık benzini, geçmişten bu yana otomobil tutkunlarının da ilgisini çekiyor. Ancak uçak motorları için geliştirilen bu özel yakıtın formülü, otomobillerde performans kaybından çeşitli bileşenlerin hasar görmesine kadar farklı riskler barındırıyor.</description>
+            <media:content url="https://img.chip.com.tr/storage/files/images/2026/11/26/havacilik-yakiti-avgas-icerdigi-kursun-ve-katki-maddeleri-nedeniyle-otomobil-motorlarinda-oksijen-sensoru-ve-katalitik-konvertore-zarar-veriyor-juts.jpg" type="image/jpeg" medium="image" />
+            <media:thumbnail url="https://img.chip.com.tr/storage/files/images/2026/11/26/havacilik-yakiti-avgas-icerdigi-kursun-ve-katki-maddeleri-nedeniyle-otomobil-motorlarinda-oksijen-sensoru-ve-katalitik-konvertore-zarar-veriyor-juts.jpg" />
+            <enclosure url="https://img.chip.com.tr/storage/files/images/2026/11/26/havacilik-yakiti-avgas-icerdigi-kursun-ve-katki-maddeleri-nedeniyle-otomobil-motorlarinda-oksijen-sensoru-ve-katalitik-konvertore-zarar-veriyor-juts.jpg" length="50000" type="image/jpeg" />
+            <pubDate>Fri, 27 Nov 2026 22:15:00 +0300</pubDate>
+            <link>https://www.chip.com.tr/guncel/otomobile-ucak-benzini-koyarsaniz-ne-olur_185598.html</link>
+            <guid>https://www.chip.com.tr/guncel/otomobile-ucak-benzini-koyarsaniz-ne-olur_185598.html</guid>
+        </item>
+<item>
+            <title>Uyduların gözden kaçırdığı gemileri deniz kuşları buluyor</title>
+            <category>Güncel</category>
+            <description>Bilim insanları, deniz kuşlarına yerleştirdikleri küçük ses kayıt cihazlarıyla kamuya açık takip sistemlerinde görünmeyen gemileri tespit etti. Araştırmanın sonuçları, balıkçılık faaliyetlerinin deniz canlıları üzerindeki etkilerinin sanılandan daha büyük olabileceğine işaret ediyor.</description>
+            <media:content url="https://img.chip.com.tr/storage/files/images/2026/11/26/uydularin-gozden-kacirdigi-gemileri-deniz-kuslari-buluyor-as4c.jpg" type="image/jpeg" medium="image" />
+            <media:thumbnail url="https://img.chip.com.tr/storage/files/images/2026/11/26/uydularin-gozden-kacirdigi-gemileri-deniz-kuslari-buluyor-as4c.jpg" />
+            <enclosure url="https://img.chip.com.tr/storage/files/images/2026/11/26/uydularin-gozden-kacirdigi-gemileri-deniz-kuslari-buluyor-as4c.jpg" length="50000" type="image/jpeg" />
+            <pubDate>Fri, 27 Nov 2026 21:31:00 +0300</pubDate>
+            <link>https://www.chip.com.tr/guncel/uydularin-gozden-kacirdigi-gemileri-deniz-kuslari-buluyor_185615.html</link>
+            <guid>https://www.chip.com.tr/guncel/uydularin-gozden-kacirdigi-gemileri-deniz-kuslari-buluyor_185615.html</guid>
+        </item>
+<item>
+            <title>Afrika&#039;nın parçalanma sürecine dair yeni kanıtlar bulundu</title>
+            <category>Güncel</category>
+            <description>Afrika&#039;nın milyonlarca yıldır büyük ölçüde değişmeden kaldığı düşünülen kıta bloklarından birinde şaşırtıcı bir hareketlilik tespit edildi. Jeologlar, Botsvana&#039;daki antik bir fayın yeniden etkinleşmesinde mantonun derinliklerinden yükselen sıcak kayaların rol oynayabileceği görüşünde.</description>
+            <media:content url="https://img.chip.com.tr/storage/files/images/2026/11/26/dogu-botsvanadaki-kalahari-kratonunda-yer-alan-180-milyon-yillik-khurutshe-fayinin-yeniden-hareketlendigi-belirlendi-ppaz.jpg" type="image/jpeg" medium="image" />
+            <media:thumbnail url="https://img.chip.com.tr/storage/files/images/2026/11/26/dogu-botsvanadaki-kalahari-kratonunda-yer-alan-180-milyon-yillik-khurutshe-fayinin-yeniden-hareketlendigi-belirlendi-ppaz.jpg" />
+            <enclosure url="https://img.chip.com.tr/storage/files/images/2026/11/26/dogu-botsvanadaki-kalahari-kratonunda-yer-alan-180-milyon-yillik-khurutshe-fayinin-yeniden-hareketlendigi-belirlendi-ppaz.jpg" length="50000" type="image/jpeg" />
+            <pubDate>Fri, 27 Nov 2026 20:50:00 +0300</pubDate>
+            <link>https://www.chip.com.tr/guncel/afrikanin-parcalanma-surecine-dair-yeni-kanitlar-bulundu_185600.html</link>
+            <guid>https://www.chip.com.tr/guncel/afrikanin-parcalanma-surecine-dair-yeni-kanitlar-bulundu_185600.html</guid>
+        </item>
+<item>
+            <title>Bir Tabletle Bilgisayar Arasındaki Fark Kapanıyor mu? | Samsung Galaxy Tab S12+ 5G İnceleme</title>
+            <category>Chip Galeri</category>
+            <description>Samsung Galaxy Tab S12+ 5G, 12,6 inç AMOLED ekranı, Dimensity 9500 işlemcisi, kutudan çıkan S Pen ve Samsung DeX ile yalnızca eğlenceye odaklanan bir tablet değil. Peki, klavyesini de taktığımızda yanımızda bir dizüstü bilgisayar taşımaya ne kadar ihtiyaç kalıyor? Gelin, yakından bakalım.</description>
+            <media:content url="https://img.chip.com.tr/storage/files/images/2026/11/27/bir-tabletle-bilgisayar-arasindaki-fark-kapaniyor-mu-samsung-galaxy-tab-s12-5g-inceleme-7i7b.jpg" type="image/jpeg" medium="image" />
+            <media:thumbnail url="https://img.chip.com.tr/storage/files/images/2026/11/27/bir-tabletle-bilgisayar-arasindaki-fark-kapaniyor-mu-samsung-galaxy-tab-s12-5g-inceleme-7i7b.jpg" />
+            <enclosure url="https://img.chip.com.tr/storage/files/images/2026/11/27/bir-tabletle-bilgisayar-arasindaki-fark-kapaniyor-mu-samsung-galaxy-tab-s12-5g-inceleme-7i7b.jpg" length="50000" type="image/jpeg" />
+            <pubDate>Fri, 27 Nov 2026 20:30:00 +0300</pubDate>
+            <link>https://www.chip.com.tr/galeri/bir-tabletle-bilgisayar-arasindaki-fark-kapaniyor-mu-samsung-galaxy-tab-s12-5g-inceleme_185635.html</link>
+            <guid>https://www.chip.com.tr/galeri/bir-tabletle-bilgisayar-arasindaki-fark-kapaniyor-mu-samsung-galaxy-tab-s12-5g-inceleme_185635.html</guid>
+        </item>
+           </channel>
+</rss>

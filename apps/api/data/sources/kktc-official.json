@@ -1,0 +1,768 @@
+[
+  {
+    "id": "tak",
+    "name": "Türk Ajansı Kıbrıs",
+    "shortName": "TAK",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "agency",
+    "homepage": "https://tak.gov.ct.tr/",
+    "enabled": true,
+    "weight": 0.9,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://tak.gov.ct.tr/",
+        "type": "html",
+        "category": "gundem",
+        "label": "Ana sayfa manşetleri",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": {
+          "listUrl": "https://tak.gov.ct.tr/",
+          "itemSelector": ".carousel-item",
+          "titleSelector": ".slider-title-link",
+          "linkSelector": ".slider-title-link@href",
+          "imageSelector": ".image-dashed@style(background-image url)",
+          "dateSelector": ".caption-date",
+          "dateFormat": "dd.MM.yyyy - HH:mm:ss"
+        }
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "No RSS/Atom (tried /feed, /rss, homepage head: none). HTML adapter on homepage slider (15 items, 25 Nov 2026). robots.txt: Disallow empty. No TDM/noai signals. Terms of use not reviewed (only gizlilik-politikasi page exists). Category tag in .caption-category (KKTC/Dünya/Güney Kıbrıs/Rum Basını) could map to gundem/dunya. Titles may end with '...' or contain HTML entities (&#039;, &quot;). [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 15,
+      "newestItemAt": "2026-12-05T14:18:45.000Z",
+      "notes": "HTML only; homepage slider; date local KKTC time, no TZ in markup; fresh (minutes old). ~20-40 items/day. [check 2026-12-05] 1/1 feeds ok; ~16 items/day (sum over feeds, overlap possible); images 100%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kktc-enformasyon-dairesi",
+    "name": "KKTC Enformasyon Dairesi (Basın-Yayın ve Enformasyon)",
+    "shortName": "Enformasyon Dairesi",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "official",
+    "homepage": "https://pio.mfa.gov.ct.tr/",
+    "enabled": true,
+    "weight": 0.85,
+    "defaultCategory": "gundem",
+    "feeds": [
+      {
+        "url": "https://pio.mfa.gov.ct.tr/feed/",
+        "type": "rss",
+        "category": "gundem",
+        "label": "Ana akış",
+        "intervalMin": 10,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "robots.txt only disallows /wp-admin/. No TDM/noai signals. Government press office; items are official statements/press releases (Gündem category only). Terms not reviewed. [ToS-scan 2026-12-05] Automated keyword scan of 3 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 12,
+      "newestItemAt": "2026-12-04T14:42:21.000Z",
+      "notes": "WordPress RSS 2.0; 12 items spanning 2 days (~6/day); excerpt ~140 chars plain; content:encoded present (~1.8k chars); no images in feed; guids stable across 2 fetches (?p=ID). [check 2026-12-05] 1/1 feeds ok; ~1.3 items/day (sum over feeds, overlap possible); images 17%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kktc-milli-egitim-bakanligi",
+    "name": "KKTC Milli Eğitim Bakanlığı",
+    "shortName": "MEB KKTC",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "official",
+    "homepage": "https://www.mebnet.net/",
+    "enabled": true,
+    "weight": 0.75,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://www.mebnet.net/rss.xml",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Haberler ve duyurular",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "Drupal site; robots disallows only /node/add etc. (feed paths allowed). No TDM/noai signals. Terms not reviewed. Education category (topic: egitim). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-04T08:13:56.000Z",
+      "notes": "Drupal RSS 2.0; ~10 items/2 weeks (3-6/week); description is full-article HTML (avg ~2.3k chars of text) with first <img> in it; must truncate to <=300 chars and never store body; link form https://www.mebnet.net/node/ID (guid '3025 at https://www.mebnet.net'). Timezone in pubDate is +0000 as served. [check 2026-12-05] 1/1 feeds ok; ~0.4 items/day (sum over feeds, overlap possible); images 70%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "gazimagusa-belediyesi",
+    "name": "Gazimağusa Belediyesi",
+    "shortName": "Gazimağusa Bel.",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "municipality",
+    "homepage": "https://www.gazimagusabelediyesi.org/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://www.gazimagusabelediyesi.org/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Haberler",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "Yoast robots: Disallow empty. No TDM/noai signals. Municipal news; topic gazimagusa/belediye. Terms not reviewed. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-11-25T08:35:37.000Z",
+      "notes": "WordPress RSS 2.0; bursty cadence (10 items over 19 days, ~3/week); titles are ALL CAPS (normalize with tr locale); excerpt ~320 chars; 7/10 items have <img> in content:encoded. [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 70%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "girne-belediyesi",
+    "name": "Girne Belediyesi",
+    "shortName": "Girne Bel.",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "municipality",
+    "homepage": "https://www.girnebelediyesi.com/",
+    "enabled": true,
+    "weight": 0.6,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://www.girnebelediyesi.com/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Haberler",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "robots disallows only wc-logs/add-to-cart/wp-admin. girnebelediyesi.org 301s to .com (www). No TDM/noai. Terms not reviewed. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-04T06:27:24.000Z",
+      "notes": "WordPress RSS 2.0, large payload (~116 KB for 10 items; content:encoded avg 10k chars); ~10 items/9 days; excerpt ~400 chars plain; 6/10 items with <img>. Newest 7 days old -> low-frequency municipal, enabled. [check 2026-12-05] 1/1 feeds ok; ~0.1 items/day (sum over feeds, overlap possible); images 50%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "lefke-avrupa-universitesi",
+    "name": "Lefke Avrupa Üniversitesi (LAÜ)",
+    "shortName": "LAÜ",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "university",
+    "homepage": "https://www.eul.edu.tr/tr/",
+    "enabled": true,
+    "weight": 0.5,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://www.eul.edu.tr/tr/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Haberler ve etkinlikler",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "robots: wp-admin and wpforms uploads disallowed only. No TDM/noai. Terms not reviewed. Mixed categories 'Tüm Haberler', 'Öne Çıkan Haberler', 'Tüm Etkinlikler'. Note lau.edu.tr is NOT this university (unreachable); real domain is eul.edu.tr. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-04T06:40:01.000Z",
+      "notes": "WordPress RSS 2.0 (Polylang /tr/); 10 items in 15 days; excerpt ~130-250 chars, some items empty description; 5/10 with <img> in content. [check 2026-12-05] 1/1 feeds ok; ~0.4 items/day (sum over feeds, overlap possible); images 40%; excerpts 60%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "arucad",
+    "name": "Girne Amerikan Üniversitesi ARUCAD (Sanat, Tasarım ve Mimarlık)",
+    "shortName": "ARUCAD",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "university",
+    "homepage": "https://arucad.edu.tr/",
+    "enabled": true,
+    "weight": 0.4,
+    "defaultCategory": "magazin",
+    "feeds": [
+      {
+        "url": "https://arucad.edu.tr/feed/",
+        "type": "rss",
+        "category": "magazin",
+        "label": "Haberler",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "robots disallows wp-admin/wp-login/xmlrpc only. No TDM/noai. Terms not reviewed. Arts/design faculty news (culture-art). [ToS-scan 2026-12-05] Automated keyword scan of 1 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-11-30T12:45:06.000Z",
+      "notes": "WordPress RSS 2.0; 10 items in 9 days; excerpt ~370 chars with some HTML; 10/10 items have <img> in content:encoded (payload ~96 KB). [check 2026-12-05] 1/1 feeds ok; ~0.3 items/day (sum over feeds, overlap possible); images 70%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "akun",
+    "name": "Akdeniz Karpaz Üniversitesi",
+    "shortName": "AKÜN",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "university",
+    "homepage": "https://akun.edu.tr/",
+    "enabled": true,
+    "weight": 0.4,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://akun.edu.tr/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Duyurular ve haberler",
+        "intervalMin": 120,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "Yoast robots: wp-admin only disallowed. No TDM/noai. Terms not reviewed. Includes 'Münhal' (staff vacancy) announcements; consider filtering. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-11-25T20:30:55.000Z",
+      "notes": "WordPress RSS 2.0; 10 items in 29 days (~2/week); newest 15 days old as of 2026-11-25 -> low-frequency, enabled with long interval; 3/10 with <img>. [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 30%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "ktff",
+    "name": "Kıbrıs Türk Futbol Federasyonu",
+    "shortName": "KTFF",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "sports-body",
+    "homepage": "https://ktff.org/",
+    "enabled": true,
+    "weight": 0.7,
+    "defaultCategory": "spor",
+    "feeds": [
+      {
+        "url": "https://ktff.org/haberler",
+        "type": "html",
+        "category": "spor",
+        "label": "Haberler (fikstür, kurul kararları)",
+        "intervalMin": 30,
+        "encoding": "utf-8",
+        "html": {
+          "listUrl": "https://ktff.org/haberler",
+          "itemSelector": "article.ktff-news-card",
+          "titleSelector": ".ktff-news-card__title a",
+          "linkSelector": ".ktff-news-card__title a@href",
+          "imageSelector": ".ktff-news-card__image img@src",
+          "dateSelector": "time",
+          "dateFormat": "dd.MM.yyyy"
+        }
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "headline+link",
+      "notes": "robots.txt: 'Content-Signal: search=yes,ai-train=no,use=reference' for User-agent *, and explicit Disallow / for ClaudeBot, Google-Extended, CCBot, Amazonbot, Applebot-Extended, Bytespider, Diffbot etc. AdaBot is not listed and * has no path disallow, so fetching is permitted, but ai-train=no is respected: Ada must use items only as reference (headline+link), never for model training, and the summary pipeline must stay grounded in headline only. Review with legal before relying on AI summaries of KTFF content. [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": false,
+        "aiInput": null,
+        "search": true
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 20,
+      "newestItemAt": "2026-12-04T22:00:00.000Z",
+      "notes": "No RSS (/rss.xml, /haberler/rss, /feed all 404). HTML list /haberler: 20 cards per page, date only (dd.MM.yyyy, no time), category label span. Content = league fixtures (haftanın programı), board decisions, cup draws. Ordering not guaranteed strictly by date. [check 2026-12-05] 1/1 feeds ok; ~1.7 items/day (sum over feeds, overlap possible); images 100%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kibtek",
+    "name": "Kıbrıs Türk Elektrik Kurumu (Kıb-Tek)",
+    "shortName": "Kıb-Tek",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "official",
+    "homepage": "https://www.kibtek.com/",
+    "enabled": false,
+    "weight": 0.6,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://www.kibtek.com/feed/",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Duyurular",
+        "intervalMin": 360,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "robots: wp-admin only. Feed is tenders/announcements, NOT power-cut notices. kibtek.com (no www) returns 404; canonical is www. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-09-11T14:14:37.000Z",
+      "notes": "STALE: newest 75 days old; 10 items span 18 months (~1 per 2 months). Disabled. Power-cut data needs another source (services agent). [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 10%; excerpts 90%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "kktc-cumhurbaskanligi",
+    "name": "KKTC Cumhurbaşkanlığı",
+    "shortName": "Cumhurbaşkanlığı",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "official",
+    "homepage": "https://kktcb.gov.ct.tr/",
+    "enabled": false,
+    "weight": 0.8,
+    "defaultCategory": "siyaset",
+    "feeds": [
+      {
+        "url": "https://kktcb.gov.ct.tr/feed/",
+        "type": "rss",
+        "category": "siyaset",
+        "label": "Duyurular",
+        "intervalMin": 720,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": false,
+      "strategy": "og:image"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": false,
+      "reuse": "snippet+link",
+      "notes": "robots: wp-admin only. Site is an unfinished Kamunet WordPress template ('Just another Kamunet Web Siteleri site'). [ToS-scan 2026-12-05] No künye/terms/gizlilik page reachable from the homepage; tosReviewed stays false (owner: confirm terms manually).",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 1,
+      "newestItemAt": "2022-01-10T09:58:31.000Z",
+      "notes": "STALE and placeholder: feed has 1 item from 2022. Disabled; presidential news comes via TAK/PIO. [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 0%; excerpts 0%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "metu-ncc",
+    "name": "ODTÜ Kuzey Kıbrıs Kampusu",
+    "shortName": "ODTÜ KKK",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "en",
+    "kind": "university",
+    "homepage": "https://ncc.metu.edu.tr/",
+    "enabled": false,
+    "weight": 0.4,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://ncc.metu.edu.tr/rss.xml",
+        "type": "rss",
+        "category": "yasam",
+        "label": "Site geneli (EN)",
+        "intervalMin": 240,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html"
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "notes": "robots: Crawl-delay 10 (must honour), disallows /node/add only. No TDM/noai. [ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": null,
+        "aiInput": null,
+        "search": null
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": 10,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-11-28T18:11:08.000Z",
+      "notes": "Drupal RSS lists any recently edited node (program pages like /seesphd/contact, duplicates), not just news; only ~2/10 items are real announcements. English. Disabled until a news-only feed or HTML list adapter (/announcements) is built. [check 2026-12-05] 1/1 feeds ok; ~0 items/day (sum over feeds, overlap possible); images 10%; excerpts 100%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  },
+  {
+    "id": "girne-universitesi",
+    "name": "Girne Üniversitesi",
+    "shortName": "Girne Üniversitesi",
+    "region": "kktc",
+    "country": "KKTC",
+    "lang": "tr",
+    "kind": "university",
+    "homepage": "https://kyrenia.edu.tr/",
+    "enabled": true,
+    "weight": 0.35,
+    "defaultCategory": "yasam",
+    "feeds": [
+      {
+        "url": "https://kyrenia.edu.tr/feed",
+        "type": "rss",
+        "category": null,
+        "label": "Ana akış",
+        "intervalMin": 60,
+        "encoding": "utf-8",
+        "html": null
+      }
+    ],
+    "images": {
+      "inFeed": true,
+      "strategy": "content-html",
+      "proxy": true,
+      "ogImage": false,
+      "social": false
+    },
+    "license": {
+      "robotsAllowsFeeds": true,
+      "tosReviewed": true,
+      "reuse": "snippet+link",
+      "aiProcessing": "none",
+      "notes": "[ToS-scan 2026-12-05] Automated keyword scan of 4 künye/terms/gizlilik/footer page(s) (not a legal review): no explicit ban on aggregation/automated access found (generic 'all rights reserved' at most). snippet+link, AI off.",
+      "robotsCheckedAt": "2026-12-05",
+      "contentSignal": {
+        "aiTrain": false,
+        "aiInput": null,
+        "search": true
+      },
+      "tdmReservation": false,
+      "noSnippet": false,
+      "maxSnippet": null,
+      "crawlDelaySec": null,
+      "tosReviewedAt": "2026-12-05"
+    },
+    "content": {
+      "mode": "summary",
+      "fetchArticleForAI": false,
+      "fullTextLicenseRef": null
+    },
+    "verified": {
+      "at": "2026-12-05",
+      "httpStatus": 200,
+      "items": 10,
+      "newestItemAt": "2026-12-03T12:18:26.000Z",
+      "notes": "[check 2026-12-05] 1/1 feeds ok; ~1 items/day (sum over feeds, overlap possible); images 100%; excerpts 80%"
+    },
+    "social": {
+      "instagram": null,
+      "facebook": null,
+      "x": null
+    }
+  }
+]

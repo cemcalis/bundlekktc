@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "id": "01JD8Z3Q6M7V9X2K4P5R8T0WYB",
+      "shortId": "a1b2c3d4",
+      "slug": "girne-sahil-yolunda-calisma-sona-eriyor",
+      "path": "/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4",
+      "category": "gundem",
+      "region": "kktc",
+      "source": {
+        "id": "demo-gazete",
+        "name": "Örnek Gazete",
+        "shortName": "Örnek Gazete",
+        "logoUrl": null,
+        "kind": "newspaper"
+      },
+      "headline": {
+        "text": "Girne sahil yolunda çalışma sona eriyor",
+        "original": "Girne sahil yolunda çalışma sona eriyor!",
+        "isAi": false
+      },
+      "excerpt": "Girne Belediyesi, sahil yolundaki asfalt çalışmasının cuma gününe kadar tamamlanacağını duyurdu.",
+      "image": {
+        "src": "/v1/img/abc123/800.webp?sig=deadbeef",
+        "srcset": "/v1/img/abc123/400.webp?sig=a 400w, /v1/img/abc123/800.webp?sig=b 800w",
+        "width": 800,
+        "height": 450,
+        "thumbhash": "1QcSHQRnh493V4dIh4eXh1h4kJUI",
+        "dominantColor": null,
+        "alt": "Girne limanı",
+        "credit": "Örnek Gazete",
+        "sensitive": false
+      },
+      "publishedAt": "2026-11-26T08:15:00.000Z",
+      "sensitive": null,
+      "story": {
+        "shortId": "k3f9a2xq",
+        "slug": "girne-sahil-yolu-calismasi",
+        "path": "/haber/girne-sahil-yolu-calismasi-k3f9a2xq",
+        "headline": "Girne’de sahil yolu çalışması bu hafta tamamlanıyor",
+        "sourceCount": 3
+      }
+    }
+  ],
+  "nextCursor": null,
+  "meta": {
+    "kind": "archive",
+    "slug": "2026-11-26",
+    "title": "26 Kasım 2026 arşivi",
+    "description": "KKTC gündem haberleri.",
+    "path": "/arsiv/2026/11/26",
+    "total": 120,
+    "seo": {
+      "title": "Gündem haberleri | Ada",
+      "description": "Girne Belediyesi, sahil yolundaki asfalt çalışmasının cuma gününe kadar tamamlanacağını duyurdu.",
+      "canonical": "https://adahaber.example/gundem",
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1",
+      "indexable": true,
+      "ogImage": "https://adahaber.example/og/a1b2c3d4.png",
+      "hreflang": [
+        {
+          "lang": "tr",
+          "href": "https://adahaber.example/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://adahaber.example/gundem/girne-sahil-yolunda-calisma-sona-eriyor-a1b2c3d4"
+        }
+      ]
+    }
+  }
+}

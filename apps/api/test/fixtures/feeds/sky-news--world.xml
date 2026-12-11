@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <atom:link href="https://news-api.cf.sky.com/feeds/rss/world.xml" rel="self" type="application/rss+xml"/>
+    <title>World News - Breaking international news and headlines | Sky News</title>
+    <link>https://news.sky.com/world</link>
+    <image>
+      <title>World News - Breaking international news and headlines | Sky News</title>
+      <url>https://e3.365dm.com/skynews/logo.png</url>
+      <link>https://news.sky.com/world</link>
+    </image>
+    <description>The latest international news from Sky, featuring top stories from around the world and breaking news, as it happens.</description>
+    <language>en-GB</language>
+    <copyright>Copyright 2026, Sky UK. All Rights Reserved.</copyright>
+    <lastBuildDate>Sat, 28 Nov 2026 10:01:00 +0000</lastBuildDate>
+    <category>Sky News</category>
+    <ttl>1</ttl>
+    <item>
+      <title>Milei reacts after court rejects Argentina&apos;s bid to block Falklands oil drilling project</title>
+      <link>https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287</link>
+      <description>Argentina&apos;s president has claimed the Falklands &quot;are Argentine&quot; after a court rejected his bid to block oil drilling off the disputed islands.</description>
+      <pubDate>Sat, 28 Nov 2026 00:01:00 +0000</pubDate>
+      <guid>https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287</guid>
+      <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-stanley-falkland-islands_7418478.jpg?20261128121852" length="0" type="image/jpeg"/>
+      <media:description type="html">The Falkland Islands. File pic: AP</media:description>
+      <media:thumbnail url="https://e3.365dm.com/26/11/1920x1080/skynews-stanley-falkland-islands_7418478.jpg?20261128121852" width="1920" height="1080"/>
+      <media:content type="image/jpeg" url="https://e3.365dm.com/26/11/1920x1080/skynews-stanley-falkland-islands_7418478.jpg?20261128121852"/>
+    </item>
+<item>
+      <title>Doctors Without Borders &apos;outraged&apos; after staff killed in Gaza</title>
+      <link>https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394</link>
+      <description>A humanitarian medical charity says it is &quot;devastated and outraged&quot; after two civil guards at one of its offices in Gaza were killed in an Israeli strike.</description>
+      <pubDate>Sat, 28 Nov 2026 00:33:00 +0000</pubDate>
+      <guid>https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394</guid>
+      <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-msf-gaza-palestinian_7418384.jpg?20261128082520" length="0" type="image/jpeg"/>
+      <media:description type="html">An injured Palestinian man at a clinic run by MSF in Gaza. File pic: Reuters</media:description>
+      <media:thumbnail url="https://e3.365dm.com/26/11/1920x1080/skynews-msf-gaza-palestinian_7418384.jpg?20261128082520" width="1920" height="1080"/>
+      <media:content type="image/jpeg" url="https://e3.365dm.com/26/11/1920x1080/skynews-msf-gaza-palestinian_7418384.jpg?20261128082520"/>
+    </item>
+<item>
+      <title>Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya</title>
+      <link>https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434</link>
+      <description>The Italian prime minister has warned Ukraine not to allow its conflict with Russia to spill over into the Mediterranean after Kyiv attacked two Russian ships in Libya.</description>
+      <pubDate>Sat, 28 Nov 2026 10:01:00 +0000</pubDate>
+      <guid>https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434</guid>
+      <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122" length="0" type="image/jpeg"/>
+      <media:description type="html">File pic: Reuters</media:description>
+      <media:thumbnail url="https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122" width="1920" height="1080"/>
+      <media:content type="image/jpeg" url="https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122"/>
+    </item>
+<item>
+      <title>Amazon staff to strike and rally on busiest weekend of the year </title>
+      <link>https://news.sky.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year-13617042</link>
+      <description>Amazon employees around the world are set to stage protests on Black Friday amid claims of unfair pay and oppressive working conditions.</description>
+      <pubDate>Fri, 27 Nov 2026 03:03:00 +0000</pubDate>
+      <guid>https://news.sky.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year-13617042</guid>
+      <enclosure url="https://e3.365dm.com/26/11/1920x1080/skynews-amazon-germany_7417550.jpg?20261127015645" length="0" type="image/jpeg"/>
+      <media:description type="html">A Make Amazon Pay demonstration in Leipzig in 2022. Pic: AP</media:description>
+      <media:thumbnail url="https://e3.365dm.com/26/11/1920x1080/skynews-amazon-germany_7417550.jpg?20261127015645" width="1920" height="1080"/>
+      <media:content type="image/jpeg" url="https://e3.365dm.com/26/11/1920x1080/skynews-amazon-germany_7417550.jpg?20261127015645"/>
+    </item>
+<item>
+      <title>Witnesses contacted as US probe into World Cup sell-off plan intensifies</title>
+      <link>https://news.sky.com/story/witnesses-contacted-as-us-probe-into-world-cup-sell-off-plan-intensifies-13616919</link>
+      <description>A planned US congressional investigation into FIFA and Gianni Infantino&apos;s World Cup sell-off plans is intensifying with requests to speak to current and former FIFA staff, Sky News understands.</description>
+      <pubDate>Thu, 26 Nov 2026 17:16:00 +0000</pubDate>
+      <guid>https://news.sky.com/story/witnesses-contacted-as-us-probe-into-world-cup-sell-off-plan-intensifies-13616919</guid>
+      <enclosure url="https://e3.365dm.com/26/08/1920x1080/skynews-infantino-rob-harris_7333190.jpg?20260827222142" length="0" type="image/jpeg"/>
+      <media:description type="html">Mr Infantino scrapped the proposal after a huge backlash</media:description>
+      <media:thumbnail url="https://e3.365dm.com/26/08/1920x1080/skynews-infantino-rob-harris_7333190.jpg?20260827222142" width="1920" height="1080"/>
+      <media:content type="image/jpeg" url="https://e3.365dm.com/26/08/1920x1080/skynews-infantino-rob-harris_7333190.jpg?20260827222142"/>
+    </item>
+  </channel>
+</rss>

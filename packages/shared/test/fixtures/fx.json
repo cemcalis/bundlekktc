@@ -1,0 +1,23 @@
+{
+  "base": "TRY",
+  "source": "Örnek Kurum",
+  "sourceUrl": "https://kurum.example/veri",
+  "fetchedAt": "2026-11-26T09:40:00.000Z",
+  "stale": false,
+  "rates": [
+    {
+      "code": "USD",
+      "buy": 42.1,
+      "sell": 42.4,
+      "mid": 42.25,
+      "changePct": 0.12
+    },
+    {
+      "code": "GBP",
+      "buy": null,
+      "sell": null,
+      "mid": 56.2,
+      "changePct": null
+    }
+  ]
+}

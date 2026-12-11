@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ada Design System: Styleguide</title>
+<meta name="color-scheme" content="light dark">
+<script>
+(function(){try{var q=new URLSearchParams(location.search);var t=q.get('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;var o=q.get('only');if(o)document.documentElement.dataset.only=o;}catch(e){}})();
+</script>
+<style>
+{{FONTS_CSS}}
+{{TOKENS_CSS}}
+/* ============ styleguide shell ============ */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ada-bg);color:var(--ada-text-1);font:400 16px/1.55 var(--ada-font-sans);-webkit-font-smoothing:antialiased}
+.ic{flex:none;vertical-align:-0.2em}
+code{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ada-text-2)}
+a{color:var(--ada-brand);text-decoration:none}
+h1,h2,h3,h4{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--ada-gutter)}
+.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--ada-bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--ada-border)}
+.topbar .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brandsvg{color:var(--ada-text-1)}.topbar .brandsvg{height:36px;width:auto;display:block}
+.topbar nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+.topbar nav a{padding:8px 12px;border-radius:999px;font:600 13px/1 var(--ada-font-sans);color:var(--ada-text-2);white-space:nowrap}
+.topbar nav a:hover{background:var(--ada-brand-soft);color:var(--ada-brand-soft-text)}
+.theme-toggle{display:flex;border:1px solid var(--ada-border-strong);border-radius:999px;padding:3px;gap:2px;background:var(--ada-surface)}
+.theme-toggle button{all:unset;cursor:pointer;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;font:600 13px/1 var(--ada-font-sans);color:var(--ada-text-2)}
+.theme-toggle button[aria-pressed=true]{background:var(--ada-brand);color:var(--ada-brand-contrast)}
+.pagehero{padding:64px 0 40px}
+.pagehero h1{font:700 clamp(40px,6vw,72px)/1.02 var(--ada-font-display);letter-spacing:-.02em;max-width:14ch}
+.pagehero p{font:600 19px/1.5 var(--ada-font-sans);color:var(--ada-text-2);max-width:56ch;margin:20px 0 0}
+section.sg{padding:56px 0;border-top:1px solid var(--ada-border)}
+section.sg>.wrap>h2{font:700 36px/1.1 var(--ada-font-display);letter-spacing:-.015em;margin-bottom:8px}
+section.sg>.wrap>.lede{color:var(--ada-text-2);max-width:70ch;margin:0 0 32px}
+h3.sub{font:700 12px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ada-text-3);margin:36px 0 14px}
+html[data-only] section.sg,html[data-only] .pagehero{display:none}
+html[data-only="colors"] #colors,html[data-only="type"] #type,html[data-only="foundations"] #foundations,html[data-only="motion"] #motion,html[data-only="cards"] #cards,html[data-only="ui"] #ui,html[data-only="article"] #article,html[data-only="widgets"] #widgets,html[data-only="brand"] #brand,html[data-only="social"] #social{display:block}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.spec{background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-xl);padding:24px}
+.spec>h4{font:700 12px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ada-text-3);margin-bottom:16px}
+.note{color:var(--ada-text-3);font-size:13px}
+/* phone frame */
+.phone{width:min(390px,100%);margin:0 auto;border:1px solid var(--ada-border-strong);border-radius:40px;padding:10px;background:var(--ada-bg-sunken)}
+.phone .screen{background:var(--ada-bg);border-radius:30px;padding:16px;overflow:hidden;min-height:200px;position:relative}
+.cols-d-m{display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:28px;align-items:start}
+.lbl{font:700 11px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ada-text-3);margin:0 0 10px;display:block}
+/* swatches */
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.sw{display:flex;gap:12px;align-items:center;background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-md);padding:10px}
+.sw-chip{width:52px;height:52px;border-radius:var(--ada-radius-sm);border:1px solid color-mix(in srgb,var(--ada-text-1) 12%,transparent);flex:none;display:flex;align-items:center;justify-content:center;font:700 10px/1 var(--ada-font-sans)}
+.sw-chip.cat{width:78px;text-transform:uppercase}
+.sw-meta{display:flex;flex-direction:column;gap:4px;min-width:0}.sw-meta b{font:700 13px/1.1 var(--ada-font-sans)}
+.sw-meta code{font-size:11px}
+:root:not([data-theme=dark]) .hx-d{display:none}
+[data-theme=dark] .hx-l{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hx-l{display:none}:root:not([data-theme=light]) .hx-d{display:block}}
+.tbl{border-collapse:collapse;width:100%;font-size:14px}.tbl th,.tbl td{padding:8px 12px;border-bottom:1px solid var(--ada-border);text-align:left}.tbl th{font:700 12px/1 var(--ada-font-sans);color:var(--ada-text-3);text-transform:uppercase;letter-spacing:.08em}
+.tbl td.ok{color:var(--ada-success);font-weight:700;font-variant-numeric:tabular-nums}.tbl td.bad{color:var(--ada-breaking);font-weight:700}
+/* type */
+.ty-row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--ada-border);align-items:baseline}
+.ty-meta{display:flex;flex-direction:column;gap:3px}.ty-meta b{font:700 14px/1.2 var(--ada-font-sans)}.ty-meta span{font:500 12px/1.3 var(--ada-font-sans);color:var(--ada-text-3)}
+.ty-sample{margin:0;color:var(--ada-text-1)}
+.ty-sample.ada-t-number-lg,.ty-sample.ada-t-number{font-feature-settings:'tnum' 1}
+.glyphs{font:600 28px/1.5 var(--ada-font-display);letter-spacing:.04em;word-break:break-all}
+.glyphs.s{font-family:var(--ada-font-sans);font-size:24px}
+/* foundations */
+.sp{display:flex;align-items:center;gap:12px;margin:6px 0}.sp span{width:28px;font:700 12px var(--ada-font-sans);color:var(--ada-text-3);text-align:right}.sp i{height:14px;background:var(--ada-brand);border-radius:3px;display:block}
+.rd-wrap{display:flex;flex-wrap:wrap;gap:18px}.rd{display:flex;flex-direction:column;align-items:center;gap:6px}.rd i{width:64px;height:64px;background:var(--ada-brand-soft);border:2px solid var(--ada-brand);display:block}
+.sh-wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.sh{height:84px;border-radius:var(--ada-radius-lg);background:var(--ada-surface-raised);display:flex;align-items:center;justify-content:center;border:1px solid var(--ada-border)}
+.bp{display:flex;gap:0;height:36px;border-radius:8px;overflow:hidden}.bp i{display:flex;align-items:center;justify-content:center;font:700 11px var(--ada-font-sans);color:var(--ada-brand-soft-text);background:var(--ada-brand-soft);border-right:2px solid var(--ada-bg)}
+/* motion */
+.curves{display:flex;flex-wrap:wrap;gap:18px}.curve{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.demo-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font:700 15px/1 var(--ada-font-sans);background:var(--ada-brand);color:var(--ada-brand-contrast);transition:transform var(--ada-dur-fast) var(--ada-ease-standard),background var(--ada-dur-fast)}
+.btn:hover{background:var(--ada-brand-hover)}.btn:active{transform:scale(.97)}
+.btn.sec{background:var(--ada-surface);color:var(--ada-text-1);border:1.5px solid var(--ada-border-strong)}.btn.sec:hover{background:var(--ada-bg-sunken)}
+.btn.ghost{background:transparent;color:var(--ada-brand)}.btn.ghost:hover{background:var(--ada-brand-soft)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:13px}
+.btn.block{display:flex;justify-content:center;width:100%}
+.btn:focus-visible{outline:2px solid var(--ada-focus-ring);outline-offset:2px}
+.sheet-demo{position:relative;height:210px;border-radius:20px;background:var(--ada-bg-sunken);overflow:hidden}
+.sheet-demo .sh-in{position:absolute;left:0;right:0;bottom:0;background:var(--ada-surface-raised);border-radius:24px 24px 0 0;padding:16px;box-shadow:var(--ada-shadow-e3);transform:translateY(0)}
+.sheet-demo.play .sh-in{animation:ada-sheet-up var(--ada-dur-slow) var(--ada-ease-emphasized) both}
+.pill-demo{position:relative;height:96px;border-radius:20px;background:var(--ada-bg-sunken);overflow:hidden}
+.pill-new{position:absolute;left:50%;top:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:var(--ada-brand);color:var(--ada-brand-contrast);padding:10px 16px;border-radius:999px;font:700 14px/1 var(--ada-font-sans);box-shadow:var(--ada-shadow-e3)}
+.pill-demo.play .pill-new{animation:ada-pill-in var(--ada-dur-slow) var(--ada-ease-emphasized) both}
+.tabs-demo{position:relative;display:inline-flex;gap:4px;padding:4px;background:var(--ada-bg-sunken);border-radius:999px}
+.tabs-demo button{all:unset;cursor:pointer;position:relative;z-index:1;padding:10px 18px;border-radius:999px;font:700 14px/1 var(--ada-font-sans);color:var(--ada-text-2);transition:color var(--ada-dur-base)}
+.tabs-demo button[aria-selected=true]{color:var(--ada-brand-contrast)}
+.tabs-demo .ind{position:absolute;z-index:0;top:4px;bottom:4px;left:4px;background:var(--ada-brand);border-radius:999px;transition:transform var(--ada-dur-base) var(--ada-ease-emphasized),width var(--ada-dur-base) var(--ada-ease-emphasized)}
+/* ============ components ============ */
+.card{position:relative;display:flex;flex-direction:column;background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-lg);overflow:hidden;box-shadow:var(--ada-shadow-e1);color:inherit;transition:transform var(--ada-dur-fast) var(--ada-ease-standard),box-shadow var(--ada-dur-base) var(--ada-ease-standard)}
+.card:hover{box-shadow:var(--ada-shadow-e2);transform:translateY(-2px)}.card:active{transform:scale(.98)}
+.thumb{aspect-ratio:16/10;background-size:cover;background-position:center;position:relative}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:10px}
+.kick{display:inline-flex;align-items:center;gap:6px;font:700 11px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase}
+.kick .ic{width:14px;height:14px}
+.k-gundem{color:var(--ada-cat-gundem)}.k-spor{color:var(--ada-cat-spor)}.k-ekonomi{color:var(--ada-cat-ekonomi)}.k-yasam{color:var(--ada-cat-yasam)}.k-teknoloji{color:var(--ada-cat-teknoloji)}.k-magazin{color:var(--ada-cat-magazin)}.k-siyaset{color:var(--ada-cat-siyaset)}.k-dunya{color:var(--ada-cat-dunya)}
+.ttl{font-family:var(--ada-font-display);font-weight:600;font-size:var(--ada-type-card-title-size);line-height:var(--ada-type-card-title-line);letter-spacing:-.003em;margin:0;text-wrap:balance}
+.card.hero .ttl{font-weight:700;font-size:var(--ada-type-card-hero-size);line-height:var(--ada-type-card-hero-line);letter-spacing:-.012em}
+.meta{display:flex;align-items:center;gap:8px;font:500 12px/1.2 var(--ada-font-sans);color:var(--ada-text-3);flex-wrap:wrap}
+.meta b{color:var(--ada-text-2);font-weight:700}
+.dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.6}
+.srcb{display:inline-flex;align-items:center;gap:8px;font:700 12px/1 var(--ada-font-sans);color:var(--ada-text-2)}
+.srcb i{width:22px;height:22px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;font:700 11px/1 var(--ada-font-sans);font-style:normal;background:var(--ada-brand-soft);color:var(--ada-brand-soft-text)}
+.srcb.big i{width:32px;height:32px;border-radius:10px;font-size:14px}
+.cnt{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:999px;background:var(--ada-brand-soft);color:var(--ada-brand-soft-text);font:700 11px/1 var(--ada-font-sans)}
+.ai{display:inline-flex;align-items:center;gap:5px;font:700 11px/1 var(--ada-font-sans);color:var(--ada-accent-text)}
+.card.hero{border:0;color:#fff;min-height:340px;justify-content:flex-end}
+.card.hero .bgimg{position:absolute;inset:0;background-size:cover;background-position:center}
+.card.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,23,30,0) 30%,var(--ada-image-scrim) 100%)}
+.card.hero .body{position:relative;z-index:1}
+.card.hero .kick{color:#fff}.card.hero .meta,.card.hero .meta b{color:rgba(255,255,255,.88)}
+.card.hero .cnt{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(6px)}
+.card.compact{flex-direction:row;align-items:stretch}.card.compact .body{flex:1;padding:12px 14px;gap:8px}.card.compact .thumb{width:88px;aspect-ratio:auto;flex:none}
+.card.compact .ttl{font-size:var(--ada-type-card-compact-size);line-height:var(--ada-type-card-compact-line)}
+.lrow{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--ada-border);align-items:flex-start}.lrow .thumb{width:72px;height:72px;aspect-ratio:auto;border-radius:var(--ada-radius-md);flex:none}.lrow .ttl{font-size:var(--ada-type-card-compact-size);line-height:var(--ada-type-card-compact-line)}
+.lrow .rank{font:700 28px/1 var(--ada-font-display);color:var(--ada-text-3);width:30px;flex:none}
+.card.brk{border-color:var(--ada-breaking);border-width:1.5px}
+.brk-chip{display:inline-flex;align-items:center;gap:8px;background:var(--ada-breaking);color:var(--ada-on-breaking);padding:6px 10px;border-radius:6px;font:700 11px/1 var(--ada-font-sans);letter-spacing:.12em}
+.brk-chip i{width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 0 currentColor;animation:ada-ping 1.8s var(--ada-ease-standard) infinite}
+@keyframes ada-ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 55%,transparent)}80%,100%{box-shadow:0 0 0 8px transparent}}
+.card.spon{background:var(--ada-bg-sunken);border-style:dashed;box-shadow:none}
+.spon-chip{display:inline-flex;align-items:center;gap:6px;font:700 11px/1 var(--ada-font-sans);color:var(--ada-text-2);letter-spacing:.05em}
+.fb{background-size:cover;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.92)}
+.span2{grid-column:span 2}@media (max-width:1000px){.span2{grid-column:auto}}
+.swipe-stack{position:relative;height:400px;margin-bottom:24px}
+.swipe-stack .card{position:absolute;inset:0 0 auto 0;height:100%}
+.swipe-stack .s2{transform:translateY(14px) scale(.95);opacity:.7}.swipe-stack .s3{transform:translateY(28px) scale(.9);opacity:.45}
+.swipe-stack .top{transform:rotate(-2.5deg) translateX(-6px);z-index:3}
+.swipe-actions{position:absolute;left:0;right:0;bottom:12px;z-index:4;display:flex;justify-content:center;gap:14px}
+.ibtn{all:unset;box-sizing:border-box;cursor:pointer;width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--ada-surface-raised);border:1px solid var(--ada-border);color:var(--ada-text-1);box-shadow:var(--ada-shadow-e2);transition:transform var(--ada-dur-fast)}
+.ibtn:active{transform:scale(.92)}.ibtn.p{background:var(--ada-brand);color:var(--ada-brand-contrast);border-color:transparent}.ibtn:focus-visible{outline:2px solid var(--ada-focus-ring);outline-offset:2px}
+/* chips tabs segmented */
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ada-border-strong);font:600 14px/1 var(--ada-font-sans);color:var(--ada-text-1);background:var(--ada-surface);transition:background var(--ada-dur-fast),border-color var(--ada-dur-fast)}
+.chip:hover{background:var(--ada-bg-sunken)}.chip.on{background:var(--ada-brand-soft);border-color:var(--ada-brand);color:var(--ada-brand-soft-text)}.chip.follow.on{background:var(--ada-brand);color:var(--ada-brand-contrast);border-color:var(--ada-brand)}
+.chip:focus-visible{outline:2px solid var(--ada-focus-ring);outline-offset:2px}.chip[disabled]{opacity:.45}
+.cattabs{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--ada-border);scrollbar-width:none}
+.cattabs a{position:relative;padding:12px 14px;font:700 14px/1 var(--ada-font-sans);color:var(--ada-text-2);white-space:nowrap}
+.cattabs a.on{color:var(--ada-text-1)}.cattabs a.on::after{content:'';position:absolute;left:12px;right:12px;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:var(--ada-brand)}
+.seg{display:inline-flex;background:var(--ada-bg-sunken);border-radius:12px;padding:3px}
+.seg button{all:unset;cursor:pointer;padding:9px 16px;border-radius:9px;font:700 13px/1 var(--ada-font-sans);color:var(--ada-text-2)}
+.seg button[aria-pressed=true]{background:var(--ada-surface-raised);color:var(--ada-text-1);box-shadow:var(--ada-shadow-e1)}
+.tabbar{display:flex;justify-content:space-around;padding:8px 4px 10px;border-top:1px solid var(--ada-border);background:var(--ada-surface);margin:16px -16px -16px}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:4px;font:700 11px/1 var(--ada-font-sans);color:var(--ada-text-3);min-width:56px;padding:4px 0}
+.tabbar a.on{color:var(--ada-brand)}
+.appbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-4px 0 12px}
+.appbar .brandsvg{height:30px;width:auto}
+.pillw{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:var(--ada-surface);border:1px solid var(--ada-border);font:700 12px/1 var(--ada-font-sans);color:var(--ada-text-2)}
+.fxstrip{display:flex;gap:16px;overflow-x:auto;padding:10px 14px;background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-md);margin-bottom:14px;scrollbar-width:none}
+.fxi{display:flex;align-items:baseline;gap:6px;white-space:nowrap;font:700 13px/1 var(--ada-font-sans);font-variant-numeric:tabular-nums}.fxi small{font-size:11px;font-weight:700}
+.up{color:var(--ada-success)}.down{color:var(--accent-down,#A94A2B)}[data-theme=dark] .down{color:#E07A5A}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .down{color:#E07A5A}}
+/* sheet */
+.sheet{background:var(--ada-surface-raised);border-radius:28px 28px 0 0;padding:10px 20px 20px;box-shadow:var(--ada-shadow-e4);border:1px solid var(--ada-border)}
+.grab{width:40px;height:4px;border-radius:2px;background:var(--ada-border-strong);margin:0 auto 14px}
+.sheet h5{font:700 19px/1.2 var(--ada-font-display);margin:0 0 4px}
+.bul{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.bul li{display:flex;gap:12px;list-style:none;font:400 15px/1.5 var(--ada-font-sans)}.bul{padding:0}
+.bul li::before{content:'';flex:none;width:6px;height:6px;border-radius:50%;background:var(--ada-accent);margin-top:9px}
+.ev{font:700 12px/1 var(--ada-font-sans);color:var(--ada-brand);display:inline-flex;gap:4px;align-items:center;margin-top:4px}
+/* coverage */
+.cov{display:flex;flex-direction:column}
+.cov-row{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--ada-border);align-items:start}
+.cov-row .h{font:600 15px/1.35 var(--ada-font-display)}.cov-row .t{font:600 12px var(--ada-font-sans);color:var(--ada-text-3);text-align:right;white-space:nowrap}
+.first{display:inline-flex;gap:4px;align-items:center;font:700 10px/1 var(--ada-font-sans);color:var(--ada-success);letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+/* timeline */
+.tl{position:relative;padding-left:24px;margin:0;list-style:none}.tl::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--ada-border)}
+.tl li{position:relative;padding:0 0 18px}.tl li::before{content:'';position:absolute;left:-24px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--ada-surface);border:2px solid var(--ada-border-strong)}
+.tl li.now::before{background:var(--ada-brand);border-color:var(--ada-brand)}.tl time{font:700 12px/1 var(--ada-font-sans);color:var(--ada-text-3);display:block;margin-bottom:5px}
+/* skeleton */
+.sk{display:block}.sk.l{height:12px;margin:8px 0}.sk.th{aspect-ratio:16/10;border-radius:0}
+/* widgets */
+.wg{background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-lg);padding:16px;box-shadow:var(--ada-shadow-e1)}
+.wg-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.wg-h b{display:flex;align-items:center;gap:8px;font:700 12px/1 var(--ada-font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ada-text-2)}
+.wg-h b .ic{color:var(--ada-brand)}
+.wg-f{margin-top:12px;font:500 11px/1.2 var(--ada-font-sans);color:var(--ada-text-3);display:flex;justify-content:space-between}
+.wx-now{display:flex;align-items:center;gap:14px}.wx-now .big{font:700 52px/1 var(--ada-font-display);letter-spacing:-.02em}
+.wx-days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}.wx-days div{text-align:center;padding:10px 4px;border-radius:12px;background:var(--ada-bg-sunken);font:700 12px/1.4 var(--ada-font-sans);color:var(--ada-text-2)}.wx-days .ic{color:var(--ada-accent-text);display:block;margin:4px auto}
+.fxr{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--ada-border);font:700 15px/1 var(--ada-font-sans);font-variant-numeric:tabular-nums}.fxr:first-of-type{border-top:0}.fxr span.k{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ada-text-1)}
+.fxr .chg{display:inline-flex;align-items:center;gap:3px;font-size:12px;min-width:74px;justify-content:flex-end}
+.pr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;text-align:center}.pr div{padding:10px 2px;border-radius:12px;background:var(--ada-bg-sunken);font:700 15px/1.2 var(--ada-font-sans);font-variant-numeric:tabular-nums}.pr small{display:block;font:600 10px/1.2 var(--ada-font-sans);color:var(--ada-text-3);margin-bottom:4px;letter-spacing:.04em;text-transform:uppercase}
+.pr .nx{background:var(--ada-brand);color:var(--ada-brand-contrast)}.pr .nx small{color:var(--ada-brand-contrast);opacity:.85}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--ada-border)}.ph:first-of-type{border-top:0}.ph b{display:block;font:700 15px/1.2 var(--ada-font-sans)}.ph span{font:500 12px var(--ada-font-sans);color:var(--ada-text-3)}
+.hol{display:flex;gap:14px;align-items:center}.hol .date{width:64px;height:68px;border-radius:14px;background:var(--ada-accent-soft);color:var(--ada-accent-text);display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 11px/1 var(--ada-font-sans);letter-spacing:.08em;text-transform:uppercase}.hol .date b{font:700 28px/1 var(--ada-font-display);letter-spacing:0}
+/* audio */
+.audio{background:var(--ada-surface-raised);border:1px solid var(--ada-border);border-radius:20px;padding:14px;box-shadow:var(--ada-shadow-e3)}
+.audio-mini{display:flex;align-items:center;gap:12px}.audio .prog{height:4px;border-radius:2px;background:var(--ada-border);overflow:hidden}.audio .prog i{display:block;height:100%;width:38%;background:var(--ada-brand)}
+.kar{font:700 22px/1.3 var(--ada-font-display);margin:14px 0 8px}.kar.dim{color:var(--ada-text-3);font-size:18px;font-weight:600;margin:0 0 14px}
+.audio-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+/* share */
+.share{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.share a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px;border:1px solid var(--ada-border);border-radius:16px;font:700 12px/1.2 var(--ada-font-sans);color:var(--ada-text-1);background:var(--ada-surface);text-align:center}
+.share a .ic-w{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--ada-brand-soft);color:var(--ada-brand-soft-text)}
+.toast{display:flex;align-items:center;gap:12px;background:var(--ada-text-1);color:var(--ada-bg);padding:12px 16px;border-radius:14px;box-shadow:var(--ada-shadow-e3);font:600 14px/1.3 var(--ada-font-sans)}
+.toast button{all:unset;margin-left:auto;cursor:pointer;font-weight:800;color:var(--ada-accent)}
+.empty{text-align:center;padding:28px 16px}.empty svg.art{width:92px;height:92px;margin:0 auto 14px;display:block}.empty h5{font:700 20px/1.2 var(--ada-font-display);margin:0 0 6px}.empty p{margin:0 0 16px;color:var(--ada-text-2);font-size:14px}
+.banner{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;font:600 13px/1.3 var(--ada-font-sans)}
+.banner.off{background:var(--ada-warning-soft);color:var(--ada-warning)}.banner.err{background:var(--ada-breaking-soft);color:var(--ada-breaking)}.banner.ok{background:var(--ada-success-soft);color:var(--ada-success)}
+/* onboarding */
+.ob h5{font:700 26px/1.1 var(--ada-font-display);margin:6px 0 8px;letter-spacing:-.01em}.ob p{color:var(--ada-text-2);margin:0 0 16px;font-size:15px}
+.steps{display:flex;gap:6px;margin-bottom:16px}.steps i{height:4px;flex:1;border-radius:2px;background:var(--ada-border)}.steps i.on{background:var(--ada-brand)}
+/* admin */
+.adm{display:grid;grid-template-columns:168px minmax(0,1fr);border:1px solid var(--ada-border);border-radius:16px;overflow:hidden;background:var(--ada-surface)}
+.adm aside{background:var(--ada-bg-sunken);padding:14px 10px;display:flex;flex-direction:column;gap:2px}.adm aside a{display:flex;gap:10px;align-items:center;padding:9px 10px;border-radius:10px;font:700 13px/1 var(--ada-font-sans);color:var(--ada-text-2)}.adm aside a.on{background:var(--ada-surface);color:var(--ada-text-1);box-shadow:var(--ada-shadow-e1)}
+.adm main{padding:16px;min-width:0;overflow-x:auto}.adm .tbl th,.adm .tbl td{padding:8px 8px;white-space:nowrap}.adm .tb{display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+.field{display:flex;flex-direction:column;gap:6px}.field label{font:700 12px/1 var(--ada-font-sans);color:var(--ada-text-2)}.inp{height:40px;border:1.5px solid var(--ada-border-strong);border-radius:10px;background:var(--ada-surface);padding:0 12px;font:500 14px var(--ada-font-sans);color:var(--ada-text-1);min-width:0}.inp:focus-visible{outline:2px solid var(--ada-focus-ring);outline-offset:1px}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:999px;font:700 11px/1 var(--ada-font-sans)}
+.b-ok{background:var(--ada-success-soft);color:var(--ada-success)}.b-warn{background:var(--ada-warning-soft);color:var(--ada-warning)}.b-bad{background:var(--ada-breaking-soft);color:var(--ada-breaking)}.b-info{background:var(--ada-info-soft);color:var(--ada-info)}.b-mute{background:var(--ada-bg-sunken);color:var(--ada-text-2)}
+.tgl{width:44px;height:26px;border-radius:13px;background:var(--ada-border-strong);position:relative;display:inline-block;flex:none}.tgl::after{content:'';position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform var(--ada-dur-fast)}.tgl.on{background:var(--ada-brand)}.tgl.on::after{transform:translateX(18px)}
+/* article */
+.art-page{background:var(--ada-bg);border:1px solid var(--ada-border);border-radius:var(--ada-radius-xl);overflow:hidden}
+.art-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;border-bottom:1px solid var(--ada-border);background:var(--ada-surface)}
+.art-nav .brandsvg{height:32px;width:auto}.art-nav nav{display:flex;gap:18px;font:700 14px var(--ada-font-sans);color:var(--ada-text-2)}
+.art-grid{display:grid;grid-template-columns:minmax(0,720px) 300px;gap:48px;justify-content:center;padding:28px}
+.crumb{font:600 13px/1 var(--ada-font-sans);color:var(--ada-text-3);display:flex;gap:8px;align-items:center;margin-bottom:16px}
+.art h1{font:700 var(--ada-type-h1-size)/var(--ada-type-h1-line) var(--ada-font-display);letter-spacing:-.015em;margin:12px 0 16px;text-wrap:balance}
+.byline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:16px}
+.art .hero-img{border-radius:var(--ada-radius-lg);aspect-ratio:16/9;background-size:cover;background-position:center;position:relative}
+.credit{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.66);color:#FFFFFF;font:600 11px/1 var(--ada-font-sans);padding:6px 10px;border-radius:999px}
+.lead{margin:24px 0;padding:20px 22px;border-radius:var(--ada-radius-lg);background:var(--ada-brand-soft);border-left:4px solid var(--ada-brand)}
+.lead h2{font:700 13px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ada-brand-soft-text);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.lead p{margin:0;font:600 var(--ada-type-lead-size)/var(--ada-type-lead-line) var(--ada-font-sans);color:var(--ada-text-1)}
+.art-body p{font:400 var(--ada-type-body-lg-size)/var(--ada-type-body-lg-line) var(--ada-font-sans);margin:0 0 18px;color:var(--ada-text-1)}
+.keys{margin:24px 0;padding:0;list-style:none;display:grid;gap:10px}.keys li{display:flex;gap:12px;padding:14px 16px;background:var(--ada-surface);border:1px solid var(--ada-border);border-radius:var(--ada-radius-md);font:500 15px/1.45 var(--ada-font-sans)}.keys li .ic{color:var(--ada-brand);margin-top:2px}
+.cta{display:flex;flex-direction:column;gap:12px;padding:20px;border:1.5px solid var(--ada-border-strong);border-radius:var(--ada-radius-lg);background:var(--ada-surface);margin:24px 0}
+.cta .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.story-link{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--ada-radius-md);background:var(--ada-accent-soft);color:var(--ada-text-1);font:600 14px/1.35 var(--ada-font-sans);margin:0 0 24px}.story-link .ic{color:var(--ada-accent-text)}
+.legal{font:500 12px/1.5 var(--ada-font-sans);color:var(--ada-text-3);margin-top:20px}
+.side{display:flex;flex-direction:column;gap:20px;position:sticky;top:84px;align-self:start}
+.rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shim{height:90px;border-radius:var(--ada-radius-lg);border:1.5px dashed var(--ada-border-strong);display:flex;align-items:center;justify-content:center;font:700 11px var(--ada-font-sans);color:var(--ada-text-3);letter-spacing:.08em;text-transform:uppercase;flex-direction:column;gap:2px}
+.fbk{border-radius:16px;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;font:700 11px var(--ada-font-sans);text-transform:uppercase;letter-spacing:.09em}
+.ico-group{margin-bottom:22px}.ico-group h4{font:700 12px/1 var(--ada-font-sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ada-text-3);margin-bottom:10px}
+.ico-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}.ico{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:10px 12px;border:1px solid var(--ada-border);border-radius:12px;background:var(--ada-surface)}.ico span{font:700 12px var(--ada-font-sans)}.ico code{font-size:10px;color:var(--ada-text-3)}
+.brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.bcell{border:1px solid var(--ada-border);border-radius:16px;padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--ada-surface);min-height:150px}.bcell.dk{background:#0A2733}.bcell .brandsvg{max-width:100%;height:64px;width:auto}.bcell img{max-width:100%;height:96px;border-radius:12px}
+.cards-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.cards-gal img{width:100%;height:auto;border-radius:12px;border:1px solid var(--ada-border);display:block}
+.cards-gal figure{margin:0;display:flex;flex-direction:column;gap:6px}.cards-gal figcaption{font:600 11px var(--ada-font-sans);color:var(--ada-text-3)}
+footer.sgf{padding:40px 0 80px;border-top:1px solid var(--ada-border);color:var(--ada-text-3);font-size:13px}
+@media (max-width:1000px){.cols-d-m{grid-template-columns:minmax(0,1fr)}.art-grid{grid-template-columns:minmax(0,1fr)}.side{position:static}.g4,.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.g2,.g3,.g4,.rel{grid-template-columns:minmax(0,1fr)}.ty-row{grid-template-columns:1fr;gap:8px}.sh-wrap{grid-template-columns:repeat(2,1fr)}.pagehero{padding:40px 0 24px}section.sg{padding:40px 0}section.sg>.wrap>h2{font-size:30px}.topbar nav{display:none}.adm{grid-template-columns:1fr}.adm aside{flex-direction:row;overflow-x:auto}.art-grid{padding:16px}.cov-row{grid-template-columns:1fr auto}.cov-row .srcb{grid-column:1/-1}.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.spec{padding:16px}.phone{border:0;padding:0;background:none}.phone .screen{border:1px solid var(--ada-border);border-radius:24px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  {{svg:lockup-horizontal.svg}}
+  <nav aria-label="Bölümler"><a href="#brand">Marka</a><a href="#colors">Renk</a><a href="#type">Tipografi</a><a href="#foundations">Temel</a><a href="#motion">Hareket</a><a href="#cards">Kartlar</a><a href="#ui">Bileşenler</a><a href="#article">Haber sayfası</a><a href="#widgets">Rehber</a><a href="#social">Sosyal</a></nav>
+  <div class="theme-toggle" role="group" aria-label="Tema"><button data-t="light" aria-pressed="true">{{i:Sun:15}}Açık</button><button data-t="dark" aria-pressed="false">{{i:Moon:15}}Koyu</button></div>
+</div></header>
+
+<div class="wrap pagehero">
+  <h1>Ada tasarım sistemi</h1>
+  <p>Sıcak, hızlı, güvenilir, yerel. Akdeniz mavisi, kireç taşı nötrleri, zeytin ve gün batımı amber tonları. Kırmızı yalnızca SON DAKİKA ve uyarılar için ayrılmıştır. Bu sayfa jeton tabanlıdır: renkler, aralıklar ve yazı tipleri doğrudan <code>@ada/tokens</code> dosyasından üretilir.</p>
+</div>
+
+<section class="sg" id="brand"><div class="wrap">
+  <h2>Marka</h2>
+  <p class="lede">İsimden bağımsız simge: ada kubbesi, deniz çizgisi ve nabız halkalı güneş. Kelime işareti <code>brand.name</code> değerinden betikle üretilir (yazı yolları eğriye çevrilir), bu yüzden ad değişirse yalnızca betik yeniden çalıştırılır.</p>
+  <div class="brand-grid">
+    <div class="bcell">{{svg:lockup-horizontal.svg}}<span class="note">Yatay logo</span></div>
+    <div class="bcell dk">{{svg:lockup-horizontal-on-dark.svg}}<span class="note" style="color:#9DCAD7">Koyu zemin</span></div>
+    <div class="bcell">{{svg:lockup-stacked.svg}}<span class="note">Dikey logo</span></div>
+    <div class="bcell">{{svg:mark-tile.svg}}<span class="note">Uygulama simgesi</span></div>
+    <div class="bcell">{{svg:lockup-horizontal-mono-dark.svg}}<span class="note">Tek renk</span></div>
+    <div class="bcell dk">{{svg:lockup-horizontal-mono-light.svg}}<span class="note" style="color:#9DCAD7">Tek renk, koyu</span></div>
+    <div class="bcell">{{svg:mark-on-light.svg}}<span class="note">Simge, açık zemin</span></div>
+    <div class="bcell dk">{{svg:mark.svg}}<span class="note" style="color:#9DCAD7">Simge, koyu zemin</span></div>
+  </div>
+</div></section>
+
+<section class="sg" id="colors"><div class="wrap">
+  <h2>Renk</h2>
+  <p class="lede">Anlamsal jetonlar açık ve koyu tema için ayrı tasarlandı (tersine çevrilmedi). Kutuların altında açık ve koyu değerler gösterilir; tema düğmesi tüm sayfayı değiştirir. Uygulama kodunda ham değer yok: yalnızca jeton adı.</p>
+  {{GEN:palette}}
+  <h3 class="sub">Kategori renkleri (8)</h3>
+  <p class="note">Sekmelerde kategori rengi kullanılmaz (tek vurgu rengi). Yalnızca üst başlık (kicker), görselsiz kart ve sosyal kartlarda görünür.</p>
+  {{GEN:cats}}
+  <h3 class="sub">Görselsiz haber için üretilmiş yedek (gradyan + desen + simge)</h3>
+  <div class="grid g4">{{GEN:fallbacks}}</div>
+  <h3 class="sub">Kontrast (WCAG 2.2 AA)</h3>
+  <div class="spec">{{GEN:contrast}}</div>
+</div></section>
+
+<section class="sg" id="type"><div class="wrap">
+  <h2>Tipografi</h2>
+  <p class="lede"><b>Fraunces</b> (600, 700) başlıklar ve manşetler için: sıcak, editoryal, yumuşak kıvrımlı. <b>Manrope</b> (400, 600, 700) arayüz, gövde ve rakamlar için: net, modern, tabular rakam desteği. İkisi de OFL; Türkçe karakterlerin ve ₺ simgesinin tamamı doğrulandı.</p>
+  <div class="spec" style="margin-bottom:20px"><h4>Türkçe glif kanıtı</h4>
+    <div class="glyphs">İ ı Ğ ğ Ş ş Ç ç Ö ö Ü ü ₺ â î û ’ “ ” – … %</div>
+    <div class="glyphs s" style="margin-top:8px"><span style="font-weight:400">İıĞğŞşÇçÖöÜü ₺1.234,56</span> · <span style="font-weight:600">İıĞğŞşÇçÖöÜü ₺1.234,56</span> · <span style="font-weight:700">İıĞğŞşÇçÖöÜü ₺1.234,56</span></div>
+    <div class="glyphs s" style="margin-top:8px;font-feature-settings:'tnum' 1;font-weight:700">₺ 43,10 &nbsp; £ 57,40 &nbsp; € 50,05 &nbsp; 0123456789 &nbsp; 1111 / 8888 (tabular)</div></div>
+  <div class="spec">{{GEN:typeRows}}</div>
+</div></section>
+
+<section class="sg" id="foundations"><div class="wrap">
+  <h2>Temel ölçüler</h2>
+  <div class="grid g2">
+    <div class="spec"><h4>Aralık (4 px ızgara)</h4>{{GEN:spacing}}</div>
+    <div class="spec"><h4>Köşe yarıçapı</h4><div class="rd-wrap">{{GEN:radii}}</div>
+      <h4 style="margin-top:28px">Kırılma noktaları</h4><div class="bp"><i style="flex:360">360</i><i style="flex:280">640</i><i style="flex:128">768</i><i style="flex:256">1024</i><i style="flex:256">1280</i><i style="flex:256">1536</i></div>
+      <p class="note" style="margin-top:10px">Gutter 16 / 24 / 32. Beslenme sütunu max 1200, okuma sütunu 720, kenar çubuğu 300 to 320.</p></div>
+  </div>
+  <h3 class="sub">Yükseklik (gölge)</h3><div class="sh-wrap">{{GEN:shadows}}</div>
+  <h3 class="sub">Simgeler (Lucide, tam adlar)</h3><div class="spec">{{GEN:iconTable}}</div>
+</div></section>
+
+<section class="sg" id="motion"><div class="wrap">
+  <h2>Hareket</h2>
+  <p class="lede">Kısa, amaçlı, fiziksel. Süreler: 90 / 140 / 220 / 360 / 480 ms. “Hareketi azalt” açıkken süreler 1 ms olur, kaydırmalı geçişler solmaya dönüşür, iskelet kayması durur.</p>
+  <div class="spec" style="margin-bottom:20px"><h4>Eğriler</h4><div class="curves">{{GEN:curves}}</div></div>
+  <div class="grid g2">
+    <div class="spec"><h4>Kart basma (hover yükselir, basınca 0.98)</h4><div class="demo-row"><a class="card" style="width:240px" href="#motion" onclick="return false"><div class="body"><span class="kick k-gundem">{{i:Newspaper}}Gündem</span><p class="ttl">Basılabilir kart: dokun, ölçek 0.98</p></div></a><button class="btn">Düğme</button><button class="btn sec">İkincil</button></div></div>
+    <div class="spec"><h4>İskelet (shimmer)</h4><div class="card" style="width:100%"><div class="ada-skeleton sk th"></div><div class="body"><div class="ada-skeleton sk l" style="width:30%"></div><div class="ada-skeleton sk l" style="height:18px;width:92%"></div><div class="ada-skeleton sk l" style="height:18px;width:70%"></div></div></div></div>
+    <div class="spec"><h4>“Yeni haberler” hapı</h4><div class="pill-demo" id="pillDemo"><span class="pill-new">{{i:ArrowUp:16}}3 yeni haber</span></div><p style="margin:12px 0 0"><button class="btn sm sec" onclick="replay('pillDemo')">Tekrar oynat</button></p></div>
+    <div class="spec"><h4>Alt sayfa (sheet)</h4><div class="sheet-demo" id="sheetDemo"><div class="sh-in"><div class="grab"></div><b>Haberin Özeti</b><div class="note">Yaylanma: damping 28 / stiffness 320</div></div></div><p style="margin:12px 0 0"><button class="btn sm sec" onclick="replay('sheetDemo')">Tekrar oynat</button></p></div>
+    <div class="spec"><h4>Sekme geçişi</h4><div class="tabs-demo" id="tabsDemo"><span class="ind"></span><button aria-selected="true">Gündem</button><button aria-selected="false">Spor</button><button aria-selected="false">Ekonomi</button></div></div>
+    <div class="spec"><h4>Sürüklenen kart (Kısa Haber)</h4><p style="margin:0;font-size:14px;color:var(--ada-text-2)">Döndürme en çok 8°, eşik: ekranın %35’i veya 900 px/sn hız. Eşiği geçince <code>impactMedium</code> titreşimi, bırakılınca <code>swipe</code> yayı ile geri sıçrama. Hareketi azalt: kartlar yatay kayar, dönmez.</p></div>
+  </div>
+</div></section>
+
+<section class="sg" id="cards"><div class="wrap">
+  <h2>Haber kartları</h2>
+  <p class="lede">Kartlar Ada sayfalarını açar, yayıncıyı doğrudan açmaz. Her kartta kaynak, saat ve kaynak sayısı bulunur. Başlık Fraunces, meta Manrope.</p>
+  <div class="cols-d-m">
+   <div>
+    <span class="lbl">Masaüstü</span>
+    <div class="grid g3" style="margin-bottom:20px">
+      <a class="card hero span2" href="#cards" onclick="return false"><div class="bgimg" style="background-image:url({{p:harbor:900:700}})"></div><div class="body"><span class="kick">{{i:Newspaper}}Gündem</span><p class="ttl">Girne Limanı’nda yenileme çalışmaları yaz sezonuna yetişecek</p><div class="meta"><span class="srcb" style="color:#fff"><i style="background:rgba(255,255,255,.2);color:#fff">S</i>Sahil Postası</span><span class="dot"></span><span>14:32</span><span class="cnt">{{i:Layers:12}}3 kaynak</span></div></div></a>
+      <a class="card" href="#cards" onclick="return false"><div class="thumb" style="background-image:url({{p:stadium:640:400}})"></div><div class="body"><span class="kick k-spor">{{i:Trophy}}Spor</span><p class="ttl">Lefkoşa’daki hafta sonu maçı öncesi iki takım da kadrosunu açıkladı</p><div class="meta"><span class="srcb"><i>G</i>Güney Kıyı Haber</span><span class="dot"></span><span>13:10</span><span class="dot"></span><b>4 kaynak</b></div></div></a>
+      <a class="card" href="#cards" onclick="return false"><div class="thumb fb" style="background:linear-gradient(135deg,var(--ada-cat-siyaset-grad-a),var(--ada-cat-siyaset-grad-b))">{{i:Landmark:52}}</div><div class="body"><span class="kick k-siyaset">{{i:Landmark}}Siyaset</span><p class="ttl">Meclis genel kurulu yarın toplanıyor: gündemde yasa tasarıları var</p><div class="meta"><span class="srcb"><i>Ö</i>Örnek Gazete</span><span class="dot"></span><span>07:55</span></div></div></a>
+    </div>
+    <div class="grid g3">
+      <div><span class="lbl">Kompakt</span><a class="card compact" href="#cards" onclick="return false"><div class="body"><span class="kick k-ekonomi">{{i:TrendingUp}}Ekonomi</span><p class="ttl">Sera sebze fiyatlarında hafta başında düşüş görüldü</p><div class="meta"><span>Örnek Gazete</span><span class="dot"></span><span>09:20</span></div></div><div class="thumb" style="background-image:url({{p:market:320:320}})"></div></a></div>
+      <div><span class="lbl">SON DAKİKA</span><a class="card brk" href="#cards" onclick="return false"><div class="body"><span class="brk-chip"><i></i>SON DAKİKA</span><p class="ttl">Girne–Lefkoşa yolunda trafik kazası: ulaşım tek şeritten sağlanıyor</p><div class="meta"><span class="srcb"><i>S</i>Sahil Postası</span><span class="dot"></span><span>15:07</span></div></div></a></div>
+      <div><span class="lbl">Sponsorlu (yerel reklam)</span><a class="card spon" href="#cards" onclick="return false"><div class="body"><span class="spon-chip">{{i:Megaphone:14}}SPONSORLU · Zeytin Kafe</span><p class="ttl">Kış menüsü bu hafta Girne’de başladı</p><div class="meta"><span>Sabit yükseklik, etiketli, sayfa içi araya girmez</span></div></div></a></div>
+    </div>
+    <span class="lbl" style="margin-top:24px">Liste satırı</span>
+    <div class="spec" style="padding:4px 20px"><div class="lrow"><span class="rank">1</span><div style="flex:1"><span class="kick k-yasam">{{i:Coffee}}Yaşam</span><p class="ttl">Güzelyurt’ta narenciye hasadı başladı: üreticiler verimden memnun</p><div class="meta" style="margin-top:6px"><span>Zeytin Haber</span><span class="dot"></span><span>11:48</span></div></div><div class="thumb" style="background-image:url({{p:orchard:240:240}})"></div></div><div class="lrow" style="border:0"><span class="rank">2</span><div style="flex:1"><span class="kick k-teknoloji">{{i:Cpu}}Bilim ve Teknoloji</span><p class="ttl">Üniversite öğrencileri güneş enerjili otobüs durağı geliştirdi</p><div class="meta" style="margin-top:6px"><span>Mavi Defter</span><span class="dot"></span><span>10:05</span></div></div><div class="thumb" style="background-image:url({{p:campus:240:240}})"></div></div></div>
+   </div>
+   <div>
+    <span class="lbl">Mobil 390</span>
+    <div class="phone"><div class="screen">
+      <a class="card hero" style="min-height:300px" href="#cards" onclick="return false"><div class="bgimg" style="background-image:url({{p:festival:780:640}})"></div><div class="body"><span class="kick">{{i:Clapperboard}}Magazin ve Kültür-Sanat</span><p class="ttl">Gazimağusa Kültür Sanat Festivali’nin programı açıklandı</p><div class="meta"><span>Demo Haber</span><span class="dot"></span><span>08:45</span><span class="cnt">{{i:Layers:12}}2 kaynak</span></div></div></a>
+      <div style="height:12px"></div>
+      <a class="card" href="#cards" onclick="return false"><div class="thumb" style="background-image:url({{p:campus:640:400}})"></div><div class="body"><span class="kick k-teknoloji">{{i:Cpu}}Bilim ve Teknoloji</span><p class="ttl">Üniversite öğrencileri güneş enerjili otobüs durağı geliştirdi</p><div class="meta"><span class="srcb"><i>M</i>Mavi Defter</span><span class="dot"></span><span>10:05</span><span class="ai">{{i:Sparkles:12}}AI özeti</span></div></div></a>
+      <div style="height:12px"></div>
+      <div class="swipe-stack"><div class="card s3"></div><div class="card s2"></div><a class="card hero top" style="min-height:0" href="#cards" onclick="return false"><div class="bgimg" style="background-image:url({{p:orchard:780:900}})"></div><div class="body"><span class="kick">{{i:Coffee}}Yaşam</span><p class="ttl">Güzelyurt’ta narenciye hasadı başladı</p><div class="meta"><span>Zeytin Haber · 11:48</span></div><div style="height:50px"></div></div></a><div class="swipe-actions"><button class="ibtn" aria-label="Geç">{{i:X:20}}</button><button class="ibtn" aria-label="Kaydet">{{i:Bookmark:20}}</button><button class="ibtn p" aria-label="Özet">{{i:Sparkles:20}}</button></div></div>
+      <div style="height:22px"></div>
+    </div></div>
+   </div>
+  </div>
+</div></section>
+
+<section class="sg" id="ui"><div class="wrap">
+  <h2>Bileşenler</h2>
+  <div class="grid g2">
+   <div class="spec"><h4>Chip (seçim, takip, devre dışı)</h4><div class="chips"><button class="chip on">{{i:MapPin:15}}Lefkoşa</button><button class="chip">Girne</button><button class="chip">Gazimağusa</button><button class="chip follow on">{{i:Check:15}}Takipte</button><button class="chip follow">{{i:Plus:15}}Takip et</button><button class="chip" disabled>Devre dışı</button></div>
+     <h4 style="margin-top:24px">Kategori sekmeleri</h4><div class="cattabs"><a class="on" href="#ui">Gündem</a><a href="#ui">Siyaset</a><a href="#ui">Ekonomi</a><a href="#ui">Spor</a><a href="#ui">Teknoloji</a><a href="#ui">Yaşam</a></div>
+     <h4 style="margin-top:24px">Segmented</h4><div class="seg"><button aria-pressed="true">Tarafsız başlık</button><button aria-pressed="false">Orijinal başlık</button></div>
+     <h4 style="margin-top:24px">Kaynak rozeti</h4><div class="demo-row"><span class="srcb"><i>S</i>Sahil Postası</span><span class="srcb big"><i>Z</i>Zeytin Haber</span><span class="cnt">{{i:Layers:12}}4 kaynak</span><span class="ai">{{i:Sparkles:12}}AI özeti</span></div></div>
+   <div class="spec"><h4>Düğmeler</h4><div class="demo-row"><button class="btn">{{i:ExternalLink:18}}Siteye git</button><button class="btn sec">{{i:Bookmark:18}}Kaydet</button><button class="btn ghost">Orijinali oku</button><button class="btn sm">Küçük</button></div>
+     <h4 style="margin-top:24px">Bildirimler</h4><div style="display:grid;gap:10px"><div class="toast">{{i:Check:18}}Kaydedildi<button>Geri al</button></div><div class="banner off">{{i:WifiOff:18}}Çevrimdışısınız. Son yüklenen haberler gösteriliyor.</div><div class="banner err">{{i:TriangleAlert:18}}Haberler yüklenemedi.<a href="#ui" style="margin-left:auto;font-weight:800;color:inherit">Yeniden dene</a></div><div class="banner ok">{{i:BadgeCheck:18}}Bildirimler açıldı.</div></div></div>
+   <div class="spec"><h4>Özet sayfası (SummarySheet)</h4><div class="phone"><div class="screen" style="padding:0;min-height:420px;background:var(--ada-bg-sunken);display:flex;align-items:flex-end"><div class="sheet" style="width:100%"><div class="grab"></div><span class="ai">{{i:Sparkles:13}}AI özeti · 3 kaynağa göre</span><h5 style="margin-top:8px">Girne Limanı’nda yenileme planı</h5>
+     <ul class="bul"><li><div>Belediye, rıhtım ve yaya yolu çalışmalarının Mayıs’ta bitmesini hedefliyor.<br><a class="ev" href="#ui">{{i:ChevronDown:14}}Kanıt: Sahil Postası</a></div></li><li><div>Sezon öncesi trafik düzenlemesi planlanıyor.<br><a class="ev" href="#ui">{{i:ChevronDown:14}}Kanıt: Demo Haber</a></div></li><li><div>Çalışmalar gece saatlerinde yürütülecek.</div></li></ul>
+     <button class="btn block">{{i:ExternalLink:18}}Orijinali oku: sahilpostasi.example</button><div class="demo-row" style="justify-content:space-between;margin-top:12px"><span class="note">Özet doğru mu?</span><span style="display:flex;gap:8px"><button class="ibtn" style="width:40px;height:40px" aria-label="Evet">{{i:ThumbsUp:18}}</button><button class="ibtn" style="width:40px;height:40px" aria-label="Hayır">{{i:ThumbsDown:18}}</button></span></div></div></div></div></div>
+   <div class="spec"><h4>Kapsam karşılaştırması (CoverageComparison)</h4><div class="seg" style="margin-bottom:8px"><button aria-pressed="true">Tarafsız</button><button aria-pressed="false">Yayıncı başlıkları</button></div>
+     <div class="cov"><div class="cov-row"><span class="srcb"><i>S</i>Sahil Postası</span><div><div class="h">Girne Limanı yaz sezonuna hazırlanıyor</div><span class="first">{{i:Zap:11}}İlk haber</span></div><span class="t">14:02</span></div><div class="cov-row"><span class="srcb"><i>D</i>Demo Haber</span><div><div class="h">Liman çalışmaları Mayıs’ta tamamlanacak</div></div><span class="t">14:20</span></div><div class="cov-row" style="border:0"><span class="srcb"><i>Z</i>Zeytin Haber</span><div><div class="h">Rıhtımda trafik düzenlemesi geliyor</div></div><span class="t">14:41</span></div></div>
+     <p class="note" style="margin-top:12px">Yayıncıları puanlamayız; yalnızca başlıkları ve ilk haber saatini göstermek.</p>
+     <h4 style="margin-top:24px">Zaman çizelgesi (Timeline)</h4><ul class="tl"><li class="now"><time>15:07 · Güncellendi</time><span class="ttl" style="font-size:16px">Ekipler çalışmaya başladı</span></li><li><time>14:20</time><span class="ttl" style="font-size:16px">Belediye açıklama yaptı</span></li><li><time>14:02</time><span class="ttl" style="font-size:16px">İlk haber yayımlandı</span></li></ul><button class="btn ghost sm">{{i:ChevronDown:16}}Daha fazla göster</button></div>
+   <div class="spec"><h4>Ses oynatıcı (günün özeti)</h4><div class="audio"><div class="audio-mini"><button class="ibtn p" aria-label="Oynat">{{i:Play:20}}</button><div style="flex:1"><b style="font:700 14px var(--ada-font-sans)">Günün Özeti · Sabah</b><div class="prog" style="margin-top:8px"><i></i></div></div><span class="note" style="font-variant-numeric:tabular-nums">01:38 / 04:20</span></div><div class="kar">Girne Limanı’ndaki yenileme çalışmaları Mayıs’ta bitecek.</div><div class="kar dim">Lefkoşa’daki hafta sonu maçı için iki takım da hazır.</div><div class="audio-ctl"><div class="chips"><button class="chip on" style="min-height:32px">1×</button><button class="chip" style="min-height:32px">1.25×</button><button class="chip" style="min-height:32px">1.5×</button></div><span style="display:flex;gap:8px"><button class="ibtn" aria-label="Önceki">{{i:SkipBack:18}}</button><button class="ibtn p" aria-label="Duraklat">{{i:Pause:20}}</button><button class="ibtn" aria-label="Sonraki">{{i:SkipForward:18}}</button></span></div></div></div>
+   <div class="spec"><h4>Paylaş (ShareSheet)</h4><div class="sheet" style="border-radius:24px"><div class="grab"></div><h5>Paylaş</h5><span class="note">Kart biçimi otomatik seçilir</span><div class="share"><a href="#ui"><span class="ic-w">{{i:MessageCircle:22}}</span>WhatsApp</a><a href="#ui"><span class="ic-w">{{i:Camera:22}}</span>Instagram Hikâye</a><a href="#ui"><span class="ic-w">{{i:Users:22}}</span>Facebook</a></div><div class="demo-row"><button class="btn sec sm">{{i:Link:16}}Bağlantıyı kopyala</button><button class="btn sec sm">{{i:Image:16}}Kartı kaydet</button></div></div></div>
+   <div class="spec"><h4>Boş / hata / çevrimdışı</h4><div class="grid g2"><div class="empty"><svg class="art" viewBox="0 0 92 92"><circle cx="46" cy="46" r="44" fill="var(--ada-brand-soft)"/><path d="M20 58a26 24 0 0 1 52 0Z" fill="var(--ada-brand)"/><path d="M18 68q7-5 14 0t14 0 14 0 14 0" stroke="var(--ada-accent)" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="64" cy="26" r="6" fill="var(--ada-accent)"/></svg><h5>Bugünlük bu kadar</h5><p>Tüm yeni haberleri okudunuz.</p><button class="btn sec sm">Daha eskiler</button></div><div class="empty"><svg class="art" viewBox="0 0 92 92"><circle cx="46" cy="46" r="44" fill="var(--ada-warning-soft)"/><g transform="translate(23 23) scale(1.9)" fill="none" stroke="var(--ada-warning)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{{in:WifiOff}}</g></svg><h5>Bağlantı yok</h5><p>Kaydedilen haberlere göz atabilirsiniz.</p><button class="btn sm">{{i:RefreshCw:16}}Yeniden dene</button></div></div></div>
+   <div class="spec"><h4>Karşılama (Onboarding, 3 adım)</h4><div class="phone"><div class="screen ob"><div class="steps"><i class="on"></i><i class="on"></i><i></i></div><span class="lbl">2 / 3</span><h5>İlgi alanlarını seç</h5><p>Dilediğin zaman Ayarlar’dan değiştirebilirsin.</p><span class="lbl">Yer</span><div class="chips" style="margin-bottom:14px"><button class="chip on">Lefkoşa</button><button class="chip on">Girne</button><button class="chip">Gazimağusa</button><button class="chip">Güzelyurt</button><button class="chip">İskele</button><button class="chip">Lefke</button></div><span class="lbl">Konu</span><div class="chips" style="margin-bottom:20px"><button class="chip on">Spor</button><button class="chip">Ekonomi</button><button class="chip on">Eğitim</button><button class="chip">Turizm</button><button class="chip">Trafik</button><button class="chip">Elektrik</button></div><button class="btn block">Devam</button><p style="text-align:center;margin:12px 0 0"><a href="#ui" style="font-weight:700;font-size:14px">Şimdilik geç</a></p></div></div></div>
+   <div class="spec"><h4>Mobil gezinme ve üst çubuk</h4><div class="phone"><div class="screen"><div class="appbar">{{svg:lockup-horizontal.svg}}<span class="pillw">{{i:CloudSun:14}}Lefkoşa 19°</span></div><div class="fxstrip"><span class="fxi">USD ₺43,10 <small class="up">▲0,12</small></span><span class="fxi">EUR ₺50,05 <small class="down">▼0,08</small></span><span class="fxi">GBP ₺57,40 <small class="up">▲0,21</small></span><span class="fxi">Gram altın ₺5.980 <small class="up">▲0,65</small></span></div><div class="cattabs" style="margin-bottom:12px"><a class="on" href="#ui">Gündem</a><a href="#ui">Siyaset</a><a href="#ui">Ekonomi</a><a href="#ui">Spor</a></div><a class="card compact" href="#ui" onclick="return false"><div class="body"><span class="kick k-spor">{{i:Trophy}}Spor</span><p class="ttl">Lefkoşa’daki hafta sonu maçı öncesi iki takım da kadrosunu açıkladı</p></div><div class="thumb" style="background-image:url({{p:stadium:320:320}})"></div></a><div class="tabbar"><a class="on" href="#ui">{{i:House:22}}Ana sayfa</a><a href="#ui">{{i:Compass:22}}Keşfet</a><a href="#ui">{{i:Search:22}}Ara</a><a href="#ui">{{i:MapPinned:22}}Rehber</a><a href="#ui">{{i:UserRound:22}}Ben</a></div></div></div></div>
+   <div class="spec"><h4>Yönetim bileşenleri</h4><div class="adm"><aside><a class="on" href="#ui">{{i:LayoutDashboard:16}}Panel</a><a href="#ui">{{i:Newspaper:16}}Haberler</a><a href="#ui">{{i:Rss:16}}Kaynaklar</a><a href="#ui">{{i:Share2:16}}Sosyal</a><a href="#ui">{{i:Activity:16}}Sağlık</a></aside><main><div class="tb"><div class="field" style="flex:1;min-width:140px"><label>Ara</label><input class="inp" value="liman" aria-label="Ara"></div><button class="btn sm">{{i:Plus:16}}Yeni kaynak</button></div><table class="tbl"><thead><tr><th>Kaynak</th><th>Durum</th><th>Son çekim</th><th></th></tr></thead><tbody><tr><td>Sahil Postası</td><td><span class="badge b-ok">{{i:Check:12}}Sağlıklı</span></td><td>2 dk</td><td><span class="tgl on"></span></td></tr><tr><td>Zeytin Haber</td><td><span class="badge b-warn">{{i:TriangleAlert:12}}Yavaş</span></td><td>18 dk</td><td><span class="tgl on"></span></td></tr><tr><td>Demo Haber</td><td><span class="badge b-bad">{{i:X:12}}Hata</span></td><td>3 sa</td><td><span class="tgl"></span></td></tr></tbody></table></main></div></div>
+  </div>
+  <h3 class="sub">İskeletler</h3>
+  <div class="grid g3"><div class="card"><div class="ada-skeleton sk th"></div><div class="body"><div class="ada-skeleton sk l" style="width:30%"></div><div class="ada-skeleton sk l" style="height:18px;width:94%"></div><div class="ada-skeleton sk l" style="height:18px;width:62%"></div></div></div><div class="spec"><div class="lrow"><div class="ada-skeleton thumb" style="border-radius:12px"></div><div style="flex:1"><div class="ada-skeleton sk l" style="width:28%"></div><div class="ada-skeleton sk l" style="height:16px"></div><div class="ada-skeleton sk l" style="height:16px;width:70%"></div></div></div><div class="lrow" style="border:0"><div class="ada-skeleton thumb" style="border-radius:12px"></div><div style="flex:1"><div class="ada-skeleton sk l" style="width:28%"></div><div class="ada-skeleton sk l" style="height:16px"></div><div class="ada-skeleton sk l" style="height:16px;width:70%"></div></div></div></div><div class="wg"><div class="ada-skeleton sk l" style="width:40%"></div><div class="ada-skeleton sk l" style="height:44px;width:50%;margin:14px 0"></div><div class="ada-skeleton sk l" style="height:44px"></div></div></div>
+</div></section>
+
+<section class="sg" id="article"><div class="wrap">
+  <h2>Haber sayfası (SEO açılış sayfası)</h2>
+  <p class="lede">Her haber kendi sayfasında açılır: tek H1, kaynak künyesi, görsel, “Haberin Özeti”, kısa metin, ana noktalar, iki dış bağlantı düğmesi, ilgili haberler. Sunucuda işlenir, reklam alanı sabit yüksekliktedir.</p>
+  <div class="art-page">
+    <div class="art-nav">{{svg:lockup-horizontal.svg}}<nav><span>Gündem</span><span>Spor</span><span>Ekonomi</span><span>Rehber</span></nav><span class="pillw">{{i:CloudSun:14}}Lefkoşa 19°</span></div>
+    <div class="art-grid">
+     <article class="art"><div class="crumb"><a href="#article">Ana sayfa</a>{{i:ChevronRight:14}}<a href="#article">Gündem</a>{{i:ChevronRight:14}}<span>Girne</span></div>
+      <span class="kick k-gundem">{{i:Newspaper}}Gündem</span>
+      <h1>Girne Limanı’nda yenileme çalışmaları yaz sezonuna yetişecek</h1>
+      <div class="byline"><span class="srcb big"><i>S</i>Sahil Postası</span><span class="meta"><span>26 Kasım 2026, 14:32</span><span class="dot"></span><span class="cnt">{{i:Layers:12}}3 kaynak</span></span></div>
+      <div class="hero-img" style="background-image:url({{p:harbor:1200:675}})"><span class="credit">Görsel: Sahil Postası</span></div>
+      <div class="lead"><h2>{{i:Sparkles:14}}Haberin Özeti · AI özeti</h2><p>Belediye, rıhtım ve yaya yolu çalışmalarının Mayıs ayında bitmesini hedefliyor. Sezon öncesi trafik düzenlemesi de planlanıyor.</p></div>
+      <div class="art-body"><p>Sahil Postası’nın aktardığına göre çalışmalar iki aşamada yürütülecek. İlk aşamada rıhtım zemini yenilenecek, ikinci aşamada yaya yolu ve aydınlatma tamamlanacak.</p><p>Demo Haber ise sezon öncesi trafik düzenlemesinin liman çevresindeki park alanlarını da kapsayacağını yazdı.</p></div>
+      <ul class="keys"><li>{{i:CircleCheck:18}}<span>Çalışmaların Mayıs ayında bitmesi hedefleniyor.</span></li><li>{{i:CircleCheck:18}}<span>Rıhtım ve yaya yolu iki aşamada yenilenecek.</span></li><li>{{i:CircleCheck:18}}<span>Trafik düzenlemesi sezondan önce yapılacak.</span></li></ul>
+      <a class="story-link" href="#article">{{i:Layers:20}}<span><b>Bu haber şu gelişmenin parçası:</b> Girne Limanı yenileme planı · 3 kaynak</span>{{i:ChevronRight:18}}</a>
+      <div class="cta"><div class="row"><div><b style="font:700 15px var(--ada-font-sans)">Haberin devamı Sahil Postası’nda</b><div class="note">Ada özet sunar; haber metni yayıncıya aittir.</div></div><button class="btn">{{i:ExternalLink:18}}Siteye git</button></div><a href="#article" style="font:700 14px var(--ada-font-sans)">Devamını oku: sahilpostasi.example {{i:ArrowUpRight:14}}</a></div>
+      <div class="demo-row"><button class="btn sec sm">{{i:Bookmark:16}}Kaydet</button><button class="btn sec sm">{{i:Headphones:16}}Dinle</button><button class="btn sec sm">{{i:Share2:16}}Paylaş</button><button class="btn ghost sm">{{i:Flag:16}}Hatalı mı?</button></div>
+      <p class="legal">Özet yapay zekâ ile hazırlanır ve hatalı olabilir. Başlık, görsel ve haber yayıncıya aittir; kaldırma talepleri için Künye sayfasına bakın.</p>
+      <h3 class="sub" style="margin-top:36px">İlgili haberler</h3>
+      <div class="rel"><a class="card" href="#article" onclick="return false"><div class="thumb" style="background-image:url({{p:market:480:300}})"></div><div class="body"><span class="kick k-ekonomi">{{i:TrendingUp}}Ekonomi</span><p class="ttl" style="font-size:16px;line-height:21px">Sera sebze fiyatlarında düşüş</p></div></a><a class="card" href="#article" onclick="return false"><div class="thumb" style="background-image:url({{p:orchard:480:300}})"></div><div class="body"><span class="kick k-yasam">{{i:Coffee}}Yaşam</span><p class="ttl" style="font-size:16px;line-height:21px">Narenciye hasadı başladı</p></div></a><a class="card" href="#article" onclick="return false"><div class="thumb" style="background-image:url({{p:festival:480:300}})"></div><div class="body"><span class="kick k-magazin">{{i:Clapperboard}}Magazin</span><p class="ttl" style="font-size:16px;line-height:21px">Festival programı açıklandı</p></div></a></div>
+     </article>
+     <aside class="side"><div class="shim">{{i:Megaphone:16}}Sponsorlu alan<span style="font-weight:600;letter-spacing:0">300×250 sabit</span></div><div class="wg"><div class="wg-h"><b>{{i:BadgeTurkishLira:16}}Döviz</b><a href="#widgets" style="font:700 12px var(--ada-font-sans)">Rehber</a></div><div class="fxr"><span class="k">USD</span><span>₺43,10 <span class="chg up">{{i:ArrowUpRight:13}}%0,12</span></span></div><div class="fxr"><span class="k">EUR</span><span>₺50,05 <span class="chg down">{{i:ArrowDownRight:13}}%0,08</span></span></div><div class="wg-f"><span>Son kontrol 14:30</span><span>Örnek veri</span></div></div><div class="wg"><div class="wg-h"><b>{{i:Cross:16}}Nöbetçi eczane</b></div><div class="ph"><div><b>Çınar Eczanesi</b><span>Lefkoşa</span></div><button class="ibtn" style="width:40px;height:40px" aria-label="Ara">{{i:Phone:18}}</button></div></div></aside>
+    </div>
+   </div>
+   <div style="margin-top:36px">
+    <span class="lbl" style="text-align:center">Mobil 390</span>
+    <div class="phone"><div class="screen art" style="padding:0">
+      <div style="padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ada-border);background:var(--ada-surface)"><button class="ibtn" style="width:40px;height:40px;box-shadow:none" aria-label="Geri">{{i:ChevronLeft:20}}</button><span style="display:flex;gap:6px"><button class="ibtn" style="width:40px;height:40px;box-shadow:none" aria-label="Kaydet">{{i:Bookmark:18}}</button><button class="ibtn" style="width:40px;height:40px;box-shadow:none" aria-label="Paylaş">{{i:Share2:18}}</button></span></div>
+      <div class="hero-img" style="border-radius:0;aspect-ratio:4/3;background-image:url({{p:harbor:780:585}})"><span class="credit">Görsel: Sahil Postası</span></div>
+      <div style="padding:16px"><span class="kick k-gundem">{{i:Newspaper}}Gündem</span><h1 style="font:700 var(--ada-type-h1-size)/var(--ada-type-h1-line) var(--ada-font-display);letter-spacing:-.01em;margin:10px 0 12px;text-wrap:balance">Girne Limanı’nda yenileme çalışmaları yaz sezonuna yetişecek</h1>
+      <div class="meta" style="margin-bottom:14px"><span class="srcb"><i>S</i>Sahil Postası</span><span class="dot"></span><span>14:32</span><span class="cnt">{{i:Layers:12}}3</span></div>
+      <div class="lead" style="margin:0 0 16px;padding:16px"><h2>{{i:Sparkles:13}}Haberin Özeti</h2><p style="font-size:16px;line-height:25px">Belediye, rıhtım ve yaya yolu çalışmalarının Mayıs’ta bitmesini hedefliyor.</p></div>
+      <div class="art-body"><p style="font-size:16px;line-height:26px">Sahil Postası’nın aktardığına göre çalışmalar iki aşamada yürütülecek.</p></div>
+      <ul class="keys"><li>{{i:CircleCheck:18}}<span>Mayıs ayında bitmesi hedefleniyor.</span></li></ul>
+      <div class="cta" style="margin:16px 0"><button class="btn block">{{i:ExternalLink:18}}Siteye git</button><a href="#article" style="font:700 14px var(--ada-font-sans);text-align:center">Devamını oku: sahilpostasi.example</a></div></div>
+    </div></div>
+   </div>
+</div></section>
+
+<section class="sg" id="widgets"><div class="wrap">
+  <h2>Rehber widget’ları</h2>
+  <p class="lede">Her kartta kaynak ve “son kontrol” saati vardır. Veri eskiyse kart soluklaşır ve uyarı gösterir. Düşüş kırmızı değil, terakota tonundadır (kırmızı yalnızca son dakikaya ayrılmıştır).</p>
+  <div class="grid g3">
+   <div class="wg"><div class="wg-h"><b>{{i:CloudSun:16}}Hava durumu</b><span class="pillw">Lefkoşa {{i:ChevronDown:13}}</span></div><div class="wx-now"><span class="big">19°</span><div><b style="font:700 16px var(--ada-font-sans)">Az bulutlu</b><div class="note">Hissedilen 18° · Rüzgâr 14 km/s</div></div></div><div class="wx-days"><div>Cum{{i:Sun:20}}21°</div><div>Cts{{i:CloudSun:20}}20°</div><div>Paz{{i:CloudRain:20}}17°</div><div>Pzt{{i:Sun:20}}19°</div></div><div class="wg-f"><span>Son kontrol 07:30</span><span>Örnek veri</span></div></div>
+   <div class="wg"><div class="wg-h"><b>{{i:BadgeTurkishLira:16}}Döviz ve altın</b></div><div class="fxr"><span class="k">USD</span><span>₺43,10 <span class="chg up">{{i:ArrowUpRight:13}}%0,12</span></span></div><div class="fxr"><span class="k">EUR</span><span>₺50,05 <span class="chg down">{{i:ArrowDownRight:13}}%0,08</span></span></div><div class="fxr"><span class="k">GBP</span><span>₺57,40 <span class="chg up">{{i:ArrowUpRight:13}}%0,21</span></span></div><div class="fxr"><span class="k">{{i:Coins:16}}Gram altın</span><span>₺5.980 <span class="chg up">{{i:ArrowUpRight:13}}%0,65</span></span></div><div class="wg-f"><span>Son kontrol 14:30</span><span>Örnek veri</span></div></div>
+   <div class="wg"><div class="wg-h"><b>{{i:Moon:16}}Namaz vakitleri</b><span class="pillw">Girne</span></div><div class="pr"><div><small>İmsak</small>05:41</div><div><small>Güneş</small>07:06</div><div><small>Öğle</small>12:07</div><div class="nx"><small>İkindi</small>14:52</div><div><small>Akşam</small>17:07</div><div><small>Yatsı</small>18:27</div></div><p style="margin:14px 0 0;font:700 14px var(--ada-font-sans)">İkindiye 1 sa 12 dk kaldı</p><div class="wg-f"><span>Diyanet takvimi</span><span>Örnek veri</span></div></div>
+   <div class="wg"><div class="wg-h"><b>{{i:Cross:16}}Nöbetçi eczaneler</b><span class="pillw">Gazimağusa {{i:ChevronDown:13}}</span></div><div class="ph"><div><b>Zeytin Eczanesi</b><span>Salamis Cd. · 0392 000 00 03</span></div><span style="display:flex;gap:6px"><button class="ibtn" style="width:40px;height:40px" aria-label="Ara">{{i:Phone:18}}</button><button class="ibtn" style="width:40px;height:40px" aria-label="Yol tarifi">{{i:Navigation:18}}</button></span></div><div class="ph"><div><b>Sahil Eczanesi</b><span>Kordon Sk. · 0392 000 00 04</span></div><span style="display:flex;gap:6px"><button class="ibtn" style="width:40px;height:40px" aria-label="Ara">{{i:Phone:18}}</button><button class="ibtn" style="width:40px;height:40px" aria-label="Yol tarifi">{{i:Navigation:18}}</button></span></div><div class="wg-f"><span>Son kontrol 07:30</span><span>Örnek veri</span></div></div>
+   <div class="wg"><div class="wg-h"><b>{{i:CalendarDays:16}}Resmî tatil</b></div><div class="hol"><div class="date">Ara<b>20</b></div><div><b style="font:700 16px var(--ada-font-sans)">Hafta sonu tatili örneği</b><div class="note">24 gün sonra · Cumartesi</div></div></div><div class="wg-f"><span>Resmî takvim</span><span>Örnek veri</span></div></div>
+   <div class="wg" style="opacity:.62"><div class="wg-h"><b>{{i:BadgeTurkishLira:16}}Döviz ve altın</b><span class="badge b-warn">{{i:Clock:12}}Eski veri</span></div><div class="fxr"><span class="k">USD</span><span>₺42,98</span></div><div class="wg-f"><span>Son kontrol dün 18:30</span><span>Yenilenemedi</span></div></div>
+  </div>
+</div></section>
+
+<section class="sg" id="social"><div class="wrap">
+  <h2>Sosyal kartlar</h2>
+  <p class="lede">Instagram Hikâye 1080×1920, dikey 1080×1350, kare 1080×1080, OG 1200×630. Hepsi satori + resvg ile sunucuda üretilir (docs/design/social-cards.md).</p>
+  <div class="cards-gal">
+   <figure><img src="samples/card-story-standard-dark.png" alt="Hikâye, koyu" loading="lazy"><figcaption>Hikâye · koyu</figcaption></figure>
+   <figure><img src="samples/card-story-standard-light.png" alt="Hikâye, açık" loading="lazy"><figcaption>Hikâye · açık</figcaption></figure>
+   <figure><img src="samples/card-story-breaking-dark.png" alt="Son dakika" loading="lazy"><figcaption>Son dakika</figcaption></figure>
+   <figure><img src="samples/card-story-services-dark.png" alt="Hizmetler" loading="lazy"><figcaption>Hizmetler kartı</figcaption></figure>
+   <figure><img src="samples/card-portrait-standard-light.png" alt="Dikey" loading="lazy"><figcaption>Dikey · açık</figcaption></figure>
+   <figure><img src="samples/digest-dark-0-cover.png" alt="Özet kapağı" loading="lazy"><figcaption>Günün özeti kapağı</figcaption></figure>
+   <figure><img src="samples/card-portrait-category-spor-light.png" alt="Kategori" loading="lazy"><figcaption>Kategori renkli</figcaption></figure>
+   <figure><img src="samples/card-og-standard-dark.png" alt="OG" loading="lazy"><figcaption>OG 1200×630</figcaption></figure>
+  </div>
+</div></section>
+<footer class="sgf"><div class="wrap">Üretildi: docs/design/styleguide-build/build.mjs · Kaynak jetonlar: packages/design-tokens/src/tokens.ts · Örnek veriler kurgusaldır.</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function setTheme(t){root.dataset.theme=t;document.querySelectorAll('.theme-toggle button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.t===t))});}
+  var cur=root.dataset.theme|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); setTheme(cur);
+  document.querySelectorAll('.theme-toggle button').forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.t)})});
+  window.replay=function(id){var e=document.getElementById(id);e.classList.remove('play');void e.offsetWidth;e.classList.add('play');};
+  var td=document.getElementById('tabsDemo');if(td){var btns=td.querySelectorAll('button'),ind=td.querySelector('.ind');
+   function place(b){ind.style.width=b.offsetWidth+'px';ind.style.transform='translateX('+(b.offsetLeft-4)+'px)';btns.forEach(function(x){x.setAttribute('aria-selected',String(x===b))});}
+   btns.forEach(function(b){b.addEventListener('click',function(){place(b)})});requestAnimationFrame(function(){place(btns[0])});}
+  document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})})});
+  document.querySelectorAll('.chips .chip:not([disabled])').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('on')})});
+  // expose document height for screenshot tooling
+  window.addEventListener('load',function(){root.dataset.h=String(document.documentElement.scrollHeight);root.dataset.w=String(document.documentElement.scrollWidth);try{parent.postMessage({sgH:document.documentElement.scrollHeight,sgW:document.documentElement.scrollWidth,iw:innerWidth},'*')}catch(e){}});
+})();
+</script>
+</body>
+</html>

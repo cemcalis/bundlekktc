@@ -1,0 +1,2 @@
+c3f17fd5be4ff7b1b316893d65e6b0316284c53d0bcd4e7a570d2e54cc1b2768  ada-kktc-preview-0.1.0-1-debugsigned.apk
+9fbb670e7ce5fe249956bed1f8858f94553fb24ffe1bc6fb32e74eac9ee845c6  ada-kktc-preview-0.1.0-1-debugsigned.aab

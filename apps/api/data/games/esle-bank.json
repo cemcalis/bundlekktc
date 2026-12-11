@@ -1,0 +1,461 @@
+[
+ {
+  "id": "capital",
+  "tr": "Ülke ve başkenti",
+  "en": "Country and capital",
+  "pairs": [
+   [
+    "Türkiye",
+    "Ankara"
+   ],
+   [
+    "Fransa",
+    "Paris"
+   ],
+   [
+    "İtalya",
+    "Roma"
+   ],
+   [
+    "Japonya",
+    "Tokyo"
+   ],
+   [
+    "Mısır",
+    "Kahire"
+   ],
+   [
+    "Yunanistan",
+    "Atina"
+   ],
+   [
+    "Almanya",
+    "Berlin"
+   ],
+   [
+    "İspanya",
+    "Madrid"
+   ],
+   [
+    "Kanada",
+    "Ottawa"
+   ],
+   [
+    "Azerbaycan",
+    "Bakü"
+   ]
+  ]
+ },
+ {
+  "id": "antonym",
+  "tr": "Zıt anlamlılar",
+  "en": "Opposites",
+  "pairs": [
+   [
+    "sıcak",
+    "soğuk"
+   ],
+   [
+    "uzun",
+    "kısa"
+   ],
+   [
+    "hızlı",
+    "yavaş"
+   ],
+   [
+    "açık",
+    "kapalı"
+   ],
+   [
+    "tok",
+    "aç"
+   ],
+   [
+    "ağır",
+    "hafif"
+   ],
+   [
+    "ince",
+    "kalın"
+   ],
+   [
+    "eski",
+    "yeni"
+   ],
+   [
+    "gündüz",
+    "gece"
+   ],
+   [
+    "doğru",
+    "yanlış"
+   ]
+  ]
+ },
+ {
+  "id": "baby",
+  "tr": "Hayvan ve yavrusu",
+  "en": "Animal and its young",
+  "pairs": [
+   [
+    "inek",
+    "buzağı"
+   ],
+   [
+    "koyun",
+    "kuzu"
+   ],
+   [
+    "at",
+    "tay"
+   ],
+   [
+    "tavuk",
+    "civciv"
+   ],
+   [
+    "keçi",
+    "oğlak"
+   ],
+   [
+    "köpek",
+    "enik"
+   ],
+   [
+    "kurbağa",
+    "iribaş"
+   ]
+  ]
+ },
+ {
+  "id": "landmark",
+  "tr": "Bölge ve simgesi",
+  "en": "Place and landmark",
+  "pairs": [
+   [
+    "Lefkoşa",
+    "Selimiye Camii"
+   ],
+   [
+    "Gazimağusa",
+    "Salamis"
+   ],
+   [
+    "Güzelyurt",
+    "Aziz Mamas"
+   ],
+   [
+    "İskele",
+    "Apostolos Andreas"
+   ],
+   [
+    "Girne",
+    "Bellapais"
+   ]
+  ]
+ },
+ {
+  "id": "food",
+  "tr": "Yiyecek ve ana maddesi",
+  "en": "Food and main ingredient",
+  "pairs": [
+   [
+    "tahin",
+    "susam"
+   ],
+   [
+    "zeytinyağı",
+    "zeytin"
+   ],
+   [
+    "yoğurt",
+    "süt"
+   ],
+   [
+    "pekmez",
+    "üzüm"
+   ],
+   [
+    "salça",
+    "domates"
+   ],
+   [
+    "ekmek",
+    "un"
+   ]
+  ]
+ },
+ {
+  "id": "tool",
+  "tr": "Meslek ve aracı",
+  "en": "Job and tool",
+  "pairs": [
+   [
+    "doktor",
+    "steteskop"
+   ],
+   [
+    "ressam",
+    "fırça"
+   ],
+   [
+    "terzi",
+    "iğne"
+   ],
+   [
+    "marangoz",
+    "testere"
+   ],
+   [
+    "balıkçı",
+    "olta"
+   ],
+   [
+    "berber",
+    "makas"
+   ],
+   [
+    "itfaiyeci",
+    "hortum"
+   ],
+   [
+    "öğretmen",
+    "tebeşir"
+   ]
+  ]
+ },
+ {
+  "id": "author",
+  "tr": "Yazar ve eseri",
+  "en": "Author and work",
+  "pairs": [
+   [
+    "Yaşar Kemal",
+    "İnce Memed"
+   ],
+   [
+    "Orhan Pamuk",
+    "Kar"
+   ],
+   [
+    "Sabahattin Ali",
+    "Kürk Mantolu Madonna"
+   ],
+   [
+    "Reşat Nuri",
+    "Çalıkuşu"
+   ],
+   [
+    "Aziz Nesin",
+    "Zübük"
+   ],
+   [
+    "Tanpınar",
+    "Huzur"
+   ]
+  ]
+ },
+ {
+  "id": "river",
+  "tr": "Nehir ve şehri",
+  "en": "River and its city",
+  "pairs": [
+   [
+    "Seine",
+    "Paris"
+   ],
+   [
+    "Thames",
+    "Londra"
+   ],
+   [
+    "Tiber",
+    "Roma"
+   ],
+   [
+    "Nil",
+    "Kahire"
+   ],
+   [
+    "Spree",
+    "Berlin"
+   ],
+   [
+    "Tuna",
+    "Budapeşte"
+   ]
+  ]
+ },
+ {
+  "id": "sport",
+  "tr": "Spor ve gereci",
+  "en": "Sport and equipment",
+  "pairs": [
+   [
+    "tenis",
+    "raket"
+   ],
+   [
+    "basketbol",
+    "pota"
+   ],
+   [
+    "boks",
+    "eldiven"
+   ],
+   [
+    "golf",
+    "sopa"
+   ],
+   [
+    "okçuluk",
+    "yay"
+   ],
+   [
+    "eskrim",
+    "kılıç"
+   ],
+   [
+    "voleybol",
+    "file"
+   ]
+  ]
+ },
+ {
+  "id": "sky",
+  "tr": "Gökcismi ve niteliği",
+  "en": "Heavenly body and trait",
+  "pairs": [
+   [
+    "Mars",
+    "Kızıl gezegen"
+   ],
+   [
+    "Satürn",
+    "Halkalar"
+   ],
+   [
+    "Jüpiter",
+    "En büyük gezegen"
+   ],
+   [
+    "Venüs",
+    "En sıcak gezegen"
+   ],
+   [
+    "Ay",
+    "Doğal uydu"
+   ]
+  ]
+ },
+ {
+  "id": "english",
+  "tr": "Türkçe ve İngilizcesi",
+  "en": "Turkish and English",
+  "pairs": [
+   [
+    "elma",
+    "apple"
+   ],
+   [
+    "kitap",
+    "book"
+   ],
+   [
+    "su",
+    "water"
+   ],
+   [
+    "ev",
+    "house"
+   ],
+   [
+    "araba",
+    "car"
+   ],
+   [
+    "güneş",
+    "sun"
+   ],
+   [
+    "deniz",
+    "sea"
+   ],
+   [
+    "ekmek",
+    "bread"
+   ]
+  ]
+ },
+ {
+  "id": "square",
+  "tr": "Sayı ve karesi",
+  "en": "Number and its square",
+  "pairs": [
+   [
+    "3",
+    "9"
+   ],
+   [
+    "4",
+    "16"
+   ],
+   [
+    "5",
+    "25"
+   ],
+   [
+    "6",
+    "36"
+   ],
+   [
+    "7",
+    "49"
+   ],
+   [
+    "8",
+    "64"
+   ],
+   [
+    "9",
+    "81"
+   ],
+   [
+    "11",
+    "121"
+   ]
+  ]
+ },
+ {
+  "id": "habitat",
+  "tr": "Hayvan ve yaşam alanı",
+  "en": "Animal and habitat",
+  "pairs": [
+   [
+    "arı",
+    "kovan"
+   ],
+   [
+    "kuş",
+    "yuva"
+   ],
+   [
+    "deve",
+    "çöl"
+   ],
+   [
+    "penguen",
+    "Antarktika"
+   ],
+   [
+    "tilki",
+    "in"
+   ],
+   [
+    "aslan",
+    "savan"
+   ]
+  ]
+ }
+]

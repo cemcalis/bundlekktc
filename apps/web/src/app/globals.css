@@ -1,0 +1,325 @@
+@import "tailwindcss";
+@import "../styles/build/tokens.css";
+@import "../styles/glass.css";
+@import "../styles/readable.css";
+@import "../styles/polish.css";
+
+/* G08: no 12 px UI text (rem, follows the reader's text-size setting) */
+@theme {
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.125rem;
+}
+
+/* Font stacks: latin + latin-ext faces merged (see src/lib/fonts.ts); tokens.css reads these. */
+:root {
+  --font-fraunces: var(--ff-fraunces-latin), var(--ff-fraunces-ext);
+  --font-manrope: var(--ff-manrope-latin), var(--ff-manrope-ext);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 104px; /* pinned category bar (46) + breathing room */
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--ada-bg);
+    color: var(--ada-text-1);
+    font-family: var(--ada-font-sans);
+    font-size: var(--ada-type-body-size);
+    line-height: var(--ada-type-body-line);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-wrap: anywhere;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--ada-brand-soft);
+    color: var(--ada-brand-soft-text);
+  }
+  img,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+  button {
+    cursor: pointer;
+  }
+  [dir="rtl"] {
+    --ada-dir: -1;
+  }
+  /* untranslated (English/Turkish) copy inside an RTL page: order punctuation by the text's own direction */
+  [dir="rtl"] :is(h1, h2, h3, h4, p, li, figcaption, summary, label) {
+    unicode-bidi: plaintext;
+  }
+  /* long placeholders end in an ellipsis instead of being cut mid-letter */
+  input::placeholder,
+  textarea::placeholder {
+    text-overflow: ellipsis;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- Layout helpers ---------- */
+@utility ada-container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: var(--ada-content-max);
+  padding-inline: var(--ada-gutter);
+}
+@utility ada-reading {
+  margin-inline: auto;
+  width: 100%;
+  max-width: var(--ada-article-max);
+}
+/* G09: visible control stays small, the touch target grows to 44 x 44 (centered, RTL-safe). */
+@utility ada-hit {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    inline-size: max(100%, 44px);
+    block-size: max(100%, 44px);
+  }
+}
+@utility ada-no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+/* Press: instant squash on contact, spring release (snappy, no overshoot). Reduced motion: opacity only. */
+@utility ada-press {
+  transition:
+    transform var(--ada-spring-snappy-dur) var(--ada-spring-snappy),
+    box-shadow var(--ada-dur-fast) var(--ada-ease-standard),
+    opacity var(--ada-dur-fast) var(--ada-ease-standard);
+  &:active {
+    transform: scale(0.97);
+    transition-duration: var(--ada-dur-instant);
+    transition-timing-function: var(--ada-ease-standard);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    &:active {
+      transform: none;
+      opacity: 0.85;
+    }
+  }
+}
+/* Hover lift with a springy settle. */
+@utility ada-lift {
+  transition:
+    transform var(--ada-spring-soft-dur) var(--ada-spring-soft),
+    box-shadow var(--ada-dur-base) var(--ada-ease-standard),
+    border-color var(--ada-dur-fast) var(--ada-ease-standard);
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--ada-shadow-e3);
+    }
+  }
+}
+
+.ada-skip-link {
+  position: fixed;
+  inset-inline-start: 12px;
+  top: 12px;
+  z-index: var(--ada-z-toast);
+  transform: translateY(-200%);
+  background: var(--ada-text-1);
+  color: var(--ada-bg);
+  padding: 10px 16px;
+  border-radius: var(--ada-radius-pill);
+  font-weight: 700;
+  font-size: 14px;
+}
+.ada-skip-link:focus {
+  transform: none;
+}
+
+/* Logo variants follow the effective theme (explicit attribute or OS preference). */
+.ada-logo-dark {
+  display: none;
+}
+[data-theme="dark"] .ada-logo-light {
+  display: none;
+}
+[data-theme="dark"] .ada-logo-dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ada-logo-light {
+    display: none;
+  }
+  :root:not([data-theme="light"]) .ada-logo-dark {
+    display: block;
+  }
+}
+
+/* Overlay + sheet animation hooks (Radix data-state). Durations collapse under reduced motion via tokens. */
+@keyframes ada-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes ada-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes ada-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes ada-slide-in-end {
+  from {
+    transform: translateX(calc(24px * var(--ada-dir, 1)));
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes ada-ping {
+  75%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+.ada-overlay[data-state="open"] {
+  animation: ada-fade-in var(--ada-dur-base) var(--ada-ease-standard) both;
+}
+.ada-overlay[data-state="closed"] {
+  animation: ada-fade-out var(--ada-dur-fast) var(--ada-ease-accelerate) both;
+}
+.ada-sheet-bottom[data-state="open"] {
+  animation: ada-sheet-up var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+}
+.ada-sheet-bottom[data-state="closed"] {
+  animation: ada-fade-out var(--ada-dur-fast) var(--ada-ease-accelerate) both;
+}
+.ada-sheet-side[data-state="open"] {
+  animation: ada-slide-in-end var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+}
+.ada-sheet-side[data-state="closed"] {
+  animation: ada-fade-out var(--ada-dur-fast) var(--ada-ease-accelerate) both;
+}
+.ada-pop[data-state="open"] {
+  animation: ada-pop-in var(--ada-dur-base) var(--ada-ease-emphasized) both;
+}
+.ada-pop[data-state="closed"] {
+  animation: ada-fade-out var(--ada-dur-instant) linear both;
+}
+.ada-ping {
+  animation: ada-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ada-ping {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Responsive sheet: bottom sheet on phones, end drawer from 768px (DESIGN §9 SummarySheet). */
+@media (min-width: 768px) {
+  .ada-sheet-bottom.md\:ada-sheet-side-md[data-state="open"] {
+    animation: ada-slide-in-end var(--ada-dur-slow) var(--ada-ease-emphasized) both;
+  }
+}
+
+/* WORKAROUND (see docs/REQUESTS.md web-foundation -> design): tokens.css emits the mobile type variables
+   on ONE line separated by ";,", so the browser drops them. Same values as @ada/tokens type[*].mobile. */
+@media (max-width: 767.98px) {
+  :root {
+    --ada-type-display-size: 36px;
+    --ada-type-display-line: 40px;
+    --ada-type-h1-size: 28px;
+    --ada-type-h1-line: 34px;
+    --ada-type-h2-size: 22px;
+    --ada-type-h2-line: 28px;
+    --ada-type-h3-size: 19px;
+    --ada-type-h3-line: 25px;
+    --ada-type-card-hero-size: 24px;
+    --ada-type-card-hero-line: 29px;
+    --ada-type-card-title-size: 17px;
+    --ada-type-card-title-line: 22px;
+    --ada-type-card-compact-size: 15px;
+    --ada-type-card-compact-line: 20px;
+    --ada-type-lead-size: 17px;
+    --ada-type-lead-line: 26px;
+    --ada-type-body-lg-size: 17px;
+    --ada-type-body-lg-line: 27px;
+    --ada-type-body-size: 15px;
+    --ada-type-body-line: 23px;
+    --ada-type-body-sm-size: 13px;
+    --ada-type-body-sm-line: 19px;
+    --ada-type-label-size: 14px;
+    --ada-type-label-line: 18px;
+    --ada-type-label-sm-size: 12px;
+    --ada-type-label-sm-line: 16px;
+    --ada-type-caption-size: 12px;
+    --ada-type-caption-line: 16px;
+    --ada-type-overline-size: 11px;
+    --ada-type-overline-line: 14px;
+    --ada-type-number-size: 15px;
+    --ada-type-number-line: 20px;
+    --ada-type-number-lg-size: 24px;
+    --ada-type-number-lg-line: 28px;
+  }
+}
+
+/* Long-form text (legal pages, bot page): rendered HTML from markdown. */
+@layer components {
+  .ada-prose h2 {
+    font-family: var(--ada-font-display);
+    font-weight: 700;
+    font-size: var(--ada-type-h3-size);
+    line-height: var(--ada-type-h3-line);
+    margin: 2rem 0 0.75rem;
+  }
+  .ada-prose h3 {
+    font-weight: 700;
+    font-size: var(--ada-type-body-lg-size);
+    line-height: var(--ada-type-body-lg-line);
+    margin: 1.5rem 0 0.5rem;
+  }
+  .ada-prose p,
+  .ada-prose li {
+    font-size: var(--ada-type-body-size);
+    line-height: 1.65;
+  }
+  .ada-prose p {
+    margin: 0.75rem 0;
+  }
+}

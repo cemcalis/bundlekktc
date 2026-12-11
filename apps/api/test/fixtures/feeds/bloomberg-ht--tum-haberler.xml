@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title><![CDATA[Bloomberg HT - Tüm Haberler]]></title>
+    <link>https://www.bloomberght.com/haberler</link>
+    <description><![CDATA[Bloomberg HT son dakika ekonomi, piyasa ve finans haberleri.]]></description>
+    <language>tr</language>
+    <copyright>Copyright 2026 Bloomberg HT</copyright>
+    <category><![CDATA[Tüm Haberler]]></category>
+    <generator>Bloomberg HT</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <lastBuildDate>Sat, 28 Nov 2026 12:54:29 GMT</lastBuildDate>
+    <pubDate>Sat, 28 Nov 2026 12:54:29 GMT</pubDate>
+    <ttl>5</ttl>
+    <atom:link href="https://www.bloomberght.com/rss/tum-haberler.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <title>Bloomberg HT</title>
+      <link>https://www.bloomberght.com</link>
+      <url>https://www.bloomberght.com/images/common/manifest/180x180.png</url>
+      <width>144</width>
+      <height>144</height>
+    </image>
+    <item>
+      <title><![CDATA[Karahan Londra'da sunum yapacak]]></title>
+      <description><![CDATA[İngiltere'nin başkenti Londra'da Merkez Bankası Başkanı Fatih Karahan sunum yapacak.]]></description>
+      <link>https://www.bloomberght.com/karahan-londra-da-sunum-yapacak-3795999</link>
+      <guid isPermaLink="true">https://www.bloomberght.com/karahan-londra-da-sunum-yapacak-3795999</guid>
+      <pubDate>Sat, 28 Nov 2026 12:01:32 GMT</pubDate>
+      <category><![CDATA[Haberler]]></category>
+      <media:content url="https://geoim.bloomberght.com/l/2026/11/28/ver1795867373/3795999/jpg/1280x720" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://geoim.bloomberght.com/l/2026/11/28/ver1795867373/3795999/jpg/320x180"/>
+      <enclosure url="https://geoim.bloomberght.com/l/2026/11/28/ver1795867373/3795999/jpg/1280x720" type="image/jpeg"/>
+    </item>
+<item>
+      <title><![CDATA["COP31'de siyasi uzlaşı olmadı ama Türkiye birçok anlaşmaya imza attı"]]></title>
+      <description><![CDATA[UN Global Compact Türkiye Yönetim Kurulu Başkanı Güliz Öztürk, "COP31'de bir siyasi uzlaşı olmamakla birlikte adil geçiş konusu çok işlendi, şehirlerin iklim değişimine olan dayanıklılığı konuları çok işlendi. Türkiye birçok antlaşmaya imza attı" dedi.]]></description>
+      <link>https://www.bloomberght.com/cop31de-siyasi-uzlasi-olmadi-ama-turkiye-bircok-anlasmaya-imza-atti-3795998</link>
+      <guid isPermaLink="true">https://www.bloomberght.com/cop31de-siyasi-uzlasi-olmadi-ama-turkiye-bircok-anlasmaya-imza-atti-3795998</guid>
+      <pubDate>Sat, 28 Nov 2026 10:17:48 GMT</pubDate>
+      <category><![CDATA[Haberler]]></category>
+      <media:content url="https://geoim.bloomberght.com/l/2026/11/28/ver1795861478/3795998/jpg/1280x720" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://geoim.bloomberght.com/l/2026/11/28/ver1795861478/3795998/jpg/320x180"/>
+      <enclosure url="https://geoim.bloomberght.com/l/2026/11/28/ver1795861478/3795998/jpg/1280x720" type="image/jpeg"/>
+    </item>
+<item>
+      <title><![CDATA[Konaklama vergisi indirimi uzatıldı]]></title>
+      <description><![CDATA[Konaklama vergisi 2027 sonuna kadar yüzde 1 olarak uygulanacak.]]></description>
+      <link>https://www.bloomberght.com/konaklama-vergisi-indirimi-uzatildi-3795997</link>
+      <guid isPermaLink="true">https://www.bloomberght.com/konaklama-vergisi-indirimi-uzatildi-3795997</guid>
+      <pubDate>Sat, 28 Nov 2026 08:25:00 GMT</pubDate>
+      <category><![CDATA[Haberler]]></category>
+      <media:content url="https://geoim.bloomberght.com/l/2026/11/28/ver1795854521/3795997/jpg/1280x720" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://geoim.bloomberght.com/l/2026/11/28/ver1795854521/3795997/jpg/320x180"/>
+      <enclosure url="https://geoim.bloomberght.com/l/2026/11/28/ver1795854521/3795997/jpg/1280x720" type="image/jpeg"/>
+    </item>
+<item>
+      <title><![CDATA[Almanya, 210,4 milyar euro yeni borç öngören 2027 bütçesini onayladı]]></title>
+      <description><![CDATA[Almanya Federal Meclisi (Bundestag), koalisyon hükümetinin toplamda 210,4 milyar euro yeni borçlanma öngören 2027 yılı bütçesini onayladı.]]></description>
+      <link>https://www.bloomberght.com/almanya-210-4-milyar-euro-yeni-borc-ongoren-2027-butcesini-onayladi-3795996</link>
+      <guid isPermaLink="true">https://www.bloomberght.com/almanya-210-4-milyar-euro-yeni-borc-ongoren-2027-butcesini-onayladi-3795996</guid>
+      <pubDate>Sat, 28 Nov 2026 08:05:30 GMT</pubDate>
+      <category><![CDATA[Haberler]]></category>
+      <media:content url="https://geoim.bloomberght.com/l/2026/11/28/ver1795853194/3795996/jpg/1280x720" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://geoim.bloomberght.com/l/2026/11/28/ver1795853194/3795996/jpg/320x180"/>
+      <enclosure url="https://geoim.bloomberght.com/l/2026/11/28/ver1795853194/3795996/jpg/1280x720" type="image/jpeg"/>
+    </item>
+<item>
+      <title><![CDATA[Fiyatlar düştü, getiri potansiyeli arttı]]></title>
+      <description><![CDATA[Borsa İstanbul fon kriziyle birlikte son bir yılın en düşük seviyelerine geriledi. Hisse senetlerinde iki ayda yaşanan yüzde 27'lik gerileme, analistlerin üçüncü çeyrek bilançolarından hesapladığı hedef fiyatlara göre getiri potansiyellerinin önemli ölçüde yükselmesini sağladı.]]></description>
+      <link>https://www.bloomberght.com/fiyatlar-dustu-getiri-potansiyeli-artti-3795995</link>
+      <guid isPermaLink="true">https://www.bloomberght.com/fiyatlar-dustu-getiri-potansiyeli-artti-3795995</guid>
+      <pubDate>Sat, 28 Nov 2026 07:17:24 GMT</pubDate>
+      <category><![CDATA[Haberler]]></category>
+      <media:content url="https://geoim.bloomberght.com/l/2026/11/28/ver1795850422/3795995/jpg/1280x720" type="image/jpeg" medium="image"/>
+      <media:thumbnail url="https://geoim.bloomberght.com/l/2026/11/28/ver1795850422/3795995/jpg/320x180"/>
+      <enclosure url="https://geoim.bloomberght.com/l/2026/11/28/ver1795850422/3795995/jpg/1280x720" type="image/jpeg"/>
+    </item>
+  </channel>
+</rss>

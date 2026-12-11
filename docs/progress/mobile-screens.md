@@ -1,0 +1,14 @@
+# mobile-screens progress
+- [x] Foundation verified done (2026-11-27). Real API runs with seed (ADA_DB_PATH=.tmp/mobile-screens/ada.db, port 5611). Feed/search/services routes exist; /v1/stories/:ref/share and /v1/digest/today are not live yet (404): client falls back.
+- [x] expo-speech, expo-sharing, expo-file-system installed (expo-sharing config plugin is the incoming-share extension: intentionally NOT added to app.config).
+- Plan: src/features/<area>/ modules + thin routes; strings in features/strings/*.ts registered via registerDictionary.
+- [x] Written (untypechecked yet): strings, feed (region/breaking/highlights/digest card/widgets/new pill/frozen list/scroll memory), story+article+report/more sheets, share sheet + local fallback, ask w/ consent, search, discover+hubs, saved/history/following, rehber hub + 8 service screens, icons added to components/icons.ts.
+- TODO: digest player + mini bar, settings (Ben), onboarding, push, root layout wiring, not-found, tests, typecheck/biome, web screenshots, Android emulator run.
+- [x] digest player/screen/MiniBridge, push.ts/PushBridge, settings/notifications+ui written (found on disk 11-27). Remaining: settings main screens, onboarding, not-found, layout wiring, typecheck
+- [x] SettingsScreen (Ben) written+typechecked; rehber tile strings fixed. Next: onboarding, not-found, layout wiring
+- [x] onboarding, not-found, error boundary, layout wiring (Onboarding gate, PushBridge, DigestMiniBridge) done; tsc+biome clean. Next: tests, web screenshots (real API), emulator, exports
+- [x] web screenshots verified (390 light/dark, ar RTL, 768 tablet) with real API on port 5611; tablet hero ratio fixed. Next: emulator, exports, doctor, samples
+- [x] DONE (2026-11-27). Verified: tsc, vitest (24), biome, expo-doctor 20/20, export web+ios+android, check:colors, check:logical-native clean.
+- Web: 390 light/dark/RTL(ar), 768 tablet screenshots with real API. Android emulator (ada_pixel, Expo Go, API via 10.0.2.2): Akis, Story, Rehber, Ben in light+dark captured; found+fixed Hermes missing Intl.PluralRules/RelativeTimeFormat (lib/intl-polyfill.ts) and Expo Go channel rejection. Samples: docs/design/samples/mobile-*.png. Emulator, Metro, API stopped.
+- Not verified on device: push registration (Expo Go cannot), audio playback (expo-speech silent, no audio), share sheet/outbound browser, 'Kisa' swipe mode (not built), offline downloads beyond saved list, VoiceOver/TalkBack by hand.
+- API gaps: /v1/stories/:ref/share and /v1/digest/today were 404 at test time (client falls back / empty state).

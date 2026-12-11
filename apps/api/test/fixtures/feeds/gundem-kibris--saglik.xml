@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" version="2.0">
+  <channel>
+    <title>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</title>
+    <link>https://www.gundemkibris.com</link>
+    <description>Gündem Kıbrıs Gazetesi - Kıbrıs Haber</description>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://www.gundemkibris.com/rss/saglik" type="application/rss+xml"/>
+    <language>tr-TR</language>
+    <copyright>Copyright © 2025. Her hakkı saklıdır.</copyright>
+    <category>News</category>
+    <lastBuildDate>Wed, 25 Nov 2026 22:13:21 +0300</lastBuildDate>
+    <ttl>1</ttl>
+    <atom:link rel="self" href="https://www.gundemkibris.com/rss/saglik"/>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title><![CDATA[Ekran bağımlılığı cildin yaşlanmasını ve lekelenmeyi hızlandırabiliyor]]></title>
+      <link>https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor" type="application/rss+xml"/>
+      <description><![CDATA[Uzmanlar, ekran bağımlılığının cildin yaşlanmasını ve lekelenmeyi hızlandırabildiğini belirterek, özellikle bazı hastaların güneş ışınları kadar ekran ışıklarından da filtreler yardımıyla korunması gerektiği uyarısında bulundu.]]></description>
+      <category>SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/ekran-bagimliligi-cildin-yaslanmasini-ve-lekelenmeyi-hizlandirabiliyor</guid>
+      <pubDate>Wed, 25 Nov 2026 18:45:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/1795621071010tabletis-gorusmesi-1476061-1.jpg" type="image/jpeg" length="82474"/>
+    </item>
+    <item>
+      <title><![CDATA[Nalbantoğlu Hastanesi’nde 6 ayda 103 robotik ameliyat!]]></title>
+      <link>https://www.gundemkibris.com/nalbantoglu-hastanesinde-6-ayda-103-robotik-ameliyat</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/nalbantoglu-hastanesinde-6-ayda-103-robotik-ameliyat" type="application/rss+xml"/>
+      <description><![CDATA[Sağlık Bakanı Dr. Hakan Dinçyürek, Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi’nde son 6 ay içerisinde toplam 103 robotik ameliyat gerçekleştirdiklerini açıkladı.
+
+Robotik ameliyatlarda çeşitliliği artırdıklarını belirten Dinçyürek, birçok branşta daha özellikli ameliyatlar yapmaya başladıklar...]]></description>
+      <category>SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/nalbantoglu-hastanesinde-6-ayda-103-robotik-ameliyat</guid>
+      <pubDate>Mon, 23 Nov 2026 10:56:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/post-1795419786-7863-1.jpg" type="image/jpeg" length="37860"/>
+    </item>
+    <item>
+      <title><![CDATA[KTTB: Antimikrobiyal direnç küresel bir halk sağlığı tehdidi]]></title>
+      <link>https://www.gundemkibris.com/kttb-antimikrobiyal-direnc-kuresel-bir-halk-sagligi-tehdidi</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/kttb-antimikrobiyal-direnc-kuresel-bir-halk-sagligi-tehdidi" type="application/rss+xml"/>
+      <description><![CDATA[Kıbrıs Türk Tabipleri Birliği Halk Sağlığı, Çevre ve İnsan Hakları Sorumlusu Dr. Cemal Mert, bilinçsiz ve gereksiz antibiyotik kullanımının antimikrobiyal dirence yol açtığını belirterek, bunun bugünün ve gelecek kuşakların sağlığını tehdit ettiğini vurguladı.]]></description>
+      <category>KIBRIS, SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/kttb-antimikrobiyal-direnc-kuresel-bir-halk-sagligi-tehdidi</guid>
+      <pubDate>Wed, 18 Nov 2026 13:47:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/antibiyotik.jpg" type="image/jpeg" length="68201"/>
+    </item>
+    <item>
+      <title><![CDATA[GLP-1 İlaçları Körlüğe mi Neden Oluyor? FDA'nın Yeni Uyarısı Gerçekte Ne Anlama Geliyor?]]></title>
+      <link>https://www.gundemkibris.com/glp-1-ilaclari-korluge-mi-neden-oluyor-fdanin-yeni-uyarisi-gercekte-ne-anlama-geliyor</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/glp-1-ilaclari-korluge-mi-neden-oluyor-fdanin-yeni-uyarisi-gercekte-ne-anlama-geliyor" type="application/rss+xml"/>
+      <description><![CDATA[Elite Hastanesi Anti-Aging ve Rejeneratif Tıp Hekimi Ahmet Özyiğit, Gündem Kıbrıs Gazetesi okurları için kaleme aldığı yazısında, son dönemde zayıflama ve diyabet tedavisinde kullanılan GLP-1 ilaçlarıyla ilgili gündeme gelen körlük iddialarını değerlendirdi.]]></description>
+      <category>SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/glp-1-ilaclari-korluge-mi-neden-oluyor-fdanin-yeni-uyarisi-gercekte-ne-anlama-geliyor</guid>
+      <pubDate>Mon, 16 Nov 2026 10:58:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/8484f028-44ec-48f3-b11c-874200fcf0d3.png" type="image/jpeg" length="39593"/>
+    </item>
+    <item>
+      <title><![CDATA[Bel Çevrenizdeki Yağların Gerçek Sorumlusu: Gizli Tehlike Fruktoz ve Yavaşlayan Metabolizmanın Şifreleri]]></title>
+      <link>https://www.gundemkibris.com/bel-cevrenizdeki-yaglarin-gercek-sorumlusu-gizli-tehlike-fruktoz-ve-yavaslayan-metabolizmanin-sifreleri</link>
+      <atom:link rel="self" href="https://www.gundemkibris.com/bel-cevrenizdeki-yaglarin-gercek-sorumlusu-gizli-tehlike-fruktoz-ve-yavaslayan-metabolizmanin-sifreleri" type="application/rss+xml"/>
+      <description><![CDATA[Diyetisyen Orhan Özdengiz, Gündem Kıbrıs Gazetesi okurları için kaleme aldığı yazısında, fruktozun bel çevresindeki yağlanmaya etkisini ve metabolizmanın yavaşlamasının ardındaki nedenleri ele aldı.]]></description>
+      <category>SAĞLIK</category>
+      <guid>https://www.gundemkibris.com/bel-cevrenizdeki-yaglarin-gercek-sorumlusu-gizli-tehlike-fruktoz-ve-yavaslayan-metabolizmanin-sifreleri</guid>
+      <pubDate>Wed, 04 Nov 2026 11:12:00 +0300</pubDate>
+      <enclosure url="https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/1e270cc7-6904-4e3d-9713-0c69c8bb526c.png" type="image/jpeg" length="95033"/>
+    </item>
+</channel>
+</rss>

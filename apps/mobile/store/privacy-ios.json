@@ -1,0 +1,36 @@
+{
+  "_doc": "Apple App Privacy answers. Must match app.config.ts ios.privacyManifests (checked by scripts/release-ios.mjs). Details: docs/RELEASE-IOS.md section 5.",
+  "tracking": false,
+  "trackingDomains": [],
+  "collected": [
+    {
+      "appStoreCategory": "Identifiers > Device ID",
+      "manifestType": "NSPrivacyCollectedDataTypeDeviceID",
+      "linkedToUser": false,
+      "usedForTracking": false,
+      "purposes": ["App Functionality"],
+      "note": "Anonymous random profile key (follows, mutes, bookmarks) and push token. Deletable in Settings > Privacy."
+    },
+    {
+      "appStoreCategory": "Usage Data > Product Interaction",
+      "manifestType": "NSPrivacyCollectedDataTypeProductInteraction",
+      "linkedToUser": false,
+      "usedForTracking": false,
+      "purposes": ["Analytics"],
+      "note": "Screen and story ids with a rotating anonymous id. No IP stored."
+    }
+  ],
+  "notCollected": [
+    "Contact Info",
+    "Health & Fitness",
+    "Financial Info",
+    "Location",
+    "Sensitive Info",
+    "Contacts",
+    "Browsing History",
+    "Purchases",
+    "Diagnostics"
+  ],
+  "encryption": { "ITSAppUsesNonExemptEncryption": false, "why": "HTTPS only (exempt)" },
+  "reviewNotes": "No accounts exist; no sign-in is needed to review. Data deletion is in Settings > Privacy > Delete my data. 'Ask the news' sends the typed question to our server and an AI provider only after in-app consent."
+}

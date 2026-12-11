@@ -1,0 +1,210 @@
+/* Daily games: tile flip / pop / shake / rise. Original motion, restrained, all collapsed under reduced motion. */
+.g-tile {
+  --g-bg: var(--ada-surface);
+  --g-fg: var(--ada-text-1);
+  --g-bd: var(--ada-border-strong);
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--ada-radius-md);
+  border: 2px solid var(--g-bd);
+  background: var(--g-bg);
+  color: var(--g-fg);
+  font-family: var(--ada-font-display);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: none;
+  position: relative;
+  user-select: none;
+}
+.g-tile[data-filled="true"] {
+  --g-bd: var(--ada-text-2);
+  animation: g-pop var(--ada-dur-fast) var(--ada-ease-standard);
+}
+/* hit: solid brand + underline bar; near: amber soft + dot; miss: sunken. Shape cues keep it readable without colour. */
+.g-tile[data-state="hit"] {
+  --g-bg: var(--ada-brand);
+  --g-fg: var(--ada-brand-contrast);
+  --g-bd: var(--ada-brand);
+}
+.g-tile[data-state="near"] {
+  --g-bg: var(--ada-accent-soft);
+  --g-fg: var(--ada-accent-text);
+  --g-bd: var(--ada-accent);
+}
+.g-tile[data-state="miss"] {
+  --g-bg: var(--ada-bg-sunken);
+  --g-fg: var(--ada-text-2);
+  --g-bd: var(--ada-border);
+}
+.g-tile[data-state="hit"]::after,
+.g-tile[data-state="near"]::after {
+  content: "";
+  position: absolute;
+  inset-block-end: 6%;
+  inset-inline: 28%;
+  height: 3px;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.85;
+}
+.g-tile[data-state="near"]::after {
+  inset-inline: 44%;
+  height: 6px;
+  border-radius: 50%;
+}
+.g-tile[data-reveal="true"] {
+  animation: g-flip 560ms var(--ada-ease-standard) both;
+  animation-delay: calc(var(--i, 0) * 120ms);
+}
+.g-tile[data-win="true"] {
+  animation: g-rise 520ms var(--ada-ease-standard) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+.g-row[data-shake="true"] {
+  animation: g-shake 360ms var(--ada-ease-standard);
+}
+@keyframes g-pop {
+  50% {
+    transform: scale(1.07);
+  }
+}
+@keyframes g-flip {
+  0% {
+    transform: rotateX(0);
+    background: var(--ada-surface);
+    color: var(--ada-text-1);
+    border-color: var(--ada-text-2);
+  }
+  49% {
+    transform: rotateX(90deg);
+    background: var(--ada-surface);
+    color: var(--ada-text-1);
+    border-color: var(--ada-text-2);
+  }
+  50% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0);
+  }
+}
+@keyframes g-rise {
+  30% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(2px);
+  }
+}
+@keyframes g-shake {
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+.g-key {
+  min-height: 52px;
+  border-radius: var(--ada-radius-sm);
+  background: var(--ada-bg-sunken);
+  color: var(--ada-text-1);
+  font-weight: 700;
+  font-size: 15px;
+  transition:
+    background var(--ada-dur-fast) var(--ada-ease-standard),
+    transform var(--ada-dur-instant) var(--ada-ease-standard);
+}
+.g-key:active {
+  transform: scale(0.94);
+}
+.g-key[data-state="hit"] {
+  background: var(--ada-brand);
+  color: var(--ada-brand-contrast);
+}
+.g-key[data-state="near"] {
+  background: var(--ada-accent-soft);
+  color: var(--ada-accent-text);
+  box-shadow: inset 0 0 0 2px var(--ada-accent);
+}
+.g-key[data-state="miss"] {
+  background: var(--ada-border);
+  color: var(--ada-text-3);
+}
+
+/* Eşle cards */
+.g-card {
+  min-height: 72px;
+  border-radius: var(--ada-radius-lg);
+  border: 2px solid var(--ada-border);
+  background: var(--ada-surface);
+  color: var(--ada-text-1);
+  font-weight: 600;
+  padding: 10px 8px;
+  text-align: center;
+  transition:
+    transform var(--ada-dur-fast) var(--ada-ease-standard),
+    border-color var(--ada-dur-fast) var(--ada-ease-standard),
+    background var(--ada-dur-base) var(--ada-ease-standard);
+}
+.g-card[data-selected="true"] {
+  border-color: var(--ada-brand);
+  background: var(--ada-brand);
+  color: var(--ada-brand-contrast);
+  transform: translateY(-3px);
+}
+.g-card[data-wrong="true"] {
+  animation: g-shake 360ms var(--ada-ease-standard);
+  border-color: var(--ada-warning);
+}
+.g-card[data-tone="0"] {
+  --g-bg: var(--ada-brand-soft);
+  --g-fg: var(--ada-brand-soft-text);
+  --g-bd: var(--ada-brand);
+}
+.g-card[data-tone="1"] {
+  --g-bg: var(--ada-accent-soft);
+  --g-fg: var(--ada-accent-text);
+  --g-bd: var(--ada-accent);
+}
+.g-card[data-tone="2"] {
+  --g-bg: var(--ada-success-soft);
+  --g-fg: var(--ada-success);
+  --g-bd: var(--ada-success);
+}
+.g-card[data-tone] {
+  background: var(--g-bg);
+  color: var(--g-fg);
+  border-color: var(--g-bd);
+  animation: g-rise 480ms var(--ada-ease-standard);
+}
+
+.g-choice[data-result="right"] {
+  border-color: var(--ada-success);
+  background: var(--ada-success-soft);
+}
+.g-choice[data-result="wrong"] {
+  border-color: var(--ada-warning);
+  background: var(--ada-warning-soft);
+  animation: g-shake 360ms var(--ada-ease-standard);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .g-tile,
+  .g-tile[data-filled="true"],
+  .g-tile[data-reveal="true"],
+  .g-tile[data-win="true"],
+  .g-row[data-shake="true"],
+  .g-card[data-wrong="true"],
+  .g-card[data-tone],
+  .g-choice[data-result="wrong"] {
+    animation: none;
+  }
+  .g-card[data-selected="true"] {
+    transform: none;
+  }
+}

@@ -1,0 +1,11 @@
+# social progress
+- [start] read brief/arch/prototype; installing deps (satori, resvg, qrcode-generator, opentype.js, lucide-static, fontsource) via lock script
+- contract/social.ts written; module layout planned (cards: fonts/fit/art/templates/render; links; captions; queue; adapters)
+- written: fonts, fit, art, templates(port), types, time, links. next: data.ts (subjects), render.ts, routes
+- renderer works (32 samples ok via cli/render-samples.ts). next: visual QA, routes(og, /l, share), captions, queue, adapters, docs, tests
+- renderer visually verified (photo/typographic, all formats). next: captions templates json (python gen in scratchpad), routes og//l//share, queue, adapters, docs, tests
+- caption-templates.{tr,en}.json + platform-specs.json written (official docs fetched 2026-11-27). next: captions.ts, share route, og routes, /l, queue, adapters, jobs, docs, tests
+- written: captions, compose, queue(state machine, publishDue), adapters (ig/fb/wa), subscribers, policy. next: jobs.ts, share.ts, index.ts routes (og, /l, share, admin, webhook), tests, docs, verify
+- index.ts routes + jobs + share written, typecheck clean. next: smoke run server, tests, biome, docs, samples copy
+- tests 39 green (render, links/captions, queue/adapters, routes). next: biome, typecheck, docs/SOCIAL.md, samples copy, REQUESTS/DEVIATIONS, final verify
+- docs/SOCIAL.md, REQUESTS, DEVIATIONS, samples done. remaining: full-suite sanity (typecheck+test social), final report

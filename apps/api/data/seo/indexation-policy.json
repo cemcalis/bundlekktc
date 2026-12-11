@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "robots": {
+    "index": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+    "noindex": "noindex,follow",
+    "gone": "noindex,nofollow"
+  },
+  "article": {
+    "minOwnChars": 600,
+    "requireSnippetsAllowed": true,
+    "requireAiAllowed": true,
+    "brandedFallbackCountsAsImage": true,
+    "sensitiveClasses": "any",
+    "electionPolitical": "noindex"
+  },
+  "story": {
+    "minGatedAiTexts": 1,
+    "minSourcesWithExcerpts": 2,
+    "sensitiveClasses": "any",
+    "electionPolitical": "noindex"
+  },
+  "goneStates": ["hidden", "taken_down"],
+  "neverIndex": [
+    "search (/ara, /search, ?q=)",
+    "filter or sort query parameters (anything except ?page=)",
+    "utm_*, fbclid, gclid, igshid, mc_* tracking parameters (canonicalised away)",
+    "pagination beyond hubs.crawlablePaginationMaxPage",
+    "admin, api, short links (/l/*), og images"
+  ],
+  "hubs": { "crawlablePaginationMaxPage": 20, "minItems": 3 }
+}

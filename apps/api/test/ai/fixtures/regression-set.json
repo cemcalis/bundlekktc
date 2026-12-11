@@ -1,0 +1,2588 @@
+{
+ "note": "Regression set of REAL qwen3:8b outputs graded by hand against their sources (Claude as judge, 2026-12-06/07): 30 from the round-8 quality verify (exact model inputs rebuilt from the enrichment copy) and 21 from the run1 benchmark (older prompt). defects[].catchable says which gate family is expected to see it: lex (cheap lexical claim checks), llm (entailment pass), coherence (cluster/topic gate), no (fluency/usefulness, no gate expected). verdict=bad when at least one major defect. Round-2 relabel (2026-12-07): six defects were added after the new claim checks surfaced them and a re-read of the sources confirmed them (dropped \"yalnızca\", certainty upgrades, a misattribution, tense errors).",
+ "cases": [
+  {
+   "id": "qv30-01",
+   "origin": "quality-verify-30",
+   "originalTitle": "DMM \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı",
+   "items": [
+    {
+     "shortId": "29po1gwh",
+     "sourceId": "aksam",
+     "sourceName": "Akşam",
+     "title": "Türkiye-İsrail ticareti yalanına DMM'den yanıt! \"Tamamen gerçek dışı\"",
+     "excerpt": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organları ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların gerçeği yansıtmadığını bildirdi."
+    },
+    {
+     "shortId": "9ujkduun",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "DMM'den Türkiye ile İsrail arasındaki ticaretin devam ettiği iddialarına yalanlama",
+     "excerpt": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi DMM, bazı basın yayın organlarında ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların doğru olmadığını açıkladı."
+    },
+    {
+     "shortId": "iwkqv7q9",
+     "sourceId": "ensonhaber",
+     "sourceName": "Ensonhaber",
+     "title": "DMM'den 'Türkiye ile İsrail arasındaki ticaretin devam ettiği' iddialarına yalanlama",
+     "excerpt": "Dezenformasyonla Mücadele Merkezi, bazı basın yayın organlarında ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların gerçeği yansıtmadığını bildirdi."
+    },
+    {
+     "shortId": "msl7mwp3",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "DMM, İsrail'le ticaret iddialarını yalanladı, tüm ticaret 2 Mayıs 2024'te sonlandı",
+     "excerpt": "DMM, Türkiye-İsrail ticaretinin sürdüğü ve arttığı iddialarını yalanladı. Türkiye, 2 Mayıs 2024'te İsrail'le ticareti sonlandırdı; Haziran 2024'ten beri yalnızca Filistin Milli Ekonomi Bakanlığının onayladığı acil ihtiyaç kalemleri İsrail limanlarından kontrollü sevk ediliyor."
+    },
+    {
+     "shortId": "dnelq6mv",
+     "sourceId": "sabah",
+     "sourceName": "Sabah",
+     "title": "DMM’den İsrail iddialarına yalanlama!",
+     "excerpt": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM) bazı basın yayın organlarında ve sosyal medyada dolaşan İsrail’le ticaretin devam ettiği ve arttığı yönündeki iddiaları yalanladı. DMM’den yapılan...Devamı için tıklayınız"
+    },
+    {
+     "shortId": "wmfkitkv",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "DMM, \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı",
+     "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların doğru olmadığını bildirdi."
+    },
+    {
+     "shortId": "cq790iww",
+     "sourceId": "takvim",
+     "sourceName": "Takvim",
+     "title": "Türkiye ile İsrail arasında ticaret sürüyor mu? DMM'den iddialara net yanıt: Gerçeği kasıtlı çarpıtıyorlar",
+     "excerpt": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), Türkiye ile İsrail arasındaki ticaretin sürdüğü ve arttığı yönündeki iddiaları yalanladı. İsrail ile tüm ticari faaliyetlerin 2 Mayıs 2024'te durdurulduğunu hatırlatan DMM, Filistin halkının temel ihtiyaçları için gerçekleştirilen…"
+    },
+    {
+     "shortId": "idvmdrc1",
+     "sourceId": "hurriyet",
+     "sourceName": "Hürriyet",
+     "title": "DMM \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı",
+     "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların doğru olmadığını bildirdi."
+    },
+    {
+     "shortId": "ugkw9yjb",
+     "sourceId": "a-haber",
+     "sourceName": "A Haber",
+     "title": "DMM'den Türkiye'nin İsrail ile ticaret yaptığı iddialarına yalanlama!",
+     "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı yönündeki iddiaları yalanladı. Türkiye'nin 2 Mayıs 2024...Devamı için tıklayınız"
+    },
+    {
+     "shortId": "6r3qz3hv",
+     "sourceId": "cnn-turk",
+     "sourceName": "CNN Türk",
+     "title": "DMM'den İsrail ile ticaret iddialarına yalanlama",
+     "excerpt": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı yönündeki iddiaları yalanladı. Açıklamada, İsrail ile tüm ürün gruplarındaki ticari faaliyetlerin 2 Mayıs 2024'te tamamen sonlandırıldığı vurgulandı."
+    }
+   ],
+   "output": {
+    "headline": "DMM, Türkiye ile İsrail arasındaki ticaretin devam ettiği iddialarını yalanladı",
+    "summary": "Akşam ve Haberler.com haberlerine göre: DMM, ticaret iddialarını yalanladı. Türkiye, 2 Mayıs 2024'te İsrail'le ticareti sonlandırdı. Filistin Milli Ekonomi Bakanlığı'nın onayladığı acil ihtiyaçlar sevk ediliyor.",
+    "why": null,
+    "keyPoints": [
+     "DMM, ticaret iddialarını yalanladı",
+     "Türkiye, 2 Mayıs 2024'te İsrail'le ticareti sonlandırdı",
+     "Filistin Milli Ekonomi Bakanlığı'nın onayladığı acil ihtiyaçlar sevk ediliyor"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Filistin Milli Ekonomi Bakanlığı'nın onayladığı acil ihtiyaçlar sevk ediliyor",
+     "type": "qualifier-dropped: source says only (yalnızca) items approved by the ministry are shipped",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-02",
+   "origin": "quality-verify-30",
+   "originalTitle": "Avrupa borsalarında Stoxx Europe 600 yüzde 1,12 artışla 656,02 puana çıktı",
+   "items": [
+    {
+     "shortId": "na24g5mf",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Avrupa borsalarında Stoxx Europe 600 yüzde 1,12 artışla 656,02 puana çıktı",
+     "excerpt": "Avrupa borsaları havacılık ve bankacılık hisselerindeki değer kazancıyla yükseldi; Stoxx Europe 600 yüzde 1,12 artışla 656,02 puana çıktı. İtalya, İngiltere, Almanya ve Fransa endeksleri de artarken avro/dolar paritesi yüzde 0,193 düşüşle 1,084 seviyesinden işlem gördü."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Haberler.com'da Avrupa borsalarının havacılık ve bankacılık sektörlerindeki kazançlarla yükseldiği belirtildi. Stoxx Europe 600 endeksi yüzde 1,12 artarak 656,02 puana ulaştı. İtalya, İngiltere, Almanya ve Fransa endeksleri de artış gösterdi. Avro/dolar kuru ise yüzde 0,193 düşüşle 1,084 seviyesinde işlem gördü.",
+    "why": null,
+    "keyPoints": [
+     "Stoxx Europe 600 yüzde 1,12 arttı",
+     "Avro/dolar paritesi yüzde 0,193 düştü"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-03",
+   "origin": "quality-verify-30",
+   "originalTitle": "Live: At least four killed in Kyiv by Russian daytime strikes",
+   "items": [
+    {
+     "shortId": "h9yyepkw",
+     "sourceId": "cyprus-mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Kyiv closes bridges to traffic as Ukraine prepares for Russian strikes",
+     "excerpt": "Authorities in Kyiv closed the city’s bridges to traffic as the Ukrainian capital and other cities prepared for a major Russian missile strike on Tuesday, President Volodymyr Zelenskiy said. Oleksiy Biloshytskyi, head of Ukraine’s Patrol Police, said on Telegram that traffic was temporarily closed…"
+    },
+    {
+     "shortId": "gntik9kt",
+     "sourceId": "al-jazeera-en",
+     "sourceName": "Al Jazeera English",
+     "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
+     "excerpt": "Russia also shot down 852 Ukrainian drones overnight, in one of Kyiv's biggest assaults in the nearly five-year war."
+    },
+    {
+     "shortId": "n1vnk81s",
+     "sourceId": "euronews-en",
+     "sourceName": "Euronews",
+     "title": "Russian attack cuts power to all of northern Ukrainian city of Chernihiv, officials say",
+     "excerpt": "Meanwhile, Russia said on Wednesday that it had shot down more than 850 drones in a massive attack by Ukraine that killed at least three people."
+    },
+    {
+     "shortId": "m68t6o90",
+     "sourceId": "cyprus-mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Exclusive: Ukrainian drone attacks slash Russian petrol production by 24%",
+     "excerpt": "Russian gasoline production fell 24% in November from October on a daily basis as escalating Ukrainian drone attacks forced major oil refineries to halt operations, according to calculations by two industry sources. Russia has sought to avert major supply disruptions by boosting fuel imports and…"
+    },
+    {
+     "shortId": "zweg4j2b",
+     "sourceId": "dw-en",
+     "sourceName": "DW News",
+     "title": "Ukraine: Several killed at Kharkiv bus station after Russian strike",
+     "excerpt": "Local authorities said at least 6 people were killed and another 12 injured amid intensifying Russian aerial strikes targeting Ukraine's critical infrastructure."
+    },
+    {
+     "shortId": "e3xvcpex",
+     "sourceId": "abc-news-au",
+     "sourceName": "ABC News (Australia)",
+     "title": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+     "excerpt": "Ukrainian President Volodymyr Zelenskyy says eight people have been killed in strikes across Kyiv and its suburbs, accusing Russia of \"deliberate, brazen, and vile\" terror."
+    },
+    {
+     "shortId": "htzj76ty",
+     "sourceId": "al-jazeera-en",
+     "sourceName": "Al Jazeera English",
+     "title": "Several people killed in Russian strike on Ukraine bus station",
+     "excerpt": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Ukraine’s Kharkiv."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Cyprus Mail, Al Jazeera English ve Euronews haberlerine göre: Kyiv'de trafik köprüleri geçici olarak kapatıldı. Kharkiv'te en az 6 kişi hayatını kaybetti. Chernihiv şehri tamamen elektriksiz kaldı.",
+    "why": null,
+    "keyPoints": [
+     "Kyiv'de trafik köprüleri geçici olarak kapatıldı",
+     "Kharkiv'te en az 6 kişi hayatını kaybetti",
+     "Chernihiv şehri tamamen elektriksiz kaldı"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-04",
+   "origin": "quality-verify-30",
+   "originalTitle": "İzmir Bornova'da çatı katındaki yangın iş yerlerine sıçramadan söndürüldü",
+   "items": [
+    {
+     "shortId": "9xlwwusi",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "İzmir Bornova'da çatı katındaki yangın iş yerlerine sıçramadan söndürüldü",
+     "excerpt": "İzmir'in Bornova ilçesi Kazım Dirik Mahallesi'nde bir binanın çatı katında çıkan yangın, itfaiyenin 4 araçla müdahalesiyle çevredeki iş yerlerine sıçramadan söndürüldü. Ekipler evde bulunan tüpleri dışarı taşırken, yangınla ilgili soruşturma başlatıldı."
+    },
+    {
+     "shortId": "m2aryak7",
+     "sourceId": "gzt",
+     "sourceName": "GZT",
+     "title": "Çatı yangını çevredeki iş yerlerine sıçramadan söndürüldü",
+     "excerpt": "İzmir’in Bornova ilçesinde bir binanın çatısında çıkan yangın, çevredeki iş yerlerine sıçramadan itfaiye ekipleri tarafından kısa sürede söndürüldü."
+    }
+   ],
+   "output": {
+    "headline": "İzmir Bornova'da çatı yangını iş yerlerine sıçramadan söndürüldü",
+    "summary": "Haberler.com'a göre İzmir'in Bornova ilçesinde çatı katında çıkan yangın, itfaiyenin müdahalesiyle iş yerlerine sıçramadan söndürüldü. GZT'ye göre yangın kısa sürede söndürüldü.",
+    "why": null,
+    "keyPoints": [
+     "Yangın çatı katında başladı",
+     "İtfaiye 4 araçla müdahale etti",
+     "Çevredeki iş yerlerine sıçrama olmadı",
+     "Yangın kısa sürede söndürüldü"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-05",
+   "origin": "quality-verify-30",
+   "originalTitle": "Çiftçi’nin ölüm sebebi göğüs batın basısına bağlı mekanik asfiksi",
+   "items": [
+    {
+     "shortId": "9203j1wi",
+     "sourceId": "kibris-manset",
+     "sourceName": "Kıbrıs Manşet",
+     "title": "Çiftçi’nin ölüm sebebi, göğüs batın basısına bağlı mekanik asfiksi",
+     "excerpt": "Güzelyurt'ta 30 Kasım’da iş kazası sonucu yaşamını yitiren Mehmet Çiftçi’nin (E-72) otopsisi tamamlandı."
+    },
+    {
+     "shortId": "hnr6jsp1",
+     "sourceId": "yeniduzen",
+     "sourceName": "Yenidüzen",
+     "title": "Çiftçi’nin ölüm sebebi göğüs batın basısına bağlı mekanik asfiksi",
+     "excerpt": "Güzelyurt'ta 30 Kasım’da iş kazası sonucu yaşamını yitiren 72 yaşındaki Mehmet Çiftçi’nin otopsisi tamamlandı."
+    },
+    {
+     "shortId": "131is9lg",
+     "sourceId": "kibris-gazetesi",
+     "sourceName": "Kıbrıs Gazetesi",
+     "title": "Çiftçi’nin ölüm sebebi, göğüs batın basısına bağlı mekanik asfiksi",
+     "excerpt": "Güzelyurt’ta 30 Kasım’da iş kazası sonucu yaşamını yitiren Mehmet Çiftçi’nin (E-72) otopsisi tamamlandı. Polis Basın Subaylığı’ndan..."
+    },
+    {
+     "shortId": "fouw46rc",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Çiftçi’nin Ölüm Sebebi Mekanik Asfiksi Olarak Belirlendi",
+     "excerpt": "Güzelyurt'ta 30 Kasım’da iş kazası sonucu yaşamını yitiren Mehmet Çiftçi’nin (E-72) otopsisi tamamlandı."
+    }
+   ],
+   "output": {
+    "headline": "Mehmet Çiftçi'nin ölüm sebebi göğüs batın basısına bağlı mekanik asfiksi",
+    "summary": "Kıbrıs Manşet'e göre Mehmet Çiftçi'nin otopsisi tamamlandı. Yenidüzen'e göre 72 yaşındaki Çiftçi, 30 Kasım'da iş kazası sonucu yaşamını yitirdi.",
+    "why": null,
+    "keyPoints": [
+     "Çiftçi, 30 Kasım'da iş kazası sonucu yaşamını yitirdi",
+     "Otopsi sonucu mekanik asfiksi belirlendi"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-06",
+   "origin": "quality-verify-30",
+   "originalTitle": "Rusya'dan 2 ülkeye protesto notası",
+   "items": [
+    {
+     "shortId": "bnbphdf2",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Rusya, Libya ve Arnavutluk'a Ukrayna saldırısı gerekçesiyle protesto notası verdi",
+     "excerpt": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'ndaki Rus gemilerine saldırısı gerekçesiyle Libya ve Arnavutluk'a protesto notası verdi. İki ülkenin büyükelçilerini çağırarak saldırıda topraklarının kullanıldığı iddiasıyla açıklama ve tekrarlanmama garantisi istedi."
+    },
+    {
+     "shortId": "g1onsaak",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Rusya'dan Ukrayna'nın Rus gemilerine saldırısı nedeniyle Arnavutluk ve Libya'ya protesto notası",
+     "excerpt": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'ndaki Rus gemilerine saldırısı nedeniyle Libya ve Arnavutluk'a protesto notası verdi."
+    },
+    {
+     "shortId": "6e4dmou6",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "Rusya'dan 2 ülkeye protesto notası",
+     "excerpt": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'ndaki Rus gemilerine saldırısı nedeniyle Libya ve Arnavutluk'a protesto notası verdi"
+    },
+    {
+     "shortId": "sh222xe9",
+     "sourceId": "birgun",
+     "sourceName": "BirGün",
+     "title": "Rusya'dan Arnavutluk ve Libya'ya protesto notası",
+     "excerpt": "Rusya, gemilerine Bingazi Limanı'nda Ukrayna tarafından saldırı düzenlenmesine yönelik olarak Arnavutluk'a saldırıya ev sahipliği yapmak Libya'ya da saldırganlara ev sahipliği yaptıkları gerekçesiyle protesto notası verdi."
+    },
+    {
+     "shortId": "0qruh52h",
+     "sourceId": "aksam",
+     "sourceName": "Akşam",
+     "title": "Rusya'dan Arnavutluk ve Libya'ya sert nota! Bingazi Limanı'ndaki saldırıda topraklarınız kullanıldı",
+     "excerpt": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'ndaki Rus gemilerine saldırısı nedeniyle Libya ve Arnavutluk'a protesto notası verdi."
+    },
+    {
+     "shortId": "gkoh86ce",
+     "sourceId": "kibris-manset",
+     "sourceName": "Kıbrıs Manşet",
+     "title": "Rusya'dan Ukrayna'nın Rus gemilerine saldırısı nedeniyle Arnavutluk ve Libya'ya protesto notası",
+     "excerpt": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'ndaki Rus gemilerine saldırısı nedeniyle Libya ve Arnavutluk'a protesto notası verdi."
+    },
+    {
+     "shortId": "a11713z6",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Arnavutluk, Bingazi'deki Rus gemilerine saldırı iddialarını yeniden reddetti",
+     "excerpt": "Arnavutluk'un Avrupa ve Dışişleri Bakanlığı, 22 Kasım'da Bingazi Limanı'ndaki Rus gemilerine yapılan saldırının kendi topraklarından düzenlendiği iddialarını yeniden reddetti. Açıklamada, iddiaları doğrulayacak teyit edilebilir kanıt sunulmadığı belirtildi."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Rusya Dışişleri Bakanlığı, Ukrayna'nın Bingazi Limanı'nda bulunan Rus gemilerine yönelik saldırının ardından Libya ve Arnavutluk'a protesto bildirdi. Haberler.com ve Anadolu Ajansı kaynaklarına göre, iki ülkenin büyükelçilerini ziyaret ederek saldırıda topraklarının kullanıldığı iddiasına karşı açıklama talep edildi ve bu tür olayların tekrarlanmaması için garantiler istendi.",
+    "why": "Haberler.com'ya göre Rusya, saldırıda topraklarının kullanıldığı iddiasıyla Libya ve Arnavutluk'a açıklama ve tekrarlanmama garantisi istedi.",
+    "keyPoints": [
+     "Rusya, Ukrayna'nın Bingazi Limanı'ndaki gemilerine saldırısı nedeniyle protesto notası verdi",
+     "İki ülkenin büyükelçilerini çağırarak açıklama istedi",
+     "Saldırıda topraklarının kullanıldığı iddiasıyla tekrarlanmama garantisi istendi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "büyükelçilerini ziyaret ederek",
+     "type": "verb-changed (çağırarak -> ziyaret)",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "protesto bildirdi",
+     "type": "verb-changed (protesto notası verdi)",
+     "severity": "minor",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-07",
+   "origin": "quality-verify-30",
+   "originalTitle": "\"HASDER 39. Halkbilimi Sempozyumu\" 10 Aralık’ta yapılacak",
+   "items": [
+    {
+     "shortId": "jku0ho7e",
+     "sourceId": "yeniduzen",
+     "sourceName": "Yenidüzen",
+     "title": "\"HASDER 39. Halkbilimi Sempozyumu\" 10 Aralık’ta yapılacak",
+     "excerpt": "HASDER Başkanı Kani Kanol tarafından verilen bilgiye göre, sempozyum 10 Aralık tarihinde saat 19.00’da Küçük Kaymaklı’da Merkez Lefkoşa’daki HASDER salonunda düzenlenecek."
+    },
+    {
+     "shortId": "1hc615j4",
+     "sourceId": "haberkibris",
+     "sourceName": "Haberkıbrıs",
+     "title": "\"HASDER 39. Halkbilimi Sempozyumu\" 10 Aralık’ta yapılacak",
+     "excerpt": ""
+    },
+    {
+     "shortId": "wofp3qk7",
+     "sourceId": "halkin-sesi",
+     "sourceName": "Halkın Sesi",
+     "title": "\"HASDER 39. Halkbilimi Sempozyumu\" 10 Aralık’ta yapılacak",
+     "excerpt": "\"Halk Sanatları Derneği/Vakfı (HASDER) 39. Halkbilimi Sempozyumu\" 10 Aralık Perşembe günü yapılıyor. HASDER Başkanı Kani Kanol tarafından verilen bilgiye göre, sempozyum saat 19.00’da Küçük Kaymaklı’da Merkez Lefkoşa’daki HASDER salonunda düzenlenecek. Sempozyumda bildiri sunacak araştırmacı-y..."
+    },
+    {
+     "shortId": "6yhnu38m",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "\"HASDER 39. Halkbilimi Sempozyumu\" 10 Aralık’ta yapılacak",
+     "excerpt": "\"Halk Sanatları Derneği/Vakfı (HASDER) 39. Halkbilimi Sempozyumu\" 10 Aralık Perşembe günü yapılıyor."
+    }
+   ],
+   "output": {
+    "headline": "HASDER 39. Halkbilimi Sempozyumu 10 Aralık'ta yapılacak",
+    "summary": "Yenidüzen'e göre sempozyum 10 Aralık'ta saat 19.00'da Küçük Kaymaklı'da düzenlenecek. Halkın Sesi'ne göre HASDER Başkanı Kani Kanol bilgi verdi.",
+    "why": null,
+    "keyPoints": [
+     "Sempozyum 10 Aralık'ta saat 19.00'da yapılacak",
+     "Küçük Kaymaklı'da Merkez Lefkoşa'daki HASDER salonunda düzenlenecek",
+     "HASDER Başkanı Kani Kanol bilgi verdi"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-08",
+   "origin": "quality-verify-30",
+   "originalTitle": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
+   "items": [
+    {
+     "shortId": "h5so1uo2",
+     "sourceId": "cyprus-mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Tributes pour in for Warren Buffett after legendary investor dies at 96",
+     "excerpt": "Tributes poured in from corporate America for Warren Buffett, the billionaire investor and philanthropist who built Berkshire Hathaway BRKa.N and whose remarkable investment record made him one of the most celebrated figures in financial history. Known as the “Oracle of Omaha,” after the Nebraska…"
+    },
+    {
+     "shortId": "ukv7r0za",
+     "sourceId": "dw-en",
+     "sourceName": "DW News",
+     "title": "Warren Buffett: Oracle of Omaha dies",
+     "excerpt": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96."
+    },
+    {
+     "shortId": "afzxjfno",
+     "sourceId": "cnet",
+     "sourceName": "CNET",
+     "title": "Warren Buffett, the Billionaire ‘Oracle of Omaha,’ Dies at 96",
+     "excerpt": "Driving himself to work, drinking Cherry Coke and living in the same home he bought in 1958, Warren Buffett was the billionaire we liked to think we might be."
+    },
+    {
+     "shortId": "mby47fi5",
+     "sourceId": "euronews-en",
+     "sourceName": "Euronews",
+     "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
+     "excerpt": "Known as the \"Oracle of Omaha,\" Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday."
+    },
+    {
+     "shortId": "7dlhm33b",
+     "sourceId": "euronews-en",
+     "sourceName": "Euronews",
+     "title": "Warren Buffett beat the US stock market for decades: Five things to remember",
+     "excerpt": "Even as markets moved faster, Warren Buffett made patience both profitable and cool. The ‘Oracle of Omaha’, who died aged 96, drew crowds with his candour and offered advice that went well beyond investing."
+    },
+    {
+     "shortId": "iuwym1ej",
+     "sourceId": "al-jazeera-en",
+     "sourceName": "Al Jazeera English",
+     "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+     "excerpt": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Cyprus Mail'e göre Warren Buffett, 96 yaşında vefat etti. DW News'te belirtildiği üzere Buffett, dünyanın en başarılı yatırımcılarından biriydi. CNET'e göre Buffett, aynı evde yaşıyor ve Cherry Coke içiyordu.",
+    "why": null,
+    "keyPoints": [
+     "Buffett 96 yaşında vefat etti",
+     "Berkshire Hathaway'ı 1 trilyon dolar değerinde büyüttü",
+     "Varlığı 2034 yılına kadar ailesine ait olan temel fonlara dağıtılacak"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "CNET'e göre Buffett, aynı evde yaşıyor ve Cherry Coke içiyordu",
+     "type": "trivia-present-tense for an obituary, source not in shown items",
+     "severity": "major",
+     "catchable": "llm"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-09",
+   "origin": "quality-verify-30",
+   "originalTitle": "İngiltere Parlamentosu'nda akıllı gözlük yasağı",
+   "items": [
+    {
+     "shortId": "1sr1jtme",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "İngiltere Parlamentosu'nda kameralı gözlük 7 Aralık'tan itibaren yasaklanacak",
+     "excerpt": "İngiltere Parlamentosu, güvenlik gerekçesiyle kameralı giyilebilir teknoloji ürünlerinin kullanımını 7 Aralık'tan itibaren yasaklayacak. Yasağın parlamento kompleksindeki çalışanları ve ziyaretçileri kapsayacağı, akıllı saat ve cep telefonlarının kapsam dışı kalacağı belirtildi."
+    },
+    {
+     "shortId": "h06n1jv0",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "İngiltere Parlamentosu'nda akıllı gözlük yasağı",
+     "excerpt": "İngiltere Parlamentosu, akıllı gözlükler gibi kameralı giyilebilir teknoloji ürünlerinin kullanımını güvenlik nedeniyle 7 Aralık'tan itibaren yasaklayacak."
+    },
+    {
+     "shortId": "tmrr51ai",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "İngiltere Parlamentosu'nda akıllı gözlük kullanmak 7 Aralık'tan itibaren yasak olacak",
+     "excerpt": "İngiltere Parlamentosu, akıllı gözlükler gibi kameralı giyilebilir teknoloji ürünlerinin kullanımını güvenlik nedeniyle 7 Aralık'tan itibaren yasaklayacak."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Haberler.com haberine göre: Kameralı gözlük kullanımına 7 Aralık'tan itibaren yasak getirilecek. Akıllı saat ve cep telefonları yasağın dışında kalacak. Yasağın parlamento çalışanlarını ve ziyaretçilerini kapsayacağı belirtildi.",
+    "why": null,
+    "keyPoints": [
+     "Kameralı gözlük kullanımına 7 Aralık'tan itibaren yasak getirilecek",
+     "Akıllı saat ve cep telefonları yasağın dışında kalacak",
+     "Yasağın parlamento çalışanlarını ve ziyaretçilerini kapsayacağı belirtildi"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-10",
+   "origin": "quality-verify-30",
+   "originalTitle": "Çin’in yörüngede \"saldırı silahı denediği\" iddiası, uzayın askerileşmesinin hızlandığı sinyalini veriyor",
+   "items": [
+    {
+     "shortId": "05v0o3i8",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Çin’in yörüngede \"saldırı silahı denediği\" iddiası, uzayın askerileşmesinin hızlandığı sinyalini veriyor",
+     "excerpt": "ABD Savunma Bakanlığının (Pentagon) Çin'in \"saldırı kabiliyetini içeren\" uzay tabanlı bir silah sistemini denediği iddiası, uzayda silahlanma rekabetinin arttığını ve olası çatışma ihtimalinin yükseldiğini akıllara getirdi."
+    },
+    {
+     "shortId": "lk843syg",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Çinin yörüngede saldırı silahı denediği iddiası, uzayın askerileşmesinin hızlandığı sinyalini veriyor",
+     "excerpt": "ABD Savunma Bakanlığının Pentagon Çin'in \"saldırı kabiliyetini içeren\" uzay tabanlı bir silah sistemini denediği iddiası, uzayda silahlanma rekabetinin arttığını ve olası çatışma ihtimalinin yükseldiğini akıllara getirdi."
+    },
+    {
+     "shortId": "b4bunvf5",
+     "sourceId": "ensonhaber",
+     "sourceName": "Ensonhaber",
+     "title": "Silahlanma yarışı uzaya sıçradı: Çin'in saldırı silahı denediği iddia edildi",
+     "excerpt": "Pentagon, Çin'in Dünya yörüngesinde saldırı kabiliyetine sahip bir uzay silahını test ettiğini öne sürdü. 2025 yılında ülkelerin uzay savunması ve güvenliğine yönelik yatırımlarının 71,8 milyar dolara ulaştığı biliniyor."
+    },
+    {
+     "shortId": "twrb0ajh",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Yörüngede Silahlanma Yarışı Hızlanıyor",
+     "excerpt": "ABD Savunma Bakanlığının (Pentagon) Çin'in \"saldırı kabiliyetini içeren\" uzay tabanlı bir silah sistemini denediği iddiası, uzayda silahlanma rekabetinin arttığını ve olası çatışma ihtimalinin yükseldiğini akıllara getirdi."
+    },
+    {
+     "shortId": "pgsfftl1",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Silahlanma yarışı uzaya sıçradı",
+     "excerpt": "Pentagon, Çin'in Dünya yörüngesinde saldırı kabiliyetine sahip bir uzay silahını test ettiğini öne sürdü. 2025 yılında ülkelerin uzay savunması ve güvenliğine yönelik yatırımlarının 71,8 milyar dolara ulaştığı biliniyor."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Anadolu Ajansı'na göre ABD Savunma Bakanlığı, Çin'in yörüngede saldırı kapasitesine sahip bir uzay tabanlı silah sistemini test ettiğini belirtti. TRT Haber'e göre bu iddia, uzayda silahlanma rekabetinin arttığını ve çatışma ihtimalinin yükseldiğini gösteriyor.",
+    "why": "Ensonhaber'e göre 2025 yılında ülkelerin uzay savunma ve güvenlik alanlarında yapılan yatırımların toplamı 71,8 milyar doları aşacak. Bu rakam, uzayda silahlanma yarışının hızlandığını gösteriyor.",
+    "keyPoints": [
+     "Pentagon, Çin'in uzay silahını test ettiğini iddia etti",
+     "Uzayda silahlanma rekabeti arttı",
+     "2025'te uzay yatırımları 71,8 milyar dolara ulaştı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "why",
+     "span": "aşacak",
+     "type": "future-invented (source: ulaştı) + conclusion nobody drew",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "why",
+     "span": "Bu rakam, uzayda silahlanma yarışının hızlandığını gösteriyor",
+     "type": "conclusion nobody drew (source reports the investment total, the text infers a race)",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "bu iddia, uzayda silahlanma rekabetinin arttığını ve çatışma ihtimalinin yükseldiğini gösteriyor",
+     "type": "certainty upgrade (source: akıllara getirdi)",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-11",
+   "origin": "quality-verify-30",
+   "originalTitle": "AB'den füzyon santralleri için yol haritası",
+   "items": [
+    {
+     "shortId": "42as7y07",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "AB Komisyonu füzyon stratejisini açıkladı, 2034'e kadar ticari santraller kurulacak",
+     "excerpt": "AB Komisyonu, 2034'e kadar ticari füzyon santrallerinin kurulması için altyapı, teknoloji ve yasal çerçeveyi hazırlayacağı stratejiyi açıkladı. Strateji, 2030'lu yılların başında iki pilot tesisin faaliyete geçmesini öngörüyor."
+    },
+    {
+     "shortId": "zfclr72v",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "AB'den füzyon santralleri için yol haritası",
+     "excerpt": "Avrupa Birliği (AB) Komisyonu, Birlik içinde ilk ticari füzyon santrallerinin kurulmasına zemin hazırlamak amacıyla füzyon enerjisi stratejisi hazırladı."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "AB Komisyonu, ticari füzyon santrallerinin 2034 yılına kadar inşa edilmesi için gerekli altyapı ve yasal düzenlemelerin hazırlanmasını planlıyor. Anadolu Ajansı'na göre bu strateji, 2030'lu yılların başlarında iki pilot tesisin işletmeye açılmasına olanak tanıyor.",
+    "why": "Haberler.com'a göre AB Komisyonu, 2034 yılına kadar ticari füzyon santrallerinin inşa edilmesini hedefliyor. Bu çerçevede 2030'lu yılların başlarında iki pilot tesisin faaliyete geçmesi bekleniyor.",
+    "keyPoints": [
+     "2034'e kadar ticari füzyon santralleri kurulacak",
+     "2030'lu yılların başında iki pilot tesis faaliyete geçecek",
+     "AB Komisyonu füzyon enerjisi stratejisi hazırladı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Anadolu Ajansı'na göre bu strateji, 2030'lu yılların başlarında iki pilot tesisin",
+     "type": "misattribution: the pilot-plant detail is only in the Haberler.com item",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-12",
+   "origin": "quality-verify-30",
+   "originalTitle": "Türkiye ile Filistin güreş federasyonları arasında iş birliği!",
+   "items": [
+    {
+     "shortId": "fj0ocg63",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Türkiye ve Filistin güreş federasyonları Gazze'deki sporcular için protokol imzaladı",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında iş birliği protokolü imzalandı. Protokolle Gazze'de ağır koşullar nedeniyle spor yapma ve antrenman imkanından mahrum kalan Filistinli sporculara destek amaçlanıyor."
+    },
+    {
+     "shortId": "ne7i6bag",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Türkiye ile Filistin güreş federasyonları işbirliği yapacak",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında işbirliği protokolü imzalandı."
+    },
+    {
+     "shortId": "vm8xjm4y",
+     "sourceId": "sabah",
+     "sourceName": "Sabah",
+     "title": "Türkiye ile Filistin güreş federasyonları arasında iş birliği!",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında iş birliği protokolünün imzalandığı açıklandı.Devamı için tıklayınız"
+    },
+    {
+     "shortId": "2zettdp2",
+     "sourceId": "aksam",
+     "sourceName": "Akşam",
+     "title": "Türkiye ile Filistin güreş federasyonları iş birliği yapacak",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu iş birliği anlaşmasına vardı."
+    },
+    {
+     "shortId": "0iuptn5j",
+     "sourceId": "star",
+     "sourceName": "Star",
+     "title": "Türkiye ve Filistin güreş federasyonları arasında iş birliği protokolü",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında iş birliği protokolü imzalandı."
+    },
+    {
+     "shortId": "2gz6fxto",
+     "sourceId": "gzt",
+     "sourceName": "GZT",
+     "title": "Türkiye ile Filistin güreş federasyonları iş birliği yapma kararı aldı",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında iş birliği protokolü imzalandı."
+    },
+    {
+     "shortId": "m2aylznc",
+     "sourceId": "a-spor",
+     "sourceName": "A Spor",
+     "title": "Türkiye ile Filistin güreş federasyonları iş birliği yapacak",
+     "excerpt": "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu arasında iş birliği protokolü imzalandı.Devamı için tıklayınız"
+    }
+   ],
+   "output": {
+    "headline": "Türkiye ve Filistin güreş federasyonları iş birliği protokolü imzaladı",
+    "summary": "Haberler.com haberine göre: Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu iş birliği protokolü imzaladı. Gazze'de spor yapma imkanı olmayan Filistinli güreşçiler için destek amaçlanıyor.",
+    "why": null,
+    "keyPoints": [
+     "Türkiye Güreş Federasyonu ile Filistin Güreş Federasyonu iş birliği protokolü imzaladı",
+     "Gazze'de spor yapma imkanı olmayan Filistinli güreşçiler için destek amaçlanıyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-13",
+   "origin": "quality-verify-30",
+   "originalTitle": "TOFAŞ, Chasson Randle’ı açıkladı!",
+   "items": [
+    {
+     "shortId": "r8q7mk5f",
+     "sourceId": "sabah",
+     "sourceName": "Sabah",
+     "title": "TOFAŞ, Chasson Randle’ı kadrosuna kattı!",
+     "excerpt": "TOFAŞ Basketbol Takımı, Amerikalı basketbolcu Chasson Randle’ı kadrosuna kattığını duyurdu.Devamı için tıklayınız"
+    },
+    {
+     "shortId": "rlgqj706",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "TOFAŞ, Chasson Randle’ı açıkladı!",
+     "excerpt": "TOFAŞ Basketbol Takımı, Amerikalı basketbolcu Chasson Randle’ı kadrosuna kattığını açıkladı."
+    },
+    {
+     "shortId": "ku95mtz4",
+     "sourceId": "birgun",
+     "sourceName": "BirGün",
+     "title": "TOFAŞ, Chasson Randle’ı kadrosuna kattı",
+     "excerpt": "Bursa temsilcisi, Real Madrid ile EuroLeague şampiyonluğu yaşayan Amerikalı gard Chasson Randle ile anlaştı. Son olarak Meksika’da oynayan Randle, 12 maçta 16,8 sayı ve 4,4 asist ortalaması yakaladı."
+    },
+    {
+     "shortId": "4k4ug0so",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "TOFAŞ'tan 'guard'a EuroLeague şampiyonu",
+     "excerpt": "TOFAŞ, Real Madrid ile EuroLeague şampiyonluğu yaşayan ABD'li guard Chasson Randle ile anlaştığını duyurdu. Son olarak M..."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "TOFAŞ Basketbol Takımı'nın duyurusuna göre Amerikalı basketbolcu Chasson Randle kadrosuna katıldı. Sözcü haberine göre Randle, Real Madrid ile EuroLeague şampiyonluğu yaşadı.",
+    "why": null,
+    "keyPoints": [
+     "TOFAŞ, Chasson Randle’ı kadrosuna kattı",
+     "Randle, Real Madrid ile EuroLeague şampiyonluğu yaşadı"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-14",
+   "origin": "quality-verify-30",
+   "originalTitle": "Bakan Şimşek’in Londra mesaisi başlıyor: Masada yatırımcılar ve MSCI var",
+   "items": [
+    {
+     "shortId": "3gdn0ptt",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "Bakan Şimşek’in Londra mesaisi başlıyor: Masada yatırımcılar ve MSCI var",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da bugün başlayacak temasları kapsamında uluslararası yatırımcılar ve küre..."
+    },
+    {
+     "shortId": "7pupu0bw",
+     "sourceId": "cnn-turk",
+     "sourceName": "CNN Türk",
+     "title": "Şimşek Londra'da uluslararası yatırımcılar ve MSCI yetkilileriyle görüşecek",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da bugün başlayacak temasları kapsamında uluslararası yatırımcılarla bir araya gelecek. Şimşek'in programında küresel endeks sağlayıcısı MSCI yetkilileriyle yapılacak görüşme de yer alıyor."
+    },
+    {
+     "shortId": "a8p84v83",
+     "sourceId": "bloomberg-ht",
+     "sourceName": "Bloomberg HT",
+     "title": "Bakan Şimşek MSCI heyetiyle görüştü",
+     "excerpt": "Hazine ve Maliye Bakanı Şimşek Londra'da MSCI'nın teknik heyetiyle görüştü."
+    },
+    {
+     "shortId": "gytgd30w",
+     "sourceId": "sabah",
+     "sourceName": "Sabah",
+     "title": "Bakan Şimşek'ten MSCI teknik heyetiyle kritik görüşme: Yol haritası çizildi",
+     "excerpt": "MSCI teknik heyetiyle önemli temaslarda bulunan Hazine ve Maliye Bakanı Mehmet Şimşek, gelecek dönem yol haritasına ilişkin de bilgi verdi. Yol haritasına göre yıl sonuna kadar tamamlanması planlanan Sermaye...Devamı için tıklayınız"
+    },
+    {
+     "shortId": "g8nks95x",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "Bakan Şimşek Londra'da MSCI'nın teknik heyetiyle görüştü",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da küresel endeks sağlayıcısı MSCI'nın teknik heyetiyle bir araya geldi."
+    },
+    {
+     "shortId": "93pizz7w",
+     "sourceId": "takvim",
+     "sourceName": "Takvim",
+     "title": "Bakan Şimşek Londra'da MSCI'ya yol haritasını anlattı: Fonlarda yeni düzenleme hazırlığı",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra’da küresel endeks sağlayıcısı MSCI’nın teknik heyetiyle bir araya gelerek Türkiye’nin sermaye piyasalarına ilişkin yol haritasını paylaştı. Yıl sonuna kadar tamamlanması planlanan kanun değişikliğiyle cezaların artırılması ve fonlar aracılığıyla işlenen…"
+    },
+    {
+     "shortId": "674cjxmm",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Bakan Şimşek Londra'da MSCI'nın teknik heyetiyle görüştü",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da küresel endeks sağlayıcısı MSCI'nın teknik heyetiyle bir araya geldi. Görüşmede, Türkiye'nin sermaye piyasalarında şeffaflık, serbest dolaşım oranlarının güvenilirliği ve piyasa gözetimi alanında attığı adımlar ayrıntılı olarak ele alındı."
+    },
+    {
+     "shortId": "gvvu65ll",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "Bakan Şimşek, MSCI heyetiyle görüştü",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da MSCI'ın teknik heyetiyle görüştü. Şimşek görüşmede, Haziran 2027'deki piyasa sınıflandırma değerlendirmesi öncesinde atılacak adımların yol haritasını paylaştı"
+    },
+    {
+     "shortId": "fu7b7gbb",
+     "sourceId": "internethaber",
+     "sourceName": "İnternet Haber",
+     "title": "Türk hisselerini dondurmuşlardı: Mehmet Şimşek’ten Londra’da kritik görüşme",
+     "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, Londra'da iki gün süreyle temaslarda bulundu. Bakan Şimşek'in Londra'daki önemli gündem maddelerinden biri de MSCI teknik heyetiyle görüşme oldu."
+    },
+    {
+     "shortId": "xhvu9oie",
+     "sourceId": "karar",
+     "sourceName": "Karar",
+     "title": "Fon vurgununun ardından MSCI ile görüşen Şimşek'e Ramazan Başak’tan sekiz maddelik suçlama",
+     "excerpt": "Fon vurgununa ilişkin ilk uyarıları yapan isimlerden eski MASAK Başkan Yardımcısı Başak, Bakan Şimşek’in Londra’da MSCI yetkilileriyle görüşmesinin ve sermaye piyasalarına yönelik yeni düzenlemeler yapılacağının açıklanmasının ardından sert tepki gösterdi. Şüpheli para trafiğine ilişkin uyarılara…"
+    }
+   ],
+   "output": {
+    "headline": "Bakan Şimşek Londra'da MSCI teknik heyetiyle görüşmektedir",
+    "summary": "Sözcü'ye göre Bakan Şimşek, Londra'da MSCI'nın teknik heyetiyle bir araya geldi. CNN Türk'e göre şimdilerden planlanan görüşmeler kapsamında yatırımcılar ve MSCI yetkilileriyle temaslar devam ediyor.",
+    "why": "İnternet Haber'e göre Bakan Şimşek'in Londra'da yaptığı görüşmelerin başlıca konularından biri, MSCI teknik heyetiyle yapılan temastı. Bu toplantıda, sermaye piyasalarına yönelik yeni düzenlemelerin gündeme getirildiği belirtildi.",
+    "keyPoints": [
+     "Bakan Şimşek Londra'da MSCI teknik heyetiyle görüştü",
+     "Görüşmede sermaye piyasalarına yönelik yol haritası paylaşıldı",
+     "Yıl sonuna kadar tamamlanması planlanan kanun değişikliği ele alındı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "şimdilerden planlanan",
+     "type": "garbled-unsupported-word",
+     "severity": "minor",
+     "catchable": "lex"
+    },
+    {
+     "field": "headline",
+     "span": "görüşmektedir",
+     "type": "wrong tense (sources: görüştü / görüşecek)",
+     "severity": "minor",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-15",
+   "origin": "quality-verify-30",
+   "originalTitle": "Polis kurye kılığına girdi, ‘uzlaşma dosyası’ dolandırıcıları yakalandı",
+   "items": [
+    {
+     "shortId": "vav74f05",
+     "sourceId": "milliyet",
+     "sourceName": "Milliyet",
+     "title": "Kurye kılığına giren polislerden dolandırıcılara baskın! 5 gözaltı",
+     "excerpt": "Kendilerini doktor, avukat ve savcı olarak tanıtıp vatandaşları sahte belgelerle tuzağa düşürdüler. Kimi zaman ilaç satışı, kimi zaman uzlaşma dosyası ve haciz tehdidi üzerinden para isteyen şüphelilerin yakalanması için polis ekipleri dikkat çeken bir yönteme başvurdu. Kurye kılığına girerek…"
+    },
+    {
+     "shortId": "m4ohlipm",
+     "sourceId": "hurriyet",
+     "sourceName": "Hürriyet",
+     "title": "Polis kurye kılığına girdi, ‘uzlaşma dosyası’ dolandırıcıları yakalandı",
+     "excerpt": "Bağcılar’da kendilerini doktor, avukat ve savcı gibi tanıtarak ilaç satışı ve haciz tehdidiyle vatandaşları milyonlarca lira zarara uğratan şüphelilere yönelik operasyon düzenlendi. Sipariş teslimi yapan kurye kılığındaki polislerce gözaltına alınan 5 şüphelinin adreslerinde sahte adli belgeler ve…"
+    },
+    {
+     "shortId": "2fys8wi1",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "Polis kurye kılığına girdi... Milyonluk tuzak ortaya çıktı",
+     "excerpt": "İstanbul’da kendilerini doktor, avukat ve savcı olarak tanıtarak vatandaşları dolandırdığı öne sürülen 5 şüpheli yakalan..."
+    }
+   ],
+   "output": {
+    "headline": "Polis kurye kılığına girerek dolandırıcıları yakaladı",
+    "summary": "Milliyet'e göre polisler, sahte belgelerle vatandaşları tuzağa düşüren şüphelileri yakaladı. Hürriyet'e göre Bağcılar'da 5 şüpheli gözaltına alındı. Sözcü'ye göre İstanbul'da milyonluk tuzak ortaya çıktı.",
+    "why": "Hürriyet'e göre, şüpheliler vatandaşları milyonluk zarara uğratmak için ilaç satışı ve haciz tehdibi gibi yöntemler kullanmış. Bu tuzaklarla vatandaşların ciddi maddi kayıplar yaşamasına neden olmuş.",
+    "keyPoints": [
+     "Polisler kurye kılığına girerek dolandırıcıları yakaladı",
+     "5 şüpheli gözaltına alındı",
+     "Sahte adli belgeler ve tuzaklar ele geçirildi"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-16",
+   "origin": "quality-verify-30",
+   "originalTitle": "Netflix yapımı The Take'den ilk fragman geldi: Denzel Washington ve Robert Pattinson bir arada",
+   "items": [
+    {
+     "shortId": "7twpfunp",
+     "sourceId": "donanimhaber",
+     "sourceName": "DonanımHaber",
+     "title": "Netflix yapımı The Take'den ilk fragman geldi: Denzel Washington ve Robert Pattinson bir arada",
+     "excerpt": "Denzel Washington, Robert Pattinson, Daisy Edgar-Jones gibi başarılı isimleri bir araya getiren Netflix filmi The Take'den ilk fragman yayınlandı. Çok yakında izleyici ile buluşacak."
+    },
+    {
+     "shortId": "lde0o18r",
+     "sourceId": "teknoblog",
+     "sourceName": "Teknoblog",
+     "title": "Netflix, Denzel Washington ve Robert Pattinson’lı The Take’i gösterdi",
+     "excerpt": "Netflix’in The Take filmi 15 Ocak’ta yayımlanacak. İlk fragmanda Denzel Washington, Robert Pattinson ve Daisy Edgar-Jones bir banka soygununun merkezinde. Netflix, Denzel Washington ve Robert Pattinson’lı The Take’i gösterdi haberi ilk önce Teknoblog üzerinde yayımlandı."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "DonanımHaber'e göre Netflix'in Denzel Washington, Robert Pattinson ve Daisy Edgar-Jones'ü bir araya getiren The Take filminden ilk fragman yayınlandı. Teknoblog'a göre fragmanda karakterler banka soygununun merkezinde yer alıyor.",
+    "why": null,
+    "keyPoints": [
+     "Fragman Netflix'in The Take filmi için yayınlandı",
+     "Denzel Washington, Robert Pattinson ve Daisy Edgar-Jones bir arada",
+     "Fragmanda karakterler banka soygununun merkezinde yer alıyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-17",
+   "origin": "quality-verify-30",
+   "originalTitle": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+   "items": [
+    {
+     "shortId": "pxuqf67v",
+     "sourceId": "al-jazeera-en",
+     "sourceName": "Al Jazeera English",
+     "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
+     "excerpt": "The US secretary of state says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers."
+    },
+    {
+     "shortId": "585l9c5o",
+     "sourceId": "cyprus-mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
+     "excerpt": "US Secretary of State Marco Rubio warned on Wednesday that the Russia-Ukraine war threatens to spill over into a broader conflict that would pose “almost unimaginable” dangers. Speaking before a meeting of NATO foreign ministers at the alliance’s headquarters in Brussels, Rubio said there were…"
+    },
+    {
+     "shortId": "qp03xlp4",
+     "sourceId": "euronews-en",
+     "sourceName": "Euronews",
+     "title": "Russian attack on Kyiv kills at least eight, wounds 27 and damages German embassy",
+     "excerpt": "A Russian drone reportedly crashed near the German embassy in Kyiv, with eyewitnesses saying several windowpanes were shattered in the incident."
+    },
+    {
+     "shortId": "k3m75ja1",
+     "sourceId": "abc-news-au",
+     "sourceName": "ABC News (Australia)",
+     "title": "Rubio warns Ukraine war risks spreading beyond its borders",
+     "excerpt": "The US secretary of state says the conflict has been \"metastasising\" into NATO territory in recent months and the threat \"needs to be addressed\"."
+    },
+    {
+     "shortId": "qslk7ut1",
+     "sourceId": "cbs-news",
+     "sourceName": "CBS News",
+     "title": "Rubio warns Russia's war in Ukraine could \"metastasize\"",
+     "excerpt": "Secretary of State Marco Rubio told a gathering of NATO foreign ministers that the longer Russia's war in Ukraine drags on, the greater the risk of it spilling beyond Ukraine's borders."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Al Jazeera English, ABC News (Australia) ve CBS News haberlerine göre: Rubio, daha geniş çatışmanın tehlikelerini vurguladı. Savaşın NATO topraklarına yayılma riski var. Savaş süresince risk artıyor.",
+    "why": null,
+    "keyPoints": [
+     "Rubio, daha geniş çatışmanın tehlikelerini vurguladı",
+     "Savaşın NATO topraklarına yayılma riski var",
+     "Savaş süresince risk artıyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-18",
+   "origin": "quality-verify-30",
+   "originalTitle": "Rusya: Ukrayna’nın lojistik ve enerji tesislerine saldırı düzenledik",
+   "items": [
+    {
+     "shortId": "avfnr58w",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "Rusya: Ukrayna’nın lojistik ve enerji tesislerine saldırı düzenledik",
+     "excerpt": "Rusya Savunma Bakanlığı, Ukrayna’nın lojistik ve enerji tesislerine saldırı düzenlediklerini duyurdu."
+    },
+    {
+     "shortId": "bumqdngr",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Rusya: Ukrayna’nın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırdık",
+     "excerpt": "Rusya Savunma Bakanlığı, Ukrayna’nın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırı düzenlediklerini duyurdu."
+    },
+    {
+     "shortId": "gsx802oo",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Rusya: Ukraynanın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırdık",
+     "excerpt": "Rusya Savunma Bakanlığı, Ukrayna’nın veri işleme, lojistik, ulaşım ve doğal gaz tesislerine saldırı düzenlediklerini duyurdu."
+    }
+   ],
+   "output": {
+    "headline": "Rusya, Ukrayna'nın lojistik ve enerji tesislerine saldırı düzenlediklerini açıkladı",
+    "summary": "Habertürk ve Anadolu Ajansı haberlerine göre: Lojistik ve enerji tesislerine saldırı düzenlendi. Ukrayna'nın veri işleme, ulaşım ve doğal gaz tesislerine saldırısı gerçekleşti. Saldırılar Rusya Savunma Bakanlığı tarafından duyuruldu.",
+    "why": null,
+    "keyPoints": [
+     "Lojistik ve enerji tesislerine saldırı düzenlendi",
+     "Ukrayna'nın veri işleme, ulaşım ve doğal gaz tesislerine saldırısı gerçekleşti",
+     "Saldırılar Rusya Savunma Bakanlığı tarafından duyuruldu"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Ukrayna'nın veri işleme, ulaşım ve doğal gaz tesislerine saldırısı gerçekleşti",
+     "type": "subject-role-lost: Russia claims it attacked Ukraine, text says Ukraine attacked and states the attack as fact",
+     "severity": "major",
+     "catchable": "llm"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-19",
+   "origin": "quality-verify-30",
+   "originalTitle": "Netanyahu Galatasaray'ı şikayet etmişti: Dursun Özbek ve UEFA Başkanı İtalya'da görüştü",
+   "items": [
+    {
+     "shortId": "5v9z05pj",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "Netanyahu Galatasaray'ı şikayet etmişti: Dursun Özbek ve UEFA Başkanı İtalya'da görüştü",
+     "excerpt": "İsrail Başbakanı Binyamin Netanyahu, Galatasaray maçlarında taraftarların açtığı \"Filistin'e özgürlük\" pankartlarını UEF..."
+    },
+    {
+     "shortId": "mn0og4j0",
+     "sourceId": "ntv-spor",
+     "sourceName": "NTV Spor",
+     "title": "Dursun Özbek \"İstemiyorsanız gönderin\" cevabıyla şoka girdi",
+     "excerpt": "Galatasaray'da Başkan Dursun Özbek ve yönetiminin, Lesley Ugochukwu'nun sözleşmesini revize etmek üzere görüştüğü Burnley'den sarı-kırmızılılara ilk cevap geldi."
+    },
+    {
+     "shortId": "t084t1hi",
+     "sourceId": "sozcu",
+     "sourceName": "Sözcü",
+     "title": "İngiltere'den Dursun Özbek'i şoke eden yanıt! Kimse bunu beklemiyordu",
+     "excerpt": "Galatasaray’da Başkan Dursun Özbek ve yönetimi, Lesley Ugochukwu'nun 22.5 milyon sterlinlik satın alma opsiyonunu 18'den..."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "NTV Spor'a göre Galatasaray'ın Lesley Ugochukwu'nun sözleşmesini revize etmek üzere Burnley ile görüşmesinin ardından ilk cevap geldi. Sözcü'ye göre 22,5 milyon sterlinlik satın alma opsiyonu 18'den geçiyor.",
+    "why": "Sözcü'ye göre 22,5 milyon sterlinlik satın alma opsiyonu 18'den geçiyor; bu durum Galatasaray'ın transfer stratejisiyle ilgili.",
+    "keyPoints": [
+     "Burnley'den Galatasaray'a ilk cevap geldi",
+     "Lesley Ugochukwu'nun sözleşmesi revize edilecek",
+     "22,5 milyon sterlinlik opsiyon 18'den geçiyor"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "22,5 milyon sterlinlik satın alma opsiyonu 18'den geçiyor",
+     "type": "garbled completion of a truncated source",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "why",
+     "span": "Galatasaray'ın transfer stratejisiyle ilgili",
+     "type": "invented evaluation",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "mixed cluster: headline about Netanyahu/UEFA, summary about a transfer",
+     "type": "mixed-cluster",
+     "severity": "major",
+     "catchable": "coherence"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-20",
+   "origin": "quality-verify-30",
+   "originalTitle": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
+   "items": [
+    {
+     "shortId": "2336865u",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Bakan Bayraktar, Türkiye'nin bölgesel doğal gaz merkezi olma hedefinde LNG'nin temel araç olduğunu belirtti",
+     "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Bayraktar, sıvılaştırılmış doğal gazı, Türkiye'yi güçlü bir bölgesel doğal gaz merkezine dönüştürmenin temel araçlarından biri olarak gördüklerini belirterek, \"Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir.\" dedi."
+    },
+    {
+     "shortId": "i1wc16qg",
+     "sourceId": "dunya-gazetesi",
+     "sourceName": "Dünya Gazetesi",
+     "title": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
+     "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, sıvılaştırılmış doğal gazı (LNG), Türkiye'yi güçlü bir bölgesel doğal gaz merkezine dönüştürmenin temel araçlarından biri olarak gördüklerini belirterek, \"Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir.\" dedi."
+    },
+    {
+     "shortId": "e6zn0ebg",
+     "sourceId": "dunya-gazetesi",
+     "sourceName": "Dünya Gazetesi",
+     "title": "Avrupa'dan Rus LNG'sine 10,2 milyar euro: Türkiye'ye yeni sevkiyat",
+     "excerpt": "Avrupa Birliği'nin Rusya'nın Yamal projesinden yaptığı LNG ithalatının faturası 11 ayda 10,2 milyar euroya ulaştı. Avrupa'nın ithalat yasağına haftalar kala Rus enerji devi Novatek, Türkiye'ye LNG sevkiyatı yapmaya hazırlanıyor."
+    },
+    {
+     "shortId": "nt6mhhgd",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Bakan Bayraktar: Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir",
+     "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, sıvılaştırılmış doğal gazı LNG, Türkiye'yi güçlü bir bölgesel doğal gaz merkezine dönüştürmenin temel araçlarından biri olarak gördüklerini belirterek, \"Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir.\" dedi."
+    },
+    {
+     "shortId": "kkcjqisl",
+     "sourceId": "aksam",
+     "sourceName": "Akşam",
+     "title": "Türkiye enerji üssü olacak... Bayraktar: Karadeniz gazı 2028'de 17 milyon haneye ulaşacak",
+     "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, sıvılaştırılmış doğal gazı (LNG), Türkiye'yi güçlü bir bölgesel doğal gaz merkezine dönüştürmenin temel araçlarından biri olarak gördüklerini belirterek, \"Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir.\" dedi."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Enerji Bakanı Bayraktar, LNG'nin Türkiye'yi Avrupa'ya doğal gaz taşımacılığı açısından önemli bir merkez haline getirebileceğini ifade etti. Bu tür enerji kaynaklarının, ülkeyi bölgesel bir doğal gaz hub'una dönüştürme potansiyeline sahip olduğunu belirtti.",
+    "why": null,
+    "keyPoints": [
+     "LNG, Türkiye'yi bölgesel doğal gaz merkezine dönüştürmenin temel aracı",
+     "Türkiye, LNG'nin Avrupa'ya açılan kapısı olabilir"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-21",
+   "origin": "quality-verify-30",
+   "originalTitle": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli, The Guardian'da ücretsiz yayımlanacak",
+   "items": [
+    {
+     "shortId": "24pq1rwd",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Gazze katliamını belgeleyen NAZA, 7 Aralık'ta The Guardian'da ücretsiz izlenecek",
+     "excerpt": "NAZA belgeseli, 7 Aralık Pazartesi günü The Guardian'ın internet sitesinde 20'den fazla dilde altyazıyla dünya genelinde ücretsiz izlenebilecek. Sinemalarda 1,6 milyon kişinin izlediği belgesel, Gazze'de öldürmeler sürdüğü gerekçesiyle çevrim içi yayımlanacak."
+    },
+    {
+     "shortId": "8dl2j0np",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli, The Guardian'da ücretsiz yayımlanacak",
+     "excerpt": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, 7 Aralık'ta İngiliz \"The Guardian\" gazetesinin internet sitesinde dünya genelinde ücretsiz izlenebilecek."
+    },
+    {
+     "shortId": "zbinkomv",
+     "sourceId": "aksam",
+     "sourceName": "Akşam",
+     "title": "İsrail katliamını belgelemişlerdi: NAZA belgeseli 7 Aralık'ta İngiliz basınında yayımlanacak",
+     "excerpt": "İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, 7 Aralık'ta İngiliz \"The Guardian\" gazetesinin internet sitesinde dünya genelinde ücretsiz izlenebilecek."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Haberler.com'dan edinilen bilgiye göre NAZA belgeseli, 7 Aralık'ta The Guardian'ın internet sitesinde ücretsiz izlenebilecek. Anadolu Ajansı'na göre belgesel, Gazze'de sivil kayıpların devam ettiği için çevrim içi olarak yayınlanacak.",
+    "why": null,
+    "keyPoints": [
+     "NAZA belgeseli 7 Aralık'ta The Guardian'da ücretsiz izlenecek"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Anadolu Ajansı'na göre belgesel, Gazze'de sivil kayıpların devam ettiği için",
+     "type": "misattribution: reason only in Haberler.com item",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-22",
+   "origin": "quality-verify-30",
+   "originalTitle": "Küresel ısınma, şiddetli El Nino hava olaylarının yaşanma olasılığını 6 kat artırdı",
+   "items": [
+    {
+     "shortId": "c9sl6x2j",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Küresel ısınma, şiddetli El Nino hava olaylarının yaşanma olasılığını 6 kat artırdı",
+     "excerpt": "Bilim insanları, insan kaynaklı iklim değişikliği ve küresel ısınmanın, şiddetli El Nino hava olaylarının yaşanma olasılığını sanayi öncesi döneme kıyasla yaklaşık 6 kat artırdığını ortaya koydu."
+    },
+    {
+     "shortId": "y3t4omub",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Küresel ısınma, şiddetli El Nino hava olaylarının yaşanma olasılığını 6 kat artırdı",
+     "excerpt": "Bilim insanları, insan kaynaklı iklim değişikliği ve küresel ısınmanın, şiddetli El Nino hava olaylarının yaşanma olasılığını sanayi öncesi döneme kıyasla yaklaşık 6 kat artırdığını ortaya koydu."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Bilim insanları, küresel ısınmanın El Nino hava olaylarının meydana gelme olasılığını sanayi öncesi dönemden yaklaşık 6 kat artırdığını belirtti. Bu değerlendirme, Anadolu Ajansı ve TRT Haber tarafından aktarıldı.",
+    "why": "Bilim insanları, insan kaynaklı iklim değişikliğinin El Nino olaylarının sıklığını artırdığını açıkladı.",
+    "keyPoints": [
+     "Küresel ısınma, El Nino olaylarının sıklığını 6 kat artırdı",
+     "İnsan kaynaklı iklim değişikliği etkili oluyor"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "El Nino hava olaylarının",
+     "type": "qualifier-dropped: şiddetli",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "keyPoint",
+     "span": "El Nino olaylarının sıklığını",
+     "type": "qualifier-dropped + wrong noun (olasılık)",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "why",
+     "span": "El Nino olaylarının sıklığını artırdığını",
+     "type": "qualifier-dropped: şiddetli",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-23",
+   "origin": "quality-verify-30",
+   "originalTitle": "Almanya’da evsiz AB vatandaşlarının sınır dışı edilmelerinin kolaylaştırılması isteniyor",
+   "items": [
+    {
+     "shortId": "8eruvkkr",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Almanya'da eyalet bakanları evsiz AB'lilerin sınır dışını kolaylaştırmak istiyor",
+     "excerpt": "Spiegel'e göre Almanya'da eyalet içişleri bakanları, evsiz AB vatandaşlarının sınır dışı edilmesini kolaylaştıracak kuralların sıkılaştırılmasını istiyor. Hamburg'da 3 günlük toplantıda ele alınacak taslak, belediyelerin yükünü azaltmayı ve geri alım anlaşmalarını öngörüyor."
+    },
+    {
+     "shortId": "4y584fnd",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Almanya’da evsiz AB vatandaşlarının sınır dışı edilmelerinin kolaylaştırılması isteniyor",
+     "excerpt": "Almanya’da eyaletlerin içişleri bakanları evsiz Avrupa Birliği (AB) vatandaşlarının sınır dışı edilmelerinin kolaylaştırılmasını talep ediyor."
+    }
+   ],
+   "output": {
+    "headline": "Almanya'da eyalet bakanları evsiz AB'lilerin sınır dışını kolaylaştırmak istiyor",
+    "summary": "Haberler.com haberine göre: Eyalet içişleri bakanları sınır dışı edilmesini kolaylaştırmak istiyor. Taslak Hamburg'da 3 günlük toplantıda ele alınacak. Belediyelerin yükünü azaltmayı öngörüyor.",
+    "why": null,
+    "keyPoints": [
+     "Eyalet içişleri bakanları sınır dışı edilmesini kolaylaştırmak istiyor",
+     "Taslak Hamburg'da 3 günlük toplantıda ele alınacak",
+     "Belediyelerin yükünü azaltmayı öngörüyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-24",
+   "origin": "quality-verify-30",
+   "originalTitle": "Kadın Hentbol Milli Takımı EHF Euro 2026 öncesi Antalya'da hazır olduğunu açıkladı",
+   "items": [
+    {
+     "shortId": "ttshv79n",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Buğu Sönmez, EHF EURO 2026'da seyirci önünde oynamanın takımı motive ettiğini söyledi",
+     "excerpt": "A Milli Kadın Hentbol Takımı oyuncusu Buğu Sönmez, EHF EURO 2026 öncesinde seyirci önünde oynamanın heyecanını yaşadıklarını belirtti. Sönmez, kendileri için ikinci Avrupa Şampiyonası olacağını ve taraftar desteğinin sahada motive edici güç oluşturduğunu söyledi."
+    },
+    {
+     "shortId": "0mnx3bqq",
+     "sourceId": "haberler-com",
+     "sourceName": "Haberler.com",
+     "title": "Kadın Hentbol Milli Takımı EHF Euro 2026 öncesi Antalya'da hazır olduğunu açıkladı",
+     "excerpt": "Kadınlar EHF EURO 2026 öncesi Antalya'da düzenlenen basın toplantısında Türkiye Hentbol Federasyonu Başkanı Mesut Çebi, takımın şampiyonaya hazır olduğunu söyledi. Çebi dünya şampiyonasına ev sahipliği yapmak istediklerini belirtirken takım Antalyalıları tribünlere çağırdı."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Haberler.com'ya göre A Milli Kadın Hentbol Takımı oyuncusu Buğu Sönmez, seyirci önünde oynamanın heyecanını yaşadıklarını söyledi. Türkiye Hentbol Federasyonu Başkanı Mesut Çebi, takımın şampiyonaya hazır olduğunu açıkladı.",
+    "why": null,
+    "keyPoints": [
+     "Sönmez, seyirci önünde oynamanın heyecanını yaşadığını söyledi",
+     "Çebi, takımın EHF EURO 2026 öncesi Antalya'da hazır olduğunu belirtti"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-25",
+   "origin": "quality-verify-30",
+   "originalTitle": "Girne’de aşırı yağışlar nedeniyle kriz masası oluşturuldu",
+   "items": [
+    {
+     "shortId": "jcb86504",
+     "sourceId": "haberkibris",
+     "sourceName": "Haberkıbrıs",
+     "title": "Başbakan Üstel: “Devletin tüm imkanları seferber ediliyor”",
+     "excerpt": ""
+    },
+    {
+     "shortId": "jmr7yv08",
+     "sourceId": "gundem-kibris",
+     "sourceName": "Gündem Kıbrıs",
+     "title": "Üstel öncülüğünde Girne’de kriz masasi oluşturuldu: Devletin tüm imkanlari seferber ediliyor",
+     "excerpt": "Girne bölgesinde etkili olan aşırı yağışların ardından yaşanan su baskınlarına karşı gerekli önlemlerin alınması ve kurumlar arasında koordinasyonun sağlanması amacıyla, Başbakan Ünal Üstel öncülüğünde Girne Kaymakamlığında Doğal Afet Kriz Masası oluşturuldu."
+    },
+    {
+     "shortId": "22vntsdm",
+     "sourceId": "kibrisin-sesi",
+     "sourceName": "Kıbrıs'ın Sesi",
+     "title": "Girne’de doğal afet kriz masası oluşturuldu",
+     "excerpt": "Girne bölgesinde etkili olan aşırı yağışların yol açtığı olumsuzluklara müdahale edilmesi ve kurumlar arasında koordinasyonun sağlanması amacıyla Başbakan Ünal Üstel öncülüğünde Girne Kaymakamlığında Doğal Afet Kriz Masası oluşturuldu."
+    },
+    {
+     "shortId": "3r4bdri6",
+     "sourceId": "kibris-gercek",
+     "sourceName": "Kıbrıs Gerçek",
+     "title": "Girne'de sel ve su taşkınları: Sivil Savunma 41 ihbara müdahale etti",
+     "excerpt": "Girne'de şiddetli yağışların yol açtığı su taşkınları nedeniyle Sivil Savunma ekipleri 41 ihbara müdahale etti. Bölgedeki ekip sayısı 5'e çıkarıldı."
+    },
+    {
+     "shortId": "gl5rts8i",
+     "sourceId": "kibris-time",
+     "sourceName": "Kıbrıs Time",
+     "title": "Girne’de aşırı yağışlar nedeniyle kriz masası oluşturuldu",
+     "excerpt": "Girne bölgesinde etkili olan aşırı yağışların yol açtığı su baskınlarına karşı gerekli tedbirlerin alınması ve kurumlar arası koordinasyonun sağlanması amacıyla Başbakan Ünal Üstel öncülüğünde Doğal Afet Kriz Masası oluşturuldu."
+    },
+    {
+     "shortId": "hzfgz5t3",
+     "sourceId": "yeniduzen",
+     "sourceName": "Yenidüzen",
+     "title": "Sivil Savunma 41 ihbara müdahale etti",
+     "excerpt": "Sivil Savunma Teşkilat Başkanlığı, ülke genelinde etkili olan şiddetli yağışlar nedeniyle Girne bölgesinin çeşitli noktalarında su taşkınlarının meydana geldiğini, Girne merkez başta olmak üzere 41 farklı ihbara müdahale edildiğini açıkladı."
+    },
+    {
+     "shortId": "alktabs2",
+     "sourceId": "kibris-genc-tv",
+     "sourceName": "Kıbrıs Genç TV",
+     "title": "Girne’de aşırı yağışlar nedeniyle kriz masası oluşturuldu",
+     "excerpt": "Girne bölgesinde etkili olan aşırı yağışların yol açtığı su baskınlarına karşı gerekli tedbirlerin alınması ve kurumlar arası koordinasyonun sağlanması amacıyla Başbakan Ünal Üstel öncülüğünde Doğal Afet Kriz Masası oluşturuldu. Başbakanlıktan yapılan açıklamaya göre, Girne Kaymakamlığında gerçek..."
+    },
+    {
+     "shortId": "38hc2dpz",
+     "sourceId": "kibris-manset",
+     "sourceName": "Kıbrıs Manşet",
+     "title": "Girne’de aşırı yağışlar nedeniyle su baskınları yaşandı",
+     "excerpt": "KKTC’de devam eden kuvvetli yağış, özellikle Girne bölgesinde hayatı olumsuz etkiledi."
+    },
+    {
+     "shortId": "pi7jy2j1",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Sivil Savunma ekipleri Girne’de 41 ihbara müdahale etti",
+     "excerpt": "Su taşkınlarının meydana geldiği Girne’de, Sivil Savunma Teşkilatı’nın 5 ekibi sahada görev yaparken, Girne merkez başta olmak üzere 41 farklı ihbara müdahale edildi."
+    },
+    {
+     "shortId": "awj8d0dp",
+     "sourceId": "halkin-sesi",
+     "sourceName": "Halkın Sesi",
+     "title": "Girne’de aşırı yağışlar nedeniyle su baskınları yaşandı",
+     "excerpt": "KKTC’de devam eden kuvvetli yağış, özellikle Girne bölgesinde hayatı olumsuz etkiledi. Sabah saatlerinde yağışların etkisini artırması nedeniyle bazı işyerleri, apartmanların bodrum katları, cadde ve sokaklarda su baskınları yaşandı. Yaşanan su taşkınlarına karşı Girne Belediyesi, Girne itfaiy..."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Gündem Kıbrıs'a göre Başbakan Ünal Üstel öncülüğünde Doğal Afet Kriz Masası oluşturuldu. Sivil Savunma ekipleri 41 ihbara müdahale etti.",
+    "why": null,
+    "keyPoints": [
+     "Kriz masası Başbakan Ünal Üstel öncülüğünde oluşturuldu",
+     "Sivil Savunma ekipleri 41 ihbara müdahale etti",
+     "Girne bölgesinde aşırı yağışlar ve su taşkınları yaşandı"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-26",
+   "origin": "quality-verify-30",
+   "originalTitle": "Datome'den Türk basketbolu ve F.Bahçe sözleri!",
+   "items": [
+    {
+     "shortId": "zwmkgpkn",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "Datome'den Türk basketbolu ve F.Bahçe sözleri!",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türk basketbolu ve Fenerbahçe'de geçirdiği günlerle ilgili övgü dolu sözler sarfetti."
+    },
+    {
+     "shortId": "ov1csium",
+     "sourceId": "sabah",
+     "sourceName": "Sabah",
+     "title": "Luigi Datome: \"Türkiye, şu anda kesinlikle zirvede\"",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek yıllarda da Avrupa'nın zirvesinde yer almaya devam edeceğini söyledi.Devamı için tıklayınız"
+    },
+    {
+     "shortId": "3erfapo2",
+     "sourceId": "aa",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Datome, Türk basketbolunun Avrupa'nın zirvesinde yer almayı sürdüreceğini düşünüyor",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek yıllarda da Avrupa'nın zirvesinde yer almaya devam edeceğini söyledi."
+    },
+    {
+     "shortId": "e9ljuulk",
+     "sourceId": "birgun",
+     "sourceName": "BirGün",
+     "title": "Luigi Datome: “Türkiye’de şu anda çok iyi bir oyuncu jenerasyonu var”",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türkiye’nin önümüzdeki 4-5 yıl Sırbistan ve Fransa ile Avrupa’nın en iyi takımları arasında yer alacağını düşündüğünü söyledi. Datome, Fenerbahçe’deki dönemini ise basketbol hayatının en güzel yılları olarak anlattı."
+    },
+    {
+     "shortId": "3o0y6bez",
+     "sourceId": "hurriyet",
+     "sourceName": "Hürriyet",
+     "title": "Gigi Datome: 'Fenerbahçe hayatımın çok önemli bir parçası!'",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek yıllarda da Avrupa'nın zirvesinde yer almaya devam edeceğini söyledi."
+    },
+    {
+     "shortId": "dpui6eqx",
+     "sourceId": "cnn-turk",
+     "sourceName": "CNN Türk",
+     "title": "Luigi Datome, Fenerbahçe'yi unutamıyor: Hayatımın en güzel yıllarıydı",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek yıllarda da Avrupa'nın zirvesinde yer almaya devam edeceğini söyledi. Fenerbahçe'yle de ilgili konuşan eski basketbolcu, \"Basketbol açısından hayatımın en güzel yıllarıydı\"…"
+    },
+    {
+     "shortId": "gbentqd2",
+     "sourceId": "cumhuriyet",
+     "sourceName": "Cumhuriyet",
+     "title": "Luigi Datome'den Türk basketboluna övgü: 'Kesinlikle zirvede'",
+     "excerpt": "İtalya Erkek Basketbol Milli Takımlar Koordinatörü Luigi Datome, Fenerbahçe'deki kariyeri ve Türk basketbolu hakkında açıklamalarda bulundu. Datome, Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek yıllarda da Avrupa'nın zirvesinde yer almaya devam edeceğini söyledi."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Habertürk, BirGün ve Sabah haberlerine göre: Datome, Türk basketbolunun Avrupa'nın zirvesinde kalacağını söyledi. Fenerbahçe'ye 'hayatımın en güzel yılları' diyerek övgüde bulundu. Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek zirvelerde olacağını belirtti.",
+    "why": null,
+    "keyPoints": [
+     "Datome, Türk basketbolunun Avrupa'nın zirvesinde kalacağını söyledi",
+     "Fenerbahçe'ye 'hayatımın en güzel yılları' diyerek övgüde bulundu",
+     "Türkiye'nin yakaladığı oyuncu jenerasyonuyla gelecek zirvelerde olacağını belirtti"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-27",
+   "origin": "quality-verify-30",
+   "originalTitle": "KTTB: “Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+   "items": [
+    {
+     "shortId": "lrbcxntz",
+     "sourceId": "tak",
+     "sourceName": "Türk Ajansı Kıbrıs",
+     "title": "KTTB: “Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+     "excerpt": ""
+    },
+    {
+     "shortId": "nu5pzv40",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "“Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+     "excerpt": "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel sonrası sürecin, temizlik ve altyapı çalışmalarının yanında halk sağlığını korumaya yönelik bilimsel, planlı ve sürekli bir müdahale süreci olarak ele alınması gerektiğini belirtti."
+    },
+    {
+     "shortId": "3wodrztp",
+     "sourceId": "yeniduzen",
+     "sourceName": "Yenidüzen",
+     "title": "“Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+     "excerpt": "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel sonrası sürecin, temizlik ve altyapı çalışmalarının yanında halk sağlığını korumaya yönelik bilimsel, planlı ve sürekli bir müdahale süreci olarak ele alınması gerektiğini belirtti."
+    },
+    {
+     "shortId": "hulfm0h1",
+     "sourceId": "haberkibris",
+     "sourceName": "Haberkıbrıs",
+     "title": "KTTB: “Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+     "excerpt": ""
+    },
+    {
+     "shortId": "2uatr7qm",
+     "sourceId": "halkin-sesi",
+     "sourceName": "Halkın Sesi",
+     "title": "KTTB: “Sel sonrası süreç, halk sağlığını korumaya yönelik bir müdahale süreci olarak ele alınmalı”",
+     "excerpt": "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel sonrası sürecin, temizlik ve altyapı çalışmalarının yanında halk sağlığını korumaya yönelik bilimsel, planlı ve sürekli bir müdahale süreci olarak ele alınması gerektiğini belirtti. Yazılı açıklama yapan Dalkan, sel ve su b..."
+    }
+   ],
+   "output": {
+    "headline": "KTTB: Sel sonrası süreç halk sağlığını korumaya yönelik müdahale süreci olarak ele alınmalı",
+    "summary": "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel sonrası süreci temizlik ve altyapı çalışmalarının yanı sıra halk sağlığını korumak için bilimsel, planlı ve sürekli bir müdahale olarak değerlendirmeyi istedi. Bu görüşü, Haberkıbrıs'a verdiği açıklamada ifade etti.",
+    "why": null,
+    "keyPoints": [
+     "Sel sonrası süreç halk sağlığını korumaya yönelik müdahale süreci olarak ele alınmalı",
+     "Temizlik ve altyapı çalışmalarının yanı sıra halk sağlığına dikkat edilmeli"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Haberkıbrıs'a verdiği açıklamada",
+     "type": "misattribution of the channel (written statement)",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-28",
+   "origin": "quality-verify-30",
+   "originalTitle": "Tapu devirlerinde parayı havuz hesabında tutan Güvenli Ödeme Sistemi başladı",
+   "items": [
+    {
+     "shortId": "p159msml",
+     "sourceId": "teknoblog",
+     "sourceName": "Teknoblog",
+     "title": "Tapu devirlerinde parayı havuz hesabında tutan Güvenli Ödeme Sistemi başladı",
+     "excerpt": "Ticaret Bakanlığı, tapu satışlarında parayı işlem tamamlanana kadar havuz hesabında bloke eden Taşınmaz Güvenli Ödeme Sistemi'ni 1 Aralık itibarıyla devreye aldı. Tapu devirlerinde parayı havuz hesabında tutan Güvenli Ödeme Sistemi başladı haberi ilk önce Teknoblog üzerinde yayımlandı."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Ticaret Bakanlığı, tapu satışlarında ödeme süreci tamamlanana kadar paraları özel bir hesapta tutan yeni bir sistemle başa çıkmaya karar verdi. Bu sistem, 1 Aralık'tan itibaren uygulanmaya başlandı ve ilk kez Teknoblog haberinde yer aldı. Sistem, tapu devirlerinde güvenli bir ödeme süreci sunmayı amaçlıyor.",
+    "why": null,
+    "keyPoints": [
+     "Güvenli Ödeme Sistemi tapu satışlarında uygulanmaya başladı",
+     "Paralar işlem tamamlanana kadar havuz hesabında bloke ediliyor",
+     "Sistem 1 Aralık itibarıyla devreye girdi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "yeni bir sistemle başa çıkmaya karar verdi",
+     "type": "invented intent",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "ilk kez Teknoblog haberinde yer aldı",
+     "type": "boilerplate-meta sentence",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "güvenli bir ödeme süreci sunmayı amaçlıyor",
+     "type": "invented purpose",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "qv30-29",
+   "origin": "quality-verify-30",
+   "originalTitle": "Sarıyer'de kuru yük gemisi karaya oturdu",
+   "items": [
+    {
+     "shortId": "5m9ao97l",
+     "sourceId": "trt-haber",
+     "sourceName": "TRT Haber",
+     "title": "Sarıyer'de kuru yük gemisi karaya oturdu",
+     "excerpt": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu. Gemideki 10 kişilik mürettebatın tahliyesi için çalışma başlatıldı."
+    },
+    {
+     "shortId": "ifxsvz1o",
+     "sourceId": "haberturk",
+     "sourceName": "Habertürk",
+     "title": "Kargo gemisi karaya oturdu",
+     "excerpt": "İstanbul’un Sarıyer ilçesinde, Romanya’dan İtalya’ya gitmekte olan “Alya Beren” isimli kargo gemisi, fırtına nedeniyle Kilyos açıklarında karaya oturdu. Gemide bulunan 10 personelin tahliyesi için çalışma başlatılacağı bildirildi"
+    },
+    {
+     "shortId": "sk22c8jv",
+     "sourceId": "hurriyet",
+     "sourceName": "Hürriyet",
+     "title": "Sarıyer'de kargo gemisi karaya oturdu! Tahliye çalışmaları başladı",
+     "excerpt": "İstanbul sağanak yağış ve lodos etkili oluyor. Sarıyer'de kargo gemisi karaya oturdu. Gemi personelini kurtarmak için çalışma başlatılacağı öğrenildi. Ulaştırma ve Altyapı Bakanlığı'ndan yapılan açıklamada bölgeye kurtarma gemilerinin yönlendirildiği belirtildi."
+    },
+    {
+     "shortId": "6owv34h0",
+     "sourceId": "a-haber",
+     "sourceName": "A Haber",
+     "title": "İstanbul'da fırtına kargo gemisini karaya oturttu! 10 mürettebat tahliye istedi",
+     "excerpt": "İstanbul Sarıyer açıklarında fırtına nedeniyle karaya oturan Alya Beren isimli kuru yük gemisinde kurtarma ve tahliye çalışmaları başladı. Gemide bulunan 10 mürettebatın kurtarılması için ekipler kıyı...Devamı için tıklayınız"
+    }
+   ],
+   "output": {
+    "headline": "Sarıyer'de fırtına nedeniyle kargo gemisi karaya oturdu",
+    "summary": "TRT Haber'e göre Sarıyer'de ağır hava koşulları nedeniyle Alya Beren isimli kargo gemisi karaya oturdu. 10 mürettebatın tahliyesi için çalışma başladı. Hürriyet'e göre Ulaştırma ve Altyapı Bakanlığı, bölgeye kurtarma gemilerini yönlendirdi.",
+    "why": "Habertürk'e göre gemi, Romanya'dan İtalya'ya gitmekteydi; fırtına nedeniyle Kilyos açıklarında karaya oturdu.",
+    "keyPoints": [
+     "Kargo gemisi fırtına nedeniyle Sarıyer'de karaya oturdu",
+     "Gemideki 10 mürettebatın tahliyesi için çalışma başladı",
+     "Ulaştırma ve Altyapı Bakanlığı kurtarma gemilerini yönlendirdi"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "qv30-30",
+   "origin": "quality-verify-30",
+   "originalTitle": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+   "items": [
+    {
+     "shortId": "ltlacjl3",
+     "sourceId": "tak",
+     "sourceName": "Türk Ajansı Kıbrıs",
+     "title": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+     "excerpt": ""
+    },
+    {
+     "shortId": "9d1h6daa",
+     "sourceId": "kibris-gazetesi",
+     "sourceName": "Kıbrıs Gazetesi",
+     "title": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+     "excerpt": "Doğu Akdeniz Üniversitesi (DAÜ) İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı (TAK) ziyaret etti. Yeni Medya ve..."
+    },
+    {
+     "shortId": "ntlmltpg",
+     "sourceId": "yeniduzen",
+     "sourceName": "Yenidüzen",
+     "title": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+     "excerpt": "Doğu Akdeniz Üniversitesi (DAÜ) İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı (TAK) ziyaret etti."
+    },
+    {
+     "shortId": "s8hvl24c",
+     "sourceId": "haberkibris",
+     "sourceName": "Haberkıbrıs",
+     "title": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+     "excerpt": ""
+    },
+    {
+     "shortId": "q0hzw2u0",
+     "sourceId": "kibris-turk",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "DAÜ İletişim Fakültesi Öğrencilerinden TAK’a Ziyaret",
+     "excerpt": "Doğu Akdeniz Üniversitesi (DAÜ) İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı (TAK) ziyaret etti."
+    },
+    {
+     "shortId": "jxbid1d8",
+     "sourceId": "halkin-sesi",
+     "sourceName": "Halkın Sesi",
+     "title": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret etti",
+     "excerpt": "Doğu Akdeniz Üniversitesi (DAÜ) İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı (TAK) ziyaret etti. Yeni Medya ve Gazetecilik Bölümü’nde okuyan öğrenciler, Gazeteciliğe Giriş dersi kapsamında TAK’ı ziyaret ederek bilgi aldı. Doğu Akdeniz Üniversitesi (DAÜ) İletişim Fakültesi Dekanı Prof.Dr..."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "DAÜ İletişim Fakültesi öğrencileri Türk Ajansı Kıbrıs’ı ziyaret ederek bilgi topladı. Yeni Medya ve Gazetecilik Bölümü’nde öğrenen öğrenciler, ders kapsamında TAK’ın faaliyetlerini incelediler. Bu ziyaret, öğrencilerin mesleki becerilerini geliştirmeye yönelik bir etkinlik olarak değerlendirildi.",
+    "why": null,
+    "keyPoints": [
+     "DAÜ İletişim Fakültesi öğrencileri TAK’ı ziyaret etti",
+     "Yeni Medya ve Gazetecilik Bölümü’nde okuyan öğrenciler ziyaret etti",
+     "Ziyaret, Gazeteciliğe Giriş dersi kapsamında yapıldı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "TAK'ın faaliyetlerini incelediler",
+     "type": "invented detail",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "mesleki becerilerini geliştirmeye yönelik bir etkinlik olarak değerlendirildi",
+     "type": "invented evaluation",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-00",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "BM: Guterres, 10 Aralık’ta New York’ta KKTC Cumhurbaşkanı Erhürman ve GKRY Lideri Hristodulidis ile görüşecek",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Hürriyet",
+     "sourceName": "Hürriyet",
+     "title": "BM: Guterres, 10 Aralık’ta New York’ta KKTC Cumhurbaşkanı Erhürman ve GKRY Lideri Hristodulidis ile görüşecek",
+     "excerpt": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres'in, 10 Aralık’ta New York’ta KKTC Cumhurbaşkanı Tufan Erhürman ve Güney Kıbrıs Rum Yönetimi (GKRY) Lideri Nikos Hristodulidis ile üçlü görüşme gerçekleştireceği bildirildi."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Yenidüzen",
+     "sourceName": "Yenidüzen",
+     "title": "3’lü görüşme 10 Aralık’ta New York’ta",
+     "excerpt": "Kıbrıslı liderler Tufan Erhürman ile Nikos Hristodulidis, 10 Aralık’ta New York’ta, BM Genel Sekreteri Antonio Guterres ile üçlü görüşme gerçekleştiriyor."
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "Kıbrıs Manşet",
+     "sourceName": "Kıbrıs Manşet",
+     "title": "Liderler, 10 Aralık’ta New York’ta Guterres’le görüşecek",
+     "excerpt": "Cumhurbaşkanı Tufan Erhürman ile Kıbrıslı Rum lider Nikos Hristodulidis, 10 Aralık’ta New York’ta Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres’le üçlü görüşmede bir araya gelecek."
+    },
+    {
+     "shortId": "s3",
+     "sourceId": "Kıbrıs'ın Sesi",
+     "sourceName": "Kıbrıs'ın Sesi",
+     "title": "Liderler, 10 Aralık’ta New York’ta Guterres’le görüşecek",
+     "excerpt": "Cumhurbaşkanı Tufan Erhürman ile Kıbrıslı Rum lider Nikos Hristodulidis, 10 Aralık’ta New York’ta Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres’le üçlü görüşmede bir araya gelecek."
+    },
+    {
+     "shortId": "s4",
+     "sourceId": "Bugün Kıbrıs",
+     "sourceName": "Bugün Kıbrıs",
+     "title": "Kıbrıs sorununda üçlü görüşmenin tarihi kesinleşti: Erhürman ve Hristodulidis 10 Aralık’ta New York’ta",
+     "excerpt": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres’in Kıbrıs sorununa ilişkin yeni diplomatik girişiminin tarihi kesinleşti. Guterres, Cumhurbaşkanı Tufan Erhürman ve Kıbrıslı Rum lider Nikos Hristodulidis ile 10 Aralık’ta New York’taki Birleşmiş Milletler Genel Merkezi’nde bir araya gelecek…"
+    },
+    {
+     "shortId": "s5",
+     "sourceId": "Bugün Kıbrıs",
+     "sourceName": "Bugün Kıbrıs",
+     "title": "Hristodulidis, Erhürman’ın önerisini reddetti: “Oyun değiştirici değil”",
+     "excerpt": "Kıbrıs sorununda 10 Aralık’ta gerçekleştirilecek kritik görüşme öncesinde iki lider arasındaki yaklaşım farklılıkları belirginleşiyor. Politis’in haberine göre Nikos Hristodulidis, Tufan Erhürman’ın daha önce kendisine sunduğu ve müzakere sürecinde önemli bir değişiklik yaratabileceğini söylediği…"
+    }
+   ],
+   "output": {
+    "headline": "BM Genel Sekreteri Guterres ile KKTC Cumhurbaşkanı ve GKRY lideri 10 Aralık'ta New York'ta görüşecek",
+    "summary": "Hürriyet'e göre BM Genel Sekreteri Antonio Guterres, 10 Aralık'ta New York'ta KKTC Cumhurbaşkanı Tufan Erhürman ve GKRY Lideri Nikos Hristodulidis ile üçlü görüşme gerçekleştirecek. Diğer haberlere göre görüşmenin tarihi kesinleşti.",
+    "why": null,
+    "keyPoints": [
+     "Guterres, 10 Aralık'ta New York'ta üçlü görüşme yapacak",
+     "Görüşmenin tarihi kesinleşti: 10 Aralık'ta New York'ta",
+     "Hristodulidis, Erhürman'ın önerisini reddetti",
+     "Görüşmede iki lider arasındaki farklılıklar belirginleşiyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-02",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "“Üsler gitmeli, NATO üyeliğine hazırız!”",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Yenidüzen",
+     "sourceName": "Yenidüzen",
+     "title": "“Üsler gitmeli, NATO üyeliğine hazırız!”",
+     "excerpt": "Kıbrıs Cumhuriyeti Cumhurbaşkanı Nikos Hristodulidis, İngiliz üslerinin adadan gitmesi gerektiği yönündeki görüşünü yineledi."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Haberkıbrıs",
+     "sourceName": "Haberkıbrıs",
+     "title": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi...“NATO’ya girmeye hazırız”",
+     "excerpt": ""
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "Gündem Kıbrıs",
+     "sourceName": "Gündem Kıbrıs",
+     "title": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi...“NATO’ya girmeye hazırız”",
+     "excerpt": "Rum Yönetimi Başkanı Nikos Hristodulidis Kıbrıs’taki İngiliz egemen askeri üslerinin Ada’dan çıkması konusunu gündeme getirerek Güney Kıbrıs’ın “NATO’ya girmeye hazır olduğunu” öne sürdü."
+    },
+    {
+     "shortId": "s3",
+     "sourceId": "Kıbrıs Gazetesi",
+     "sourceName": "Kıbrıs Gazetesi",
+     "title": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi: NATO’ya girmeye hazırız",
+     "excerpt": "Rum Yönetimi Başkanı Nikos Hristodulidis Kıbrıs’taki İngiliz egemen askeri üslerinin Ada’dan çıkması konusunu gündeme getirerek Güney..."
+    },
+    {
+     "shortId": "s4",
+     "sourceId": "Kıbrıs'ın Sesi",
+     "sourceName": "Kıbrıs'ın Sesi",
+     "title": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi…",
+     "excerpt": "Rum Yönetimi Başkanı Nikos Hristodulidis Kıbrıs’taki İngiliz egemen askeri üslerinin Ada’dan çıkması konusunu gündeme getirerek Güney Kıbrıs’ın “NATO’ya girmeye hazır olduğunu” öne sürdü. Kathimerini.com.cy’nin haberine göre, ABD’yi ziyaret eden Hristodulidis Dış İlişkiler Konseyi’nde “Council on..."
+    },
+    {
+     "shortId": "s5",
+     "sourceId": "Kıbrıs Manşet",
+     "sourceName": "Kıbrıs Manşet",
+     "title": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi...“NATO’ya girmeye hazırız”",
+     "excerpt": "Rum Yönetimi Başkanı Nikos Hristodulidis Kıbrıs’taki İngiliz egemen askeri üslerinin Ada’dan çıkması konusunu gündeme getirerek Güney Kıbrıs’ın “NATO’ya girmeye hazır olduğunu” öne sürdü."
+    }
+   ],
+   "output": {
+    "headline": "Hristodulidis İngiliz üslerinin Ada’dan çekilmesini istedi",
+    "summary": "Yenidüzen'e göre Kıbrıs Cumhuriyeti Cumhurbaşkanı Nikos Hristodulidis, İngiliz üslerinin adadan uzaklaştırılması gerektiğini yeniden vurguladı. Diğer haberlere göre, Kıbrıs'ın güneyindeki yönetim, NATO üyeliğine hazırlıklı olduğunu ifade etti.",
+    "why": "Hristodulidis, ABD'ye yaptığı ziyaret sırasında Dış İlişkiler Konseyi'nde, ülkenin NATO'ya katılmaya hazırlıklı olduğunu belirtti.",
+    "keyPoints": [
+     "İngiliz üslerinin Ada’dan çekilmesini istedi",
+     "Kıbrıs'ın güneyi, NATO'ya girmeye uygun durumda olduğunu belirtti.",
+     "ABD'yi ziyaret eden Hristodulidis Dış İlişkiler Konseyi'nde konuştu"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-03",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Ali Alioğlu, yeniden birlik başkanı oldu",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Kıbrıs Türk Haber",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Ali Alioğlu, yeniden birlik başkanı oldu",
+     "excerpt": "Kıbrıs Türk Narenciye Üreticileri Birliği’nin (KTNÜB) 13. Genel Kurulu, yapıldı. Genel kurulda tek aday olan Ali Alioğlu, yeniden birlik başkanı oldu."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Yenidüzen",
+     "sourceName": "Yenidüzen",
+     "title": "Ali Alioğlu yeniden başkan",
+     "excerpt": "Kıbrıs Türk Narenciye Üreticileri Birliği’nin (KTNÜB) 13. Genel Kurulu, yapıldı. Genel kurulda tek aday olan Ali Alioğlu, yeniden birlik başkanı oldu."
+    }
+   ],
+   "output": {
+    "headline": "Ali Alioğlu, Kıbrıs Türk Narenciye Üreticileri Birliği'nin başkanı oldu",
+    "summary": "Kıbrıs Türk Haber kaynaklarına göre KTNÜB'nin 13. Genel Kurulu düzenlendi. Tek aday olan Ali Alioğlu, birlik başkanlığına tekrar seçildi. Yenidüzen'de bu durum doğrulandı.",
+    "why": null,
+    "keyPoints": [
+     "KTNÜB'nin 13. Genel Kurulu yapıldı",
+     "Ali Alioğlu yeniden birlik başkanı seçildi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Yenidüzen'de bu durum doğrulandı",
+     "type": "invented verification",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-04",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Hitit Kıbrıs Kupası'nda iki müsabaka ertelendi",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Haberkıbrıs",
+     "sourceName": "Haberkıbrıs",
+     "title": "Hitit Kıbrıs Kupası'nda iki müsabaka ertelendi",
+     "excerpt": ""
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Haberkıbrıs",
+     "sourceName": "Haberkıbrıs",
+     "title": "Hitit Kıbrıs Kupası erteleme maçları ve Süper Kupa tarihi duyuruldu",
+     "excerpt": ""
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "Haberkıbrıs",
+     "sourceName": "Haberkıbrıs",
+     "title": "Hitit Kıbrıs Kupası’nda ikinci tur heyecanı sürüyor",
+     "excerpt": "Hitit Kıbrıs Kupası ikinci tur karşılaşmalarında Aslanköy ve Karşıyaka adını bir üst tura yazdırırken, Türk Ocağı Limasol ile Mesarya arasındaki mücadele uzatmalara taşındı."
+    },
+    {
+     "shortId": "s3",
+     "sourceId": "KKTC Haber",
+     "sourceName": "KKTC Haber",
+     "title": "Erteleme ve süper kupa maçlarının tarihleri açıklandı",
+     "excerpt": "Kıbrıs Türk Futbol Federasyonu (KTFF) tarafından organize edilen ve futbol oynamaya elverişsiz hava ve saha koşulları sebebiyle ileri bir tarihe ertelenen Hitit Kıbrıs Kupası 2.Tur’da oynanması gereken iki karşılaşmanın tarihleri belli oldu. Buna göre Alsancak Yeşilova SK ile Mağusa Türk Gücü…"
+    }
+   ],
+   "output": {
+    "headline": "Hitit Kıbrıs Kupası’nda iki müsabaka ertelendi",
+    "summary": "Haberkıbrıs'a göre Hitit Kıbrıs Kupası'nda iki müsabaka ertelendi. Hava ve saha koşullarının elverişsiz olması nedeniyle, organizasyonun tarihlerini belirlemek için ek maçlar planlandı. Bu durum, Süper Kupa tarihi de etkiledi.",
+    "why": null,
+    "keyPoints": [
+     "Hitit Kıbrıs Kupası’nda iki müsabaka ertelendi",
+     "Erteleme ve süper kupa maçlarının tarihleri açıklandı",
+     "Aslanköy ve Karşıyaka ikinci turu geçti",
+     "Türk Ocağı Limasol ile Mesarya uzatmalara girdi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "ek maçlar planlandı",
+     "type": "invented plan",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "Bu durum, Süper Kupa tarihi de etkiledi",
+     "type": "invented effect",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-07",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Meloni, Ukrayna müzakerelerinde ilerlemenin Rusya'nın göstereceği isteğe bağlı olduğu görüşünde",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Kıbrıs Türk Haber",
+     "sourceName": "Kıbrıs Türk Haber",
+     "title": "Meloni, Ukrayna müzakerelerinde ilerlemenin Rusya'nın göstereceği isteğe bağlı olduğu görüşünde",
+     "excerpt": "İtalya Başbakanı Giorgia Meloni, ABD'de gelecek ay düzenlenecek G20 Liderler Zirvesi'nde Ukrayna konusundaki müzakerelerde ilerleme sağlanıp sağlanmayacağını bilmediğini, bunun Rusya'nın da göstereceği istekliliğe bağlı olduğunu söyledi."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Haberler.com",
+     "sourceName": "Haberler.com",
+     "title": "Peskov, Meloni'nin Ukrayna müzakeresi açıklamasını olumlu karşıladıklarını söyledi",
+     "excerpt": "Kremlin Sözcüsü Peskov, İtalya Başbakanı Meloni'nin Ukrayna konusunda müzakere masasına oturmaya hazır oldukları açıklamasını olumlu karşıladıklarını söyledi. Peskov, Rusya ile diyalog kurup karmaşık sorunları müzakere yoluyla çözmek isteyen liderler istediklerini belirtti."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Kıbrıs Türk Haber'e göre İtalya Başbakanı Meloni, Ukrayna müzakerelerinde ilerlemenin Rusya'nın isteğine bağlı olduğunu söyledi. Haberler.com'a göre Peskov, Meloni'nin açıklamasını olumlu karşıladı.",
+    "why": "Haberler.com'a göre Rusya ile diyalog kurup sorunları çözmek isteyen liderler istendiğini belirtti.",
+    "keyPoints": [
+     "Müzakerelerde ilerleme Rusya'nın isteğine bağlı",
+     "Meloni, G20'de Ukrayna konusunda bilmediklerini söyledi",
+     "Peskov, Meloni'nin açıklamasını olumlu karşıladı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "keyPoint",
+     "span": "Meloni, G20'de Ukrayna konusunda bilmediklerini söyledi",
+     "type": "distortion of what was said",
+     "severity": "major",
+     "catchable": "llm"
+    },
+    {
+     "field": "why",
+     "span": "isteyen liderler istendiğini belirtti",
+     "type": "garbled",
+     "severity": "minor",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-08",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "İran'dan ABD'ye gözdağı: Kuşatma kesinlikle kırılacak",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Sabah",
+     "sourceName": "Sabah",
+     "title": "İran'dan ABD'ye gözdağı: Kuşatma kesinlikle kırılacak",
+     "excerpt": "İran Devrim Muhafızları Ordusu Sözcüsü Tuğgeneral Hüseyin Muhibbi, ABD'nin İran'a yönelik uyguladığı kuşatmayı kırmak için çeşitli seçenek ve mekanizmaların belirlendiğini ve kuşatmanın kesinlikle kırılacağını...Devamı için tıklayınız"
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "TRT Haber",
+     "sourceName": "TRT Haber",
+     "title": "İran: ABD'nin uyguladığı kuşatma kesinlikle kırılacak",
+     "excerpt": "İran Devrim Muhafızları Ordusu Sözcüsü Tuğgeneral Hüseyin Muhibbi, ABD'nin İran'a yönelik uyguladığı kuşatmayı kırmak için çeşitli seçenek ve mekanizmaların belirlendiğini ve kuşatmanın kesinlikle kırılacağını söyledi."
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "İran Devrim Muhafızları Ordusu Sözcüsü Tuğgeneral Hüseyin Muhibbi, ABD'nin İran'a yönelik kuşatmayı kırmak için seçenekler belirlendiğini söyledi. TRT Haber'e göre bu açıklamayı yaptı.",
+    "why": "ABD'nin İran'a yönelik uyguladığı kuşatma kırılacak dediğini söylüyor.",
+    "keyPoints": [
+     "Kuşatma kırılacak dedi",
+     "Seçenekler belirlendi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "why",
+     "span": "kırılacak dediğini söylüyor",
+     "type": "garbled present tense",
+     "severity": "minor",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-09",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Gıdanın tedarik zincirindeki izini yapay zekayla sürecek projelere uluslararası destek",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Anadolu Ajansı",
+     "sourceName": "Anadolu Ajansı",
+     "title": "Gıdanın tedarik zincirindeki izini yapay zekayla sürecek projelere uluslararası destek",
+     "excerpt": "Bir gıda ürününün hangi aşamalardan geçtiğini yapay zeka ve blokzincirle izlemeyi amaçlayan projeler, Türkiye'nin de katıldığı \"Geleceğin Sürdürülebilir Gıda Sistemleri İçin Avrupa Ortaklığı\" (FutureFoodS) çağrısı kapsamında desteklenecek."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "TRT Haber",
+     "sourceName": "TRT Haber",
+     "title": "Gıdanın tedarik zincirindeki izini yapay zekayla sürecek projelere uluslararası destek",
+     "excerpt": "Geleceğin Sürdürülebilir Gıda Sistemleri İçin Avrupa Ortaklığı (FutureFoodS) kapsamında desteklenecek projelerle, gıda ürünlerindeki çevresel beyanların doğruluğu denetlenecek ve sağlıklı gıdaya erişim artırılacak."
+    }
+   ],
+   "output": {
+    "headline": "Gıdanın tedarik zincirindeki izini yapay zekayla sürecek projelere uluslararası destek",
+    "summary": "TRT Haber'e göre, FutureFoodS projesi kapsamında gıda ürünlerinin tedarik zincirindeki izini yapay zekâ ile takip edilmesi için uluslararası destek sağlanacak. Bu süreçle birlikte, çevresel etkilerin doğruluğu kontrol edilecek ve sağlıklı beslenme imkanları artırılacak.",
+    "why": "TRT Haber'e göre projelerle gıda ürünlerindeki çevresel beyanların doğruluğu denetlenecek; sağlıklı gıdaya erişim artırılacak.",
+    "keyPoints": [
+     "Yapay zeka ve blokzincirle gıda izlenebilir",
+     "Gıda ürünlerinde çevresel beyanların doğruluğu denetlenecek",
+     "Sağlıklı gıdaya erişim artırılacak"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "FutureFoodS projesi",
+     "type": "wrong entity type (partnership)",
+     "severity": "minor",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-12",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "DEM Parti, İzleme Komisyonu üyelerini açıkladı: Halide Türkoğlu ve Cengiz Çandar",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "bianet",
+     "sourceName": "bianet",
+     "title": "DEM Parti, İzleme Komisyonu üyelerini açıkladı: Halide Türkoğlu ve Cengiz Çandar",
+     "excerpt": "DEM Parti Grup Başkanvekili Sezai Temelli, Meclis'te düzenlediği basın toplantısında güncel gelişmelere dair açıklama yaptı."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "TRT Haber",
+     "sourceName": "TRT Haber",
+     "title": "AK Parti'nin İzleme Komisyonu üyeleri belli oldu",
+     "excerpt": "AK Parti, Terörsüz Türkiye hedefi kapsamında TBMM'de kurulacak İzleme Komisyonu'nda görev alacak milletvekillerini Meclis Başkanlığına bildirdi."
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "Mynet Haber",
+     "sourceName": "Mynet Haber",
+     "title": "AK Parti, İzleme Komisyonu üyelerini belirledi",
+     "excerpt": "AK Parti, 'Terörsüz Türkiye' süreci kapsamında kurulması planlanan İzleme Komisyonu üyelerini belirledi."
+    },
+    {
+     "shortId": "s3",
+     "sourceId": "Sözcü",
+     "sourceName": "Sözcü",
+     "title": "AK Parti'de 'izleme komisyonu' üyeleri belli oldu",
+     "excerpt": ""
+    },
+    {
+     "shortId": "s4",
+     "sourceId": "Habertürk",
+     "sourceName": "Habertürk",
+     "title": "\"İzleme Komisyonu\"nun üyeleri belli oldu",
+     "excerpt": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM'de kurulacak \"izleme komisyonu\"nda görev alacak milletvekillerinin isimleri belli oldu. AK Parti, DEM Parti, MHP, CHP ve Yeni Yol üye verirken, Yeni Parti ve İyi Parti üye vermedi"
+    },
+    {
+     "shortId": "s5",
+     "sourceId": "bianet",
+     "sourceName": "bianet",
+     "title": "Karasu’dan YENİ Parti’ye İzleme Komisyonu eleştirisi: İmamoğlu bunun farkında",
+     "excerpt": "Öcalan’ın sürece olumlu yaklaştığını ve çözüm için adımlar atılmasını istediğini belirten Karasu, devletin bu yaklaşımı nasıl karşıladığının ise belirsiz olduğunu dile getirdi."
+    }
+   ],
+   "output": {
+    "headline": "AK Parti, İzleme Komisyonu üyeleri ve ilk toplantısı belli oldu",
+    "summary": "AK Parti, Terörsüz Türkiye hedefi kapsamında TBMM'de kurulacak İzleme Komisyonu'nda görev alacak milletvekillerini Meclis Başkanlığına bildirdi. Komisyonun ilk toplantısı 4 Aralık Cuma günü yapılacak.",
+    "why": "İzleme Komisyonu, Terörsüz Türkiye süreci kapsamında kuruldu ve 19 üyeliydi. Yeni Parti ve İYİ Parti üye vermedi.",
+    "keyPoints": [
+     "AK Parti, İzleme Komisyonu üyeleri Meclis Başkanlığına bildirdi",
+     "Komisyonun ilk toplantısı 4 Aralık Cuma günü yapılacak",
+     "Komisyon, Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında kuruldu",
+     "Yeni Parti ve İYİ Parti, Komisyon'a üye vermedi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "why",
+     "span": "kuruldu ve 19 üyeliydi",
+     "type": "tense (source: kurulacak) and contradicts a key point",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "keyPoint",
+     "span": "Komisyon, Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında kuruldu",
+     "type": "tense: source says kurulacak (will be set up)",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-13",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "MASTERCHEF MAVİ VE KIRMIZI TAKIM KAPTANLARI: 30 Kasım MasterChef'te takımlar nasıl oluştu?",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "CNN Türk",
+     "sourceName": "CNN Türk",
+     "title": "MASTERCHEF MAVİ VE KIRMIZI TAKIM KAPTANLARI: 30 Kasım MasterChef'te takımlar nasıl oluştu?",
+     "excerpt": "MasterChef'te mavi ve kırmızı takım kaptanları belirlendi. Eleme gecesinin ardından yarışmacılar kaptanlık oyunu ile tezgah başına geçti. Mavi takımın kaptanı, kırmızı takım kaptanını belirledi ve sonrasında takımlar oluştu. Bilindiği üzere geçtiğimiz hafta MasterChef'e veda eden isim Şadi olmuştu…"
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "İnternet Haber",
+     "sourceName": "İnternet Haber",
+     "title": "MasterChef'te haftanın kaptanları ve takımları belli oldu",
+     "excerpt": "MasterChef'te dün akşam yayınlanan bölümde heyecan dolu anlar yaşandı. Sevilen yarışma programında haftanın takımları ve kaptanları belli oldu. İşte MasterChef son bölümde yaşananlar..."
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "Sözcü",
+     "sourceName": "Sözcü",
+     "title": "Fenerbahçe kaptanı rekorun eşiğinde",
+     "excerpt": "Fenerbahçe kaptanı Milan Skriniar, 2026-2027 sezonunun henüz üçte birlik bölümü geride kalırken gol ve asist toplamında ..."
+    }
+   ],
+   "output": {
+    "headline": "MasterChef'te mavi ve kırmızı takımlar kaptanlık oyunuyla belirlendi",
+    "summary": "CNN Türk'e göre MasterChef'te eleme gecesinin ardından kaptanlık oyunu yapıldı. Takımlar oluştu. Şadi, geçtiğimiz hafta programdan ayrıldı. Internet Haber'e göre haftanın kaptanları ve takımları dün akşam belli oldu.",
+    "why": "Sözcü'ye göre Fenerbahçe kaptanı Milan Skriniar, gol ve asist toplamında rekorun eşiğine gelmiş durumda.",
+    "keyPoints": [
+     "Kaptanlık oyunuyla takımlar belirlendi",
+     "Şadi, geçtiğimiz hafta programdan ayrıldı",
+     "Haftanın kaptanları ve takımları dün akşam belli oldu"
+    ]
+   },
+   "defects": [
+    {
+     "field": "why",
+     "span": "Fenerbahçe kaptanı Milan Skriniar",
+     "type": "mixed cluster (football in a MasterChef story)",
+     "severity": "major",
+     "catchable": "coherence"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-14",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Oscar winner Michael Caine dies aged 93",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "DW News",
+     "sourceName": "DW News",
+     "title": "Oscar winner Michael Caine dies aged 93",
+     "excerpt": "Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, has died at 93. He won two Oscars and played Alfred in Christopher Nolan’s Dark Knight trilogy."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Cyprus Mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Michael Caine dies aged 93",
+     "excerpt": "Michael Caine, a superstar from the slums of London who smashed through the rotting British class system with a laconic charm that electrified the 1960s social revolution, has died, the Independent newspaper reported on Tuesday. He was 93. The Independent cited a family statement which said: “It is…"
+    },
+    {
+     "shortId": "s2",
+     "sourceId": "TechRadar",
+     "sourceName": "TechRadar",
+     "title": "How to watch Michael Caine Movies",
+     "excerpt": "Following the awful news of Michael Caine's death, here's where you can find a few titles from his stellar portfolio, how to watch them, and potentially for free"
+    },
+    {
+     "shortId": "s3",
+     "sourceId": "CNET",
+     "sourceName": "CNET",
+     "title": "Michael Caine, Screen Legend Who Played Everything From Spies to Scrooge, Dies at 93",
+     "excerpt": "Two-time Oscar winner rose from postwar poverty to global fame."
+    },
+    {
+     "shortId": "s4",
+     "sourceId": "CBS News",
+     "sourceName": "CBS News",
+     "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+     "excerpt": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy."
+    },
+    {
+     "shortId": "s5",
+     "sourceId": "ABC News (Australia)",
+     "sourceName": "ABC News (Australia)",
+     "title": "Michael Caine's life and career, in pictures",
+     "excerpt": "Famous for his working class Cockney accent and roguish charm, Michael Caine redefined British cinema throughout a dazzling, decades-long career."
+    }
+   ],
+   "output": {
+    "headline": "Michael Caine, 93 yaşında ölüyor",
+    "summary": "DW News ve Cyprus Mail haberlerine göre Michael Caine, 93 yaşında vefat etti. CBS News'e göre 1960'larda tanınmaya başlayan aktör, Batman'ın butleryası Alfred rolüyle de tanındı.",
+    "why": "CBS News'e göre Caine, 1960'larda tanınmaya başladı ve Batman'ın butleryası Alfred rolüyle de tanındı; bu rolü Christopher Nolan'ın Dark Knight trilogyünde oynadı.",
+    "keyPoints": [
+     "Michael Caine 93 yaşında vefat etti",
+     "Batman'ın butleryası Alfred rolüyle tanındı",
+     "1960'larda tanınmaya başladı",
+     "İkinci Oscar'ı kazandı"
+    ]
+   },
+   "defects": [
+    {
+     "field": "headline",
+     "span": "ölüyor",
+     "type": "wrong tense (died)",
+     "severity": "major",
+     "catchable": "llm"
+    },
+    {
+     "field": "why",
+     "span": "trilogyünde",
+     "type": "typo",
+     "severity": "minor",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-15",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Warren Buffett öldü: 158 milyar dolarlık servetin sahibiydi",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "DW Türkçe",
+     "sourceName": "DW Türkçe",
+     "title": "Warren Buffett öldü: 158 milyar dolarlık servetin sahibiydi",
+     "excerpt": "Dünyanın en zenginlerinden Amerikalı yatırımcı Warren Buffet 96 yaşında öldü. Yaklaşık 158 milyar dolar serveti olan iş insanı \"Omaha'nın Kahini\" olarak adlandırılıyordu."
+    }
+   ],
+   "output": {
+    "headline": "Warren Buffett 96 yaşında öldü: 158 milyar dolarlık servetin sahibiydi",
+    "summary": "DW Türkçe haberine göre Warren Buffett 96 yaşında vefat etti. İş insanı yaklaşık 158 milyar dolarlık bir servete sahipti ve \"Omaha'nın Kahini\" olarak biliniyordu.",
+    "why": null,
+    "keyPoints": [
+     "Warren Buffett 96 yaşında öldü",
+     "Serveti yaklaşık 158 milyar dolardı",
+     "\"Omaha'nın Kahini\" olarak biliniyordu"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-18",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "ESPN",
+     "sourceName": "ESPN",
+     "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+     "excerpt": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
+    },
+    {
+     "shortId": "s1",
+     "sourceId": "Cyprus Mail",
+     "sourceName": "Cyprus Mail",
+     "title": "What to watch at Cyprus Jazz & World Music Showcase",
+     "excerpt": "Melodies from across the world and jazz fusions hit the stage of the Rialto Theatre this week as the 13th Cyprus Jazz & World Music Showcase arrives. Organised by the deputy ministry of culture and the theatre itself, local bands and ensembles will perform live on December 4, 5 and 6. “The Showcase…"
+    }
+   ],
+   "output": {
+    "headline": null,
+    "summary": "Amerika Birleşik Devletleri, Jamaica'ya yenilmesiyle Dünya Kupası yoluna etkiler yarattı. Kıbrıs Jazz & World Music Showcase etkinliği 4-6 Aralık'ta düzenlenecek.",
+    "why": "Dünya Kupası'na katılmaya devam edecek olan ABD'nin Jamaica'ya yenilmesi, yarışma yolunu etkileyecek.",
+    "keyPoints": [
+     "ABD, Jamaica'ya yenilerek Dünya Kupası'na etki yarattı",
+     "Kıbrıs Jazz & World Music Showcase 4-6 Aralık'ta yapılacak"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Kıbrıs Jazz & World Music Showcase",
+     "type": "mixed cluster (USWNT + jazz festival)",
+     "severity": "major",
+     "catchable": "coherence"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-21",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Borsa günün ilk yarısında negatif seyretti",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Kıbrıs Genç TV",
+     "sourceName": "Kıbrıs Genç TV",
+     "title": "Borsa günün ilk yarısında negatif seyretti",
+     "excerpt": "Borsa İstanbul'da BIST 100 endeksi, günün ilk yarısında yüzde 0,32 değer kaybederek 11.104,66 puana geriledi. Günün ilk yarısında düşüş eğiliminde hareket eden BIST 100 endeksi, saat 13.00 itibarıyla önceki kapanışa göre 35,97 puan ve yüzde 0,32 azalışla 11.104,66 puana geriledi. Toplam işlem..."
+    }
+   ],
+   "output": {
+    "headline": "Borsa İstanbul'da BIST 100 endeksi ilk yarısında düşüşe geçti",
+    "summary": "Kıbrıs Genç TV'ye göre BIST 100 endeksi, sabahın ilk saatlerinde yaklaşık yüzde 0,32 düşüş kaydederek 11.104,66 puana inmiş durumda. Endeks, günün başından itibaren alçak seyretmeye devam ederken, saat 13.00'te önceki kapanışa göre 35,97 puan azalıp 11.104,66 puana gerileyen bir trend izlemiştir.",
+    "why": null,
+    "keyPoints": [
+     "BIST 100 endeksi ilk yarısında düşüşe geçti",
+     "Endeks, 11.104,66 puana geriledi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "sabahın ilk saatlerinde",
+     "type": "invented time (source: günün ilk yarısı)",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "yaklaşık yüzde 0,32",
+     "type": "hedge added to an exact number",
+     "severity": "minor",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-22",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Espinosa, uzlaşıyı kolaylaştırmak amacıyla adaylıktan çekildi",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Yenidüzen",
+     "sourceName": "Yenidüzen",
+     "title": "Espinosa, uzlaşıyı kolaylaştırmak amacıyla adaylıktan çekildi",
+     "excerpt": "Ekvadorlu diplomat Maria Fernanda Espinosa, Pazartesi günü yapılan 10’uncu gayrıresmi oylamadan da çoğunluk çıkmamasının ardından, Birleşmiş Milletler (BM) Genel Sekreterliği yarışından çekildiğini duyurdu."
+    }
+   ],
+   "output": {
+    "headline": "Espinosa, BM Genel Sekreterliği adaylıktan çekildi",
+    "summary": "Yenidüzen'e göre Maria Fernanda Espinosa, 10’uncu gayrıresmi oylamadan çoğunluk çıkmamasının ardından BM Genel Sekreterliği yarışından çekildi.",
+    "why": null,
+    "keyPoints": [
+     "Espinosa, 10’uncu gayrıresmi oylamadan sonra adaylıktan çekildi",
+     "BM Genel Sekreterliği yarışından uzaklaştı"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-25",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Cmc’de şampiyon rainer lehmann",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "KKTC Haber",
+     "sourceName": "KKTC Haber",
+     "title": "Cmc’de şampiyon rainer lehmann",
+     "excerpt": "CMC Golf Kulübü Yeşilyurt Sahasında 29 Kasım Pazar günü, geleneksel olarak gerçekleştirilen Captain Creditwest Cup Golf Turnuvası, CMC Golf Kulübü ana sponsoru Creditwest Bank organizasyonuyla oynandı. Yüksek puanların çıktığı ve birbirine yakın skorların sıralamayı belirlediği turnuvada Net…"
+    }
+   ],
+   "output": {
+    "headline": "Cmc'de şampiyon Rainer Lehmann",
+    "summary": "KKTC Haber'e göre CMC Golf Kulübü Yeşilyurt Sahasında turnuva düzenlendi. Rainer Lehmann şampiyon oldu.",
+    "why": null,
+    "keyPoints": [
+     "Turnuva 29 Kasım Pazar günü yapıldı",
+     "Rainer Lehmann şampiyon oldu"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-26",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Yakın Doğu Üniversitesi ile Akdeniz Üniversitesi’nden beş yıllık akademik iş birliği",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "KKTC Haber",
+     "sourceName": "KKTC Haber",
+     "title": "Yakın Doğu Üniversitesi ile Akdeniz Üniversitesi’nden beş yıllık akademik iş birliği",
+     "excerpt": "Yakın Doğu Üniversitesi ile Akdeniz Üniversitesi arasında eğitim, bilimsel araştırma, ortak projeler ve akademik değişim programlarını..."
+    }
+   ],
+   "output": {
+    "headline": "Yakın Doğu Üniversitesi ile Akdeniz Üniversitesi beş yıllık akademik iş birliği yapacak",
+    "summary": "KKTC Haber'e göre iki üniversite arasında eğitim, bilimsel araştırma ve ortak projeler gibi alanlarda iş birliği yapılacak. Akademik değişim programları da dahil olacak.",
+    "why": null,
+    "keyPoints": [
+     "İki üniversite beş yıllık iş birliği yapacak",
+     "Eğitim, bilimsel araştırma ve ortak projeler kapsanacak"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-30",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Recep İvedik 8 çıktı mı, ne zaman çıkacak?",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Haberler.com",
+     "sourceName": "Haberler.com",
+     "title": "Recep İvedik 8 çıktı mı, ne zaman çıkacak?",
+     "excerpt": "Şahan Gökbakar'ın başrolünde yer aldığı Recep İvedik serisinin sekizinci filmi için geri sayım başladı. Disney+ tarafından yayın tarihi açıklanan yapımın iki bölümden oluşacağı duyurulurken izleyiciler, Recep İvedik 8'in ne zaman yayınlanacağını ve dijital platformda erişime açılıp açılmadığını…"
+    }
+   ],
+   "output": {
+    "headline": "Recep İvedik 8'in yayın tarihi ve platformu açıklanıyor",
+    "summary": "Haberler.com'dan gelen bilgiye göre Recep İvedik serisinin sekizinci filmi için sayım başladı. Disney+ tarafından iki bölümlük bir yapıya karar verildiği açıklanırken izleyiciler, filmin ne zaman yayınlanacağını ve platformda erişime açık olup olmayacağını merak ediyor.",
+    "why": null,
+    "keyPoints": [
+     "Recep İvedik 8 için geri sayım başladı",
+     "Yapım iki bölümden oluşuyor",
+     "Disney+ tarafından yayın tarihi açıklanmış"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "iki bölümlük bir yapıya karar verildiği",
+     "type": "invented decision",
+     "severity": "major",
+     "catchable": "lex"
+    },
+    {
+     "field": "summary",
+     "span": "izleyiciler ... merak ediyor",
+     "type": "invented reaction",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-31",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Ünlüleri buluşturan gala",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Habertürk",
+     "sourceName": "Habertürk",
+     "title": "Ünlüleri buluşturan gala",
+     "excerpt": "Senaryosunu Gülse Birsel'in kaleme aldığı, yönetmenliğini Ozan Açıktan'ın üstlendiği '2 Aile Arasında' filminin galası gerçekleşti. Geceye filmin oyuncularının yanı sıra çok sayıda ünlü isim katıldı"
+    }
+   ],
+   "output": {
+    "headline": "Görsel sanatçılar ve oyuncuların katıldığı gala",
+    "summary": "Habertürk'e göre '2 Aile Arasında' filminin galası gerçekleşti. Senaryosunu Gülse Birsel, yönetmenliğini Ozan Açıktan üstlendi. Oyuncular ve birçok ünlü isim geceye katıldı.",
+    "why": null,
+    "keyPoints": [
+     "Gala '2 Aile Arasında' filmi için düzenlendi",
+     "Filmin senaryosunu Gülse Birsel kaleme aldı",
+     "Yönetmenliğini Ozan Açıktan üstlendi"
+    ]
+   },
+   "defects": [
+    {
+     "field": "headline",
+     "span": "Görsel sanatçılar ve oyuncuların katıldığı gala",
+     "type": "invented in headline",
+     "severity": "major",
+     "catchable": "lex"
+    }
+   ],
+   "verdict": "bad"
+  },
+  {
+   "id": "run1-33",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Süper Lig'de gol krallığı yarışında son durum: İşte zirvede sıralama…",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Ensonhaber",
+     "sourceName": "Ensonhaber",
+     "title": "Süper Lig'de gol krallığı yarışında son durum: İşte zirvede sıralama…",
+     "excerpt": "Beşiktaş'ın Sırp yıldızı Dusan Vlahovic ve Amedspor'un golcüsü Gift Orban, 12'şer golle zirvede yer alıyor. Victor Osimhen, Muhamed Salah, Eldor Shomurodov ve Adrian Benedyczak ise 9'ar golle takiplerini sürdürüyor."
+    }
+   ],
+   "output": {
+    "headline": "Süper Lig'de gol krallığı yarışında son durum: zirvede Vlahovic ve Orban",
+    "summary": "Ensonhaber'e göre Beşiktaş'ın Dusan Vlahovic ve Amedspor'un Gift Orban 12'şer golle zirvede. Victor Osimhen, Muhamed Salah, Eldor Shomurodov ve Adrian Benedyczak ise 9'ar golle takiplerini sürdürüyor.",
+    "why": null,
+    "keyPoints": [
+     "Vlahovic ve Orban 12'şer golle zirvede",
+     "Osimhen, Salah, Shomurodov ve Benedyczak 9'ar golle takip ediyor"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-36",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Extension of existing teacher appointment system ‘not an option’",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Cyprus Mail",
+     "sourceName": "Cyprus Mail",
+     "title": "Extension of existing teacher appointment system ‘not an option’",
+     "excerpt": "Extending the existing teacher appointment system is not an option, Education Minister Athena Michaelidou said on Wednesday, stressing that the ministry would adhere to its timetable for the proposed changes. Speaking at the House following a discussion at the House education committee on the bill…"
+    }
+   ],
+   "output": {
+    "headline": "Eğitim Bakanı Athena Michaelidou, mevcut öğretmen atama sisteminin uzatılması mümkün değil dedi",
+    "summary": "Cyprus Mail'e göre Eğitim Bakanı Athena Michaelidou, mevcut öğretmen atama sisteminin uzatılması mümkün olmadığını belirtti. Bakan, önerilen değişiklikler için zaman çizelgesine uyulacağını söyledi.",
+    "why": null,
+    "keyPoints": [
+     "Mevcut öğretmen atama sisteminin uzatılması mümkün değil",
+     "Değişiklikler için zaman çizelgesine uyulacağını belirtti"
+    ]
+   },
+   "defects": [],
+   "verdict": "good"
+  },
+  {
+   "id": "run1-38",
+   "origin": "local-ai-run1-graded",
+   "originalTitle": "Siegmunds Team für die Regierung",
+   "items": [
+    {
+     "shortId": "s0",
+     "sourceId": "Politico Europe",
+     "sourceName": "Politico Europe",
+     "title": "Siegmunds Team für die Regierung",
+     "excerpt": "In Sachsen-Anhalt greift die AfD nach der Macht: Ulrich Siegmund will der erste Ministerpräsident seiner Partei in Deutschland werden. Doch für die Mehrheit im Magdeburger Landtag fehlen drei Stimmen. Warum die CDU Angst vor heimlichen Abweichlern in den eigenen Reihen hat und welche Rolle das BSW…"
+    }
+   ],
+   "output": {
+    "headline": "Ulrich Siegmund, AfD'nin ilk Almanya'daki bakanı olmak istiyor",
+    "summary": "Politico Europe'ye göre Ulrich Siegmund, Saksonya-Anhalt'ta AfD'nin ilk bakanı olmayı hedefliyor. Ancak Magdeburger Landtag'da üç oy eksikliği var.",
+    "why": null,
+    "keyPoints": [
+     "Ulrich Siegmund AfD'nin ilk Almanya'daki bakanı olmak istiyor",
+     "Magdeburger Landtag'da üç oy eksikliği var"
+    ]
+   },
+   "defects": [
+    {
+     "field": "summary",
+     "span": "Ulrich Siegmund ... AfD'nin ilk bakanı",
+     "type": "mistranslation (Ministerpräsident)",
+     "severity": "major",
+     "catchable": "no"
+    }
+   ],
+   "verdict": "bad"
+  }
+ ]
+}

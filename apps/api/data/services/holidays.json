@@ -1,0 +1,855 @@
+{
+ "_meta": {
+  "schema": "ada.holidays.v1",
+  "verified_at": "2026-11-26",
+  "method": "Fixed days from KKTC calendars (2014 list, Wikipedia); religious days computed from the Umm al-Qura Hijri calendar (Intl), matching the confirmed 2026 dates (Ramazan Bayramı 2026-03-20, Kurban Bayramı 2026-05-27). Ramazan Bayramı lasts 3 days and Kurban Bayramı 4 days, each preceded by a half-day arife. Mevlid Kandili was removed from the KKTC holiday list in 2013 (Resmi Gazete 15.02.2013, per Haber Kıbrıs) and is intentionally excluded.",
+  "uncertainty": "uncertaintyDays=1 means the real date may be one day earlier or later (moon sighting / Cabinet decision). Cabinet (Bakanlar Kurulu) can add administrative leave days; those are NOT included.",
+  "confidence_levels": {
+   "high": "confirmed by a KKTC source or already occurred",
+   "medium": "fixed date believed official; not in the one KKTC list we could fetch",
+   "low": "computed, no official publication yet"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-01-01",
+   "endDate": null,
+   "nameTr": "Yılbaşı",
+   "nameEn": "New Year's Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "endDate": null,
+   "nameTr": "Ramazan Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Fitr eve (half day)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-03-20",
+   "endDate": "2026-03-22",
+   "nameTr": "Ramazan Bayramı (3 gün)",
+   "nameEn": "Eid al-Fitr (3 days)",
+   "kind": "religious",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "endDate": null,
+   "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+   "nameEn": "National Sovereignty and Children's Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-05-01",
+   "endDate": null,
+   "nameTr": "Emek ve Dayanışma Günü",
+   "nameEn": "Labour and Solidarity Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-05-19",
+   "endDate": null,
+   "nameTr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "nameEn": "Commemoration of Atatürk, Youth and Sports Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-05-26",
+   "endDate": null,
+   "nameTr": "Kurban Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Adha eve (half day)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-05-27",
+   "endDate": "2026-05-30",
+   "nameTr": "Kurban Bayramı (4 gün)",
+   "nameEn": "Eid al-Adha (4 days)",
+   "kind": "religious",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/kurban-bayrami-basladi-1025-2026-05-27.html"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "endDate": null,
+   "nameTr": "Barış ve Özgürlük Bayramı",
+   "nameEn": "Peace and Freedom Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "endDate": null,
+   "nameTr": "Toplumsal Direniş Bayramı",
+   "nameEn": "Social Resistance Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "endDate": null,
+   "nameTr": "Zafer Bayramı",
+   "nameEn": "Victory Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı arifesi (yarım gün, öğleden sonra)",
+   "nameEn": "Republic Day eve (half day, afternoon)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı",
+   "nameEn": "Republic Day (Türkiye)",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "endDate": null,
+   "nameTr": "KKTC Kuruluş Günü (Cumhuriyet Bayramı)",
+   "nameEn": "TRNC Republic Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "endDate": null,
+   "nameTr": "Yılbaşı",
+   "nameEn": "New Year's Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "endDate": null,
+   "nameTr": "Ramazan Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Fitr eve (half day)",
+   "kind": "half-day",
+   "confidence": "medium",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "endDate": "2027-03-11",
+   "nameTr": "Ramazan Bayramı (3 gün)",
+   "nameEn": "Eid al-Fitr (3 days)",
+   "kind": "religious",
+   "confidence": "medium",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-04-23",
+   "endDate": null,
+   "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+   "nameEn": "National Sovereignty and Children's Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "endDate": null,
+   "nameTr": "Emek ve Dayanışma Günü",
+   "nameEn": "Labour and Solidarity Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "endDate": null,
+   "nameTr": "Kurban Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Adha eve (half day)",
+   "kind": "half-day",
+   "confidence": "medium",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "endDate": "2027-05-19",
+   "nameTr": "Kurban Bayramı (4 gün)",
+   "nameEn": "Eid al-Adha (4 days)",
+   "kind": "religious",
+   "confidence": "medium",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-05-19",
+   "endDate": null,
+   "nameTr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "nameEn": "Commemoration of Atatürk, Youth and Sports Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-07-20",
+   "endDate": null,
+   "nameTr": "Barış ve Özgürlük Bayramı",
+   "nameEn": "Peace and Freedom Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "endDate": null,
+   "nameTr": "Toplumsal Direniş Bayramı",
+   "nameEn": "Social Resistance Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2027-08-30",
+   "endDate": null,
+   "nameTr": "Zafer Bayramı",
+   "nameEn": "Victory Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-10-28",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı arifesi (yarım gün, öğleden sonra)",
+   "nameEn": "Republic Day eve (half day, afternoon)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-10-29",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı",
+   "nameEn": "Republic Day (Türkiye)",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2027-11-15",
+   "endDate": null,
+   "nameTr": "KKTC Kuruluş Günü (Cumhuriyet Bayramı)",
+   "nameEn": "TRNC Republic Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-01-01",
+   "endDate": null,
+   "nameTr": "Yılbaşı",
+   "nameEn": "New Year's Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-02-25",
+   "endDate": null,
+   "nameTr": "Ramazan Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Fitr eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-02-26",
+   "endDate": "2028-02-28",
+   "nameTr": "Ramazan Bayramı (3 gün)",
+   "nameEn": "Eid al-Fitr (3 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-04-23",
+   "endDate": null,
+   "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+   "nameEn": "National Sovereignty and Children's Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-05-01",
+   "endDate": null,
+   "nameTr": "Emek ve Dayanışma Günü",
+   "nameEn": "Labour and Solidarity Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-05-04",
+   "endDate": null,
+   "nameTr": "Kurban Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Adha eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-05-05",
+   "endDate": "2028-05-08",
+   "nameTr": "Kurban Bayramı (4 gün)",
+   "nameEn": "Eid al-Adha (4 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-05-19",
+   "endDate": null,
+   "nameTr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "nameEn": "Commemoration of Atatürk, Youth and Sports Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-07-20",
+   "endDate": null,
+   "nameTr": "Barış ve Özgürlük Bayramı",
+   "nameEn": "Peace and Freedom Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2028-08-01",
+   "endDate": null,
+   "nameTr": "Toplumsal Direniş Bayramı",
+   "nameEn": "Social Resistance Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2028-08-30",
+   "endDate": null,
+   "nameTr": "Zafer Bayramı",
+   "nameEn": "Victory Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-10-28",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı arifesi (yarım gün, öğleden sonra)",
+   "nameEn": "Republic Day eve (half day, afternoon)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-10-29",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı",
+   "nameEn": "Republic Day (Türkiye)",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2028-11-15",
+   "endDate": null,
+   "nameTr": "KKTC Kuruluş Günü (Cumhuriyet Bayramı)",
+   "nameEn": "TRNC Republic Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-01-01",
+   "endDate": null,
+   "nameTr": "Yılbaşı",
+   "nameEn": "New Year's Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-02-13",
+   "endDate": null,
+   "nameTr": "Ramazan Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Fitr eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-02-14",
+   "endDate": "2029-02-16",
+   "nameTr": "Ramazan Bayramı (3 gün)",
+   "nameEn": "Eid al-Fitr (3 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-04-23",
+   "endDate": null,
+   "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+   "nameEn": "National Sovereignty and Children's Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-04-23",
+   "endDate": null,
+   "nameTr": "Kurban Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Adha eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-04-24",
+   "endDate": "2029-04-27",
+   "nameTr": "Kurban Bayramı (4 gün)",
+   "nameEn": "Eid al-Adha (4 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-05-01",
+   "endDate": null,
+   "nameTr": "Emek ve Dayanışma Günü",
+   "nameEn": "Labour and Solidarity Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-05-19",
+   "endDate": null,
+   "nameTr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "nameEn": "Commemoration of Atatürk, Youth and Sports Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-07-20",
+   "endDate": null,
+   "nameTr": "Barış ve Özgürlük Bayramı",
+   "nameEn": "Peace and Freedom Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2029-08-01",
+   "endDate": null,
+   "nameTr": "Toplumsal Direniş Bayramı",
+   "nameEn": "Social Resistance Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2029-08-30",
+   "endDate": null,
+   "nameTr": "Zafer Bayramı",
+   "nameEn": "Victory Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-10-28",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı arifesi (yarım gün, öğleden sonra)",
+   "nameEn": "Republic Day eve (half day, afternoon)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-10-29",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı",
+   "nameEn": "Republic Day (Türkiye)",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2029-11-15",
+   "endDate": null,
+   "nameTr": "KKTC Kuruluş Günü (Cumhuriyet Bayramı)",
+   "nameEn": "TRNC Republic Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-01-01",
+   "endDate": null,
+   "nameTr": "Yılbaşı",
+   "nameEn": "New Year's Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-02-03",
+   "endDate": null,
+   "nameTr": "Ramazan Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Fitr eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-02-04",
+   "endDate": "2030-02-06",
+   "nameTr": "Ramazan Bayramı (3 gün)",
+   "nameEn": "Eid al-Fitr (3 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-04-12",
+   "endDate": null,
+   "nameTr": "Kurban Bayramı arifesi (yarım gün)",
+   "nameEn": "Eid al-Adha eve (half day)",
+   "kind": "half-day",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-04-13",
+   "endDate": "2030-04-16",
+   "nameTr": "Kurban Bayramı (4 gün)",
+   "nameEn": "Eid al-Adha (4 days)",
+   "kind": "religious",
+   "confidence": "low",
+   "uncertaintyDays": 1,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-04-23",
+   "endDate": null,
+   "nameTr": "Ulusal Egemenlik ve Çocuk Bayramı",
+   "nameEn": "National Sovereignty and Children's Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-05-01",
+   "endDate": null,
+   "nameTr": "Emek ve Dayanışma Günü",
+   "nameEn": "Labour and Solidarity Day",
+   "kind": "official",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-05-19",
+   "endDate": null,
+   "nameTr": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+   "nameEn": "Commemoration of Atatürk, Youth and Sports Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-07-20",
+   "endDate": null,
+   "nameTr": "Barış ve Özgürlük Bayramı",
+   "nameEn": "Peace and Freedom Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2030-08-01",
+   "endDate": null,
+   "nameTr": "Toplumsal Direniş Bayramı",
+   "nameEn": "Social Resistance Day",
+   "kind": "national",
+   "confidence": "medium",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Northern_Cyprus"
+   ]
+  },
+  {
+   "date": "2030-08-30",
+   "endDate": null,
+   "nameTr": "Zafer Bayramı",
+   "nameEn": "Victory Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-10-28",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı arifesi (yarım gün, öğleden sonra)",
+   "nameEn": "Republic Day eve (half day, afternoon)",
+   "kind": "half-day",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-10-29",
+   "endDate": null,
+   "nameTr": "Cumhuriyet Bayramı",
+   "nameEn": "Republic Day (Türkiye)",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  },
+  {
+   "date": "2030-11-15",
+   "endDate": null,
+   "nameTr": "KKTC Kuruluş Günü (Cumhuriyet Bayramı)",
+   "nameEn": "TRNC Republic Day",
+   "kind": "national",
+   "confidence": "high",
+   "uncertaintyDays": 0,
+   "sources": [
+    "https://haberkibris.com/iste-2014-yilinin-resmi-tatil-gunleri--2014-01-04.html"
+   ]
+  }
+ ]
+}
